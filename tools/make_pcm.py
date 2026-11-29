@@ -5,7 +5,7 @@ PDF вимагає 16-біт семпли big-endian (s16be) — little-endian �
   python tools/make_pcm.py --all | --lesson 001
 Вивід: build/wav22050/<ID>/<file>.pcm (сирі s16be-байти без заголовка).
 """
-import argparse, subprocess, sys
+import argparse, re, subprocess, sys
 from pathlib import Path
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -30,6 +30,8 @@ if __name__ == "__main__":
     ap.add_argument("--lesson", default=None)
     ap.add_argument("--all", action="store_true")
     a = ap.parse_args()
+    if a.lesson and not re.fullmatch(r"\d{3}", a.lesson):
+        raise SystemExit("ID лекції має містити рівно три цифри")
     dirs = [ROOT / "assets" / "audio" / a.lesson] if a.lesson else sorted((ROOT / "assets" / "audio").glob("[0-9]*"))
     if not dirs:
         raise SystemExit("вкажи --lesson 001 або --all")

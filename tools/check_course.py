@@ -14,6 +14,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from typing import Optional
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -52,6 +53,8 @@ LEGACY_QR_RE = re.compile(r"(?m)^#{1,4}\s*\d*\.?\s*QR\b")
 LEGACY_ID_RE = re.compile(r"\bT\d{2,3}-\d{2}\b|\b\d{3}-(?:DIALOG|dialog)\.mp3\b")
 SLOW_REF_RE = re.compile(r"(slow-\d{2}\.mp3)")
 DIALOG_REF_RE = re.compile(r"(dialog-\d{2}\.mp3)")
+SLOW_FILE_RE = re.compile(r"slow-\d{2}\.mp3$")
+DIALOG_FILE_RE = re.compile(r"dialog-\d{2}\.mp3$")
 CYR_RE = re.compile(r"[а-яА-ЯіІїЇєЄґҐ]")
 HEADING_RE = re.compile(r"(?m)^#{2,4}\s*\d*\.?\s*(SLOVICKA|VYSLOVNOST|CVICENIA|DIALOG)\b")
 
@@ -66,6 +69,47 @@ class Report:
 
     def warn(self, where: str, msg: str) -> None:
         self.warnings.append(f"{where}: {msg}")
+
+
+def read_audio_index(path: Path, where: str, rep: Report) -> Optional[dict[str, list[dict]]]:
+    try:
+        index = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as e:
+        rep.err(where, f"index.json не вдалося прочитати: {e}")
+        return None
+    if not isinstance(index, dict):
+        rep.err(where, "index.json має бути JSON-об'єктом")
+        return None
+
+    clean: dict[str, list[dict]] = {}
+    seen: set[str] = set()
+    for section, pattern in (("slow", SLOW_FILE_RE), ("normal", DIALOG_FILE_RE)):
+        if section not in index:
+            rep.err(where, f"index.json не містить секцію {section}")
+            return None
+        entries = index.get(section, [])
+        if not isinstance(entries, list):
+            rep.err(where, f"index.json.{section} має бути масивом")
+            return None
+        clean_entries = []
+        for pos, entry in enumerate(entries, 1):
+            if not isinstance(entry, dict):
+                rep.err(where, f"index.json.{section}[{pos}] має бути об'єктом")
+                continue
+            filename, phrase = entry.get("file"), entry.get("text")
+            if not isinstance(filename, str) or not pattern.fullmatch(filename):
+                rep.err(where, f"некоректне ім'я файлу в index.json.{section}[{pos}]: {filename!r}")
+                continue
+            if filename in seen:
+                rep.err(where, f"дубль аудіофайлу в index.json: {filename}")
+                continue
+            if not isinstance(phrase, str) or not phrase.strip():
+                rep.err(where, f"порожній або некоректний текст для {filename}")
+                continue
+            seen.add(filename)
+            clean_entries.append(entry)
+        clean[section] = clean_entries
+    return clean
 
 
 def load_lessons(rep: Report) -> dict[str, Path]:
@@ -143,10 +187,8 @@ def check_lesson(lid: str, path: Path, rep: Report) -> None:
 
     idx_path = AUDIO / lid / "index.json"
     if idx_path.exists():
-        try:
-            index = json.loads(idx_path.read_text(encoding="utf-8"))
-        except json.JSONDecodeError as e:
-            rep.err(f"L{lid}", f"index.json невалідний: {e}")
+        index = read_audio_index(idx_path, f"L{lid}", rep)
+        if index is None:
             return
         have_slow = {e["file"] for e in index.get("slow", [])}
         have_norm = {e["file"] for e in index.get("normal", [])}
@@ -186,10 +228,8 @@ def check_audio(lessons: dict[str, Path], rep: Report) -> None:
         if not idx.exists():
             rep.err(f"audio/{d.name}", "немає index.json")
             continue
-        try:
-            index = json.loads(idx.read_text(encoding="utf-8"))
-        except json.JSONDecodeError as e:
-            rep.err(f"audio/{d.name}", f"index.json невалідний: {e}")
+        index = read_audio_index(idx, f"audio/{d.name}", rep)
+        if index is None:
             continue
         known = {e["file"] for e in index.get("slow", []) + index.get("normal", [])}
         for mp3 in sorted(d.glob("*.mp3")):

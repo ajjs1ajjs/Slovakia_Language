@@ -373,7 +373,8 @@ def build_board(lid, items):
                 c.setFont("Arial", 9)
                 c.setFillGray(0.35)
                 c.drawString(sx0 + 52, sy0 + 9, "hrať / слухай")
-                assert sx0 + SPK_W <= x1 and sy0 + SPK_H <= y1, "динамік виліз за клітинку"
+                if sx0 + SPK_W > x1 or sy0 + SPK_H > y1:
+                    raise RuntimeError("динамік виходить за межі клітинки аудіодошки")
                 placements.append((0, (sx0, sy0, sx0 + SPK_W, sy0 + SPK_H), e["file"]))
                 c.setFont("Arial", 8)
                 c.setFillGray(0.45)
@@ -392,7 +393,8 @@ def build_board(lid, items):
     c.save()
     per = COLS * ROWS
     fixed = [((i // per), rect, fn) for i, (_, rect, fn) in enumerate(placements)]
-    assert len(fixed) == total
+    if len(fixed) != total:
+        raise RuntimeError(f"placements mismatch: {len(fixed)} != {total}")
     return path, fixed
 
 
@@ -508,7 +510,8 @@ def lesson_pdf(lid: str, md_path: Path):
     sounds = sum(1 for p in back.pages for a in (p.get("/Annots") or [])
                  if str(a.get_object().get("/Subtype")) == "/Sound")
     print(f"[{lid}] pdf={out.stat().st_size//1024}KB zvukov={nplay} back={sounds}")
-    assert sounds == nplay, f"[{lid}] sound annots mismatch!"
+    if sounds != nplay:
+        raise RuntimeError(f"[{lid}] sound annotations mismatch: {sounds} != {nplay}")
 
 
 def collect():
@@ -714,7 +717,8 @@ def build_full(lessons):
         starts[m["id"]] = acc
         acc += m["npages"]
     f2, toc_links = build_front(lessons, starts)
-    assert len(R(str(f2)).pages) == F, "front reflow!"
+    if len(R(str(f2)).pages) != F:
+        raise RuntimeError("front matter page count changed between TOC passes")
     credits_pdf = build_credits()
     w = PdfWriter()
     w.append(R(str(f2)))
@@ -742,7 +746,8 @@ def build_full(lessons):
                  if str(a.get_object().get("/Subtype")) == "/Sound")
     exp = expected_sounds(lessons)
     print(f"[FULL] pages={len(back.pages)} speakers={sounds} size={out.stat().st_size//1024//1024}MB")
-    assert sounds == exp, f"speakers {sounds} != {exp}"
+    if sounds != exp:
+        raise RuntimeError(f"sound annotations mismatch: {sounds} != {exp}")
 
 
 if __name__ == "__main__":

@@ -8,9 +8,9 @@
 > (CC BY, CC BY-SA, CC0, Public Domain) з атрибуцією в `assets/foto/SOURCES_*.md`.
 
 **Готові формати курсу:**
-- 📥 **Повний PDF одним файлом:** [Slovak-0-B2-full.pdf](https://github.com/ajjs1ajjs/Slovakia_Language/releases/download/v1.3.0/Slovak-0-B2-full.pdf) (111 лекцій, звук всередині, клікабельний зміст, атрибуція фото)
-- 🃏 **Колода карток Anki:** [Slovak-0-B2.apkg](https://github.com/ajjs1ajjs/Slovakia_Language/releases/download/v1.3.0/Slovak-0-B2.apkg) (1300+ слів зі звуком та IPA)
-- 🌐 **Автономний веб-плеєр:** [Slovak-0-B2-web.zip](https://github.com/ajjs1ajjs/Slovakia_Language/releases/download/v1.3.0/Slovak-0-B2-web.zip) — працює у будь-якому браузері (телефон, macOS, Linux, Windows) без Adobe Reader
+- 📥 **Повний PDF одним файлом:** [Slovak-0-B2-full.pdf](https://github.com/ajjs1ajjs/Slovakia_Language/releases/download/v1.4.0/Slovak-0-B2-full.pdf) (111 лекцій, звук всередині, клікабельний зміст, атрибуція фото)
+- 🃏 **Колода карток Anki:** [Slovak-0-B2.apkg](https://github.com/ajjs1ajjs/Slovakia_Language/releases/download/v1.4.0/Slovak-0-B2.apkg) (1300+ слів зі звуком та IPA)
+- 🌐 **Автономний веб-плеєр:** [Slovak-0-B2-web.zip](https://github.com/ajjs1ajjs/Slovakia_Language/releases/download/v1.4.0/Slovak-0-B2-web.zip) — працює у будь-якому браузері (телефон, macOS, Linux, Windows) без Adobe Reader
 - `build/Slovak-0-B2-full.pdf` — те саме, збирається локально (у git не лежить: збірки відтворюються з контенту, а готові артефакти роздаються через Releases).
   Як слухати в PDF: в кінці кожної лекції — аудіо-дошка: клік по **динаміку** біля фрази грає голос
   (потрібен безкоштовний Adobe Acrobat Reader; у браузерах і на мобільних зручніше відкрити веб-версію).
@@ -30,6 +30,11 @@ python tools/build_pdf.py --full             # + обкладинка, клік�
 python tools/verify_pdf.py build/pdf/004.pdf --expect-audio 004   # звірити звуки з index.json
 python tools/build_web.py --bundle           # інтерактивний веб-курс → build/web/index.html
 python tools/build_anki.py                   # колода Anki → build/Slovak-0-B2.apkg
+python tools/verify_anki.py                  # перевірити ZIP, SQLite та аудіо Anki
+python tools/verify_web.py                   # перевірити 111 лекцій і ресурси web bundle
+python tools/verify_pdf.py --all             # перевірити всі 111 PDF
+python tools/verify_pdf.py --course          # перевірити повний PDF курсу
+python -m unittest discover -s tests -v      # регресійні тести генераторів
 ```
 
 Потрібен **Python 3.9+** (перевірено на 3.12 / 3.14) і шрифт DejaVu Sans, Arial або Liberation Sans
@@ -58,7 +63,7 @@ python tools/build_anki.py                   # колода Anki → build/Slova
 
 ## Перевірки
 
-`python tools/check_course.py` запускається в CI на кожен push і PR. Він валить збірку, якщо:
+CI на кожен push і PR запускає контентний лінтер, unit-тести, аудит залежностей, збірку й перевірку всіх 111 PDF, повного PDF, web bundle та Anki. Контентний лінтер валить збірку, якщо:
 - у лекції немає обов'язкової секції (FOTO / SLOVÍČKA / GRAMATIKA / VÝSLOVNOSŤ / CVIČENIA) або ключів до вправ;
 - посилання на `assets/foto/*.jpg` або `slow-NN.mp3` не резолвиться;
 - лишились заглушки («Поки фото», «згенеруємо пізніше») або легасі-ідентифікатори `T01-01`;

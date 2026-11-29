@@ -13,6 +13,7 @@ import re
 import shutil
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -36,8 +37,48 @@ def load_sources() -> dict[str, tuple[str, str]]:
             if line.startswith("|") and not line.startswith("| file") and not line.startswith("|---"):
                 cols = [c.strip() for c in line.strip("|").split("|")]
                 if len(cols) >= 4:
-                    info[cols[0]] = (cols[2], cols[3])
+                    url = cols[2]
+                    parsed = urlsplit(url)
+                    if parsed.scheme.lower() in {"http", "https"} and parsed.netloc:
+                        info[cols[0]] = (url, cols[3])
     return info
+
+
+def load_audio_index(path: Path, lesson_id: str) -> dict[str, list[dict[str, str]]]:
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise ValueError(f"[{lesson_id}] не вдалося прочитати {path}: {exc}") from exc
+    if not isinstance(data, dict):
+        raise ValueError(f"[{lesson_id}] audio index має бути JSON-об'єктом")
+
+    result: dict[str, list[dict[str, str]]] = {}
+    seen: set[str] = set()
+    for section in ("slow", "normal"):
+        if section not in data:
+            raise ValueError(f"[{lesson_id}] audio index не містить секцію {section}")
+        entries = data.get(section, [])
+        if not isinstance(entries, list):
+            raise ValueError(f"[{lesson_id}] audio index.{section} має бути масивом")
+        clean_entries = []
+        for entry in entries:
+            if not isinstance(entry, dict):
+                raise ValueError(f"[{lesson_id}] audio index.{section} містить некоректний запис")
+            filename, phrase = entry.get("file"), entry.get("text")
+            expected_prefix = "slow" if section == "slow" else "dialog"
+            if not isinstance(filename, str) or not re.fullmatch(rf"{expected_prefix}-\d{{2}}\.mp3", filename):
+                raise ValueError(f"[{lesson_id}] некоректне ім'я аудіофайлу в index.json: {filename!r}")
+            if filename in seen:
+                raise ValueError(f"[{lesson_id}] дубль аудіофайлу в index.json: {filename}")
+            seen.add(filename)
+            if not isinstance(phrase, str) or not phrase.strip():
+                raise ValueError(f"[{lesson_id}] текст аудіозапису {filename} порожній або некоректний")
+            audio_path = ROOT / "assets" / "audio" / lesson_id / filename
+            if not audio_path.is_file():
+                raise ValueError(f"[{lesson_id}] немає аудіофайлу {filename}")
+            clean_entries.append({"file": filename, "text": phrase})
+        result[section] = clean_entries
+    return result
 
 
 def inline_html(s: str) -> str:
@@ -58,7 +99,7 @@ def render_lesson_html(lid: str, md_path: Path, asset_prefix: str, sources: dict
     lines = md_path.read_text(encoding="utf-8").splitlines()
     title = next((ln[2:].strip() for ln in lines if ln.startswith("# ")), md_path.stem)
     idx_path = ROOT / "assets" / "audio" / lid / "index.json"
-    audio_idx = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() else {"slow": [], "normal": []}
+    audio_idx = load_audio_index(idx_path, lid) if idx_path.exists() else {"slow": [], "normal": []}
     norm_files = [e["file"] for e in audio_idx.get("normal", [])]
 
     parts: list[str] = []
@@ -164,7 +205,7 @@ def render_lesson_html(lid: str, md_path: Path, asset_prefix: str, sources: dict
                 url, lic = sources.get(fn, ("", ""))
                 credit = f" · <a href='{html.escape(url)}' target='_blank' rel='noopener'>{html.escape(lic)}</a>" if url else ""
                 parts.append(
-                    f"<figure><img src='{asset_prefix}/foto/{fn}' loading='lazy' alt='{html.escape(title)}'>"
+                    f"<figure><img src='{asset_prefix}/foto/{fn}' loading='lazy' alt='{html.escape(title, quote=True)}'>"
                     f"<figcaption>{inline_html(cap)}{credit}</figcaption></figure>"
                 )
             continue
@@ -218,11 +259,18 @@ def render_lesson_html(lid: str, md_path: Path, asset_prefix: str, sources: dict
 
 
 def build_web(bundle: bool) -> None:
+    if OUT.is_symlink() or OUT.parent.is_symlink():
+        raise RuntimeError(f"відмова збирати вебкурс через symlink у build output: {OUT}")
     OUT.mkdir(parents=True, exist_ok=True)
     if bundle:
         asset_prefix = "assets"
+        assets_root = OUT / "assets"
+        if assets_root.is_symlink():
+            raise RuntimeError(f"відмова використовувати symlink у build output: {assets_root}")
         for sub in ("foto", "audio"):
-            dst = OUT / "assets" / sub
+            dst = assets_root / sub
+            if dst.is_symlink():
+                raise RuntimeError(f"відмова перезаписувати symlink у build output: {dst}")
             if dst.exists():
                 shutil.rmtree(dst)
             shutil.copytree(ROOT / "assets" / sub, dst)
@@ -327,7 +375,11 @@ blockquote {{ border-left:4px solid var(--blue); margin:8px 0; padding:4px 12px;
 <script>
 const LESSONS = {data_json};
 let activeLevel = 'ALL', query = '', currentIdx = 0;
-let doneSet = new Set(JSON.parse(localStorage.getItem('sk_done') || '[]'));
+let doneSet = new Set();
+try {{
+  const saved = JSON.parse(localStorage.getItem('sk_done') || '[]');
+  if (Array.isArray(saved)) doneSet = new Set(saved.filter(x => typeof x === 'string'));
+}} catch {{ /* Ignore invalid or unavailable local progress storage. */ }}
 const player = new Audio();
 let activeBtn = null;
 
@@ -347,22 +399,43 @@ document.addEventListener('click', (e) => {{
 
 function renderTabs() {{
   const lvls = ['ALL', 'A0', 'A1', 'A2', 'B1', 'B2'];
-  document.getElementById('lvlTabs').innerHTML = lvls.map(l =>
-    `<button class="${{l===activeLevel?'active':''}}" onclick="setLvl('${{l}}')">${{l==='ALL'?'Усі':l}}</button>`
-  ).join('');
+  const tabs = document.getElementById('lvlTabs');
+  tabs.replaceChildren();
+  for (const level of lvls) {{
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = level === activeLevel ? 'active' : '';
+    button.textContent = level === 'ALL' ? 'Усі' : level;
+    button.addEventListener('click', () => {{ activeLevel = level; renderTabs(); renderNav(); }});
+    tabs.append(button);
+  }}
 }}
-window.setLvl = (l) => {{ activeLevel = l; renderTabs(); renderNav(); }};
 
 function renderNav() {{
   const q = query.toLowerCase();
   const filtered = LESSONS.filter(x => (activeLevel==='ALL' || x.level===activeLevel) && (!q || x.title.toLowerCase().includes(q) || x.id.includes(q)));
-  document.getElementById('navList').innerHTML = filtered.map(x => {{
+  const nav = document.getElementById('navList');
+  nav.replaceChildren();
+  filtered.forEach(x => {{
     const idx = LESSONS.indexOf(x);
-    return `<button class="nav-item ${{idx===currentIdx?'active':''}}" onclick="openLesson(${{idx}})">
-      <span class="lid">${{x.id}}</span><span>${{x.title.replace(/^\\d+\\s*/, '')}}</span>
-      ${{doneSet.has(x.id)?'<span class="done">✓</span>':''}}
-    </button>`;
-  }}).join('');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'nav-item' + (idx === currentIdx ? ' active' : '');
+    const id = document.createElement('span');
+    id.className = 'lid';
+    id.textContent = x.id;
+    const title = document.createElement('span');
+    title.textContent = x.title.replace(/^\\d+\\s*/, '');
+    button.append(id, title);
+    if (doneSet.has(x.id)) {{
+      const done = document.createElement('span');
+      done.className = 'done';
+      done.textContent = '✓';
+      button.append(done);
+    }}
+    button.addEventListener('click', () => openLesson(idx));
+    nav.append(button);
+  }});
   document.getElementById('progressText').textContent = `Прогрес: ${{doneSet.size}} / ${{LESSONS.length}}`;
 }}
 
@@ -385,7 +458,7 @@ window.openLesson = (idx) => {{
 document.getElementById('doneBtn').onclick = () => {{
   const id = LESSONS[currentIdx].id;
   if (doneSet.has(id)) doneSet.delete(id); else doneSet.add(id);
-  localStorage.setItem('sk_done', JSON.stringify([...doneSet]));
+  try {{ localStorage.setItem('sk_done', JSON.stringify([...doneSet])); }} catch {{ /* Storage may be disabled or full. */ }}
   openLesson(currentIdx);
 }};
 document.getElementById('prevBtn').onclick = () => openLesson(currentIdx - 1);

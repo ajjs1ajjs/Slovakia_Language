@@ -70,6 +70,8 @@ async def synth(text, voice, rate, out: Path):
 
 
 async def build_lesson(lid: str, only_plan=False):
+    if not re.fullmatch(r"\d{3}", lid):
+        raise ValueError(f"некоректний ID лекції: {lid!r}")
     src = SCRIPTS / f"{lid}.txt"
     if not src.exists():
         raise FileNotFoundError(f"нема скрипта {src}")
@@ -90,10 +92,13 @@ async def build_lesson(lid: str, only_plan=False):
             tasks.append(synth(phrase, voice, "+0%", AUDIO / lid / fn))
     if tasks:
         await asyncio.gather(*tasks)
-    adir = AUDIO / lid
-    adir.mkdir(parents=True, exist_ok=True)
-    (adir / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"[{lid}] OK: {adir} (slow={len(slow)}, dialog={len(normal)})")
+    if not only_plan:
+        adir = AUDIO / lid
+        adir.mkdir(parents=True, exist_ok=True)
+        (adir / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"[{lid}] OK: {adir} (slow={len(slow)}, dialog={len(normal)})")
+    else:
+        print(f"[{lid}] PLAN OK (slow={len(slow)}, dialog={len(normal)})")
 
 
 async def main():
