@@ -1,0 +1,118 @@
+name: Release
+
+# Fast manual GitHub-hosted release for Slovakia_Language (public repo —
+# unlimited Actions minutes). Builds full course PDF, bundled Web archive and
+# Anki deck with pip cache, verifies sizes & SHA-256, publishes `v<ver>` to
+# this repo and (when PUBLIC_RELEASE_TOKEN is set) mirrors `slovakia-v<ver>`
+# into ajjs1ajjs/dist.
+
+on:
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: 'Version bump'
+        type: choice
+        options: [patch, minor, major]
+        default: patch
+      version:
+        description: 'Explicit X.Y.Z (overrides bump)'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-slovakia
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Build PDF + Web + Anki and publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies and fonts
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check -r requirements.txt
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core fonts-liberation zip
+
+      - name: Resolve next version
+        id: ver
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_VERSION: ${{ inputs.version }}
+          BUMP: ${{ inputs.bump || 'patch' }}
+        run: |
+          set -euo pipefail
+          if [ -n "${INPUT_VERSION:-}" ]; then
+            [[ "$INPUT_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::version must be X.Y.Z"; exit 1; }
+            NEXT="$INPUT_VERSION"
+          else
+            LATEST=$(git tag -l 'v*' | sed -nE 's/^v([0-9]+\.[0-9]+\.[0-9]+)$/\1/p' | sort -V | tail -n1 || true)
+            [ -n "$LATEST" ] || LATEST="0.0.0"
+            NEXT=$(echo "$LATEST" | awk -F. -v b="${BUMP:-patch}" '{ if (b=="major") printf "%d.0.0",$1+1; else if (b=="minor") printf "%d.%d.0",$1,$2+1; else printf "%d.%d.%d",$1,$2,$3+1 }')
+          fi
+          echo "version=$NEXT" >> "$GITHUB_OUTPUT"
+          echo "tag=v${NEXT}" >> "$GITHUB_OUTPUT"
+          echo "dist_tag=slovakia-v${NEXT}" >> "$GITHUB_OUTPUT"
+          echo "Releasing v${NEXT}"
+
+      - name: Build PDF, Web bundle and Anki deck
+        run: |
+          set -euo pipefail
+          python tools/build_pdf.py --full
+          python tools/build_web.py --bundle
+          python tools/build_anki.py
+
+      - name: Package and verify artifacts
+        run: |
+          set -euo pipefail
+          mkdir -p release
+          PDF=$(find build -maxdepth 2 -type f -name '*full*.pdf' | head -n1)
+          test -n "$PDF" && test -s "$PDF"
+          cp "$PDF" release/Slovak-0-B2-full.pdf
+          test -s build/Slovak-0-B2.apkg
+          cp build/Slovak-0-B2.apkg release/Slovak-0-B2.apkg
+          test -s build/web/index.html
+          (cd build/web && zip -qr ../../release/Slovak-0-B2-web.zip .)
+          test -s release/Slovak-0-B2-web.zip
+          (cd release && sha256sum Slovak-0-B2-full.pdf Slovak-0-B2-web.zip Slovak-0-B2.apkg > SHA256SUMS.txt && sha256sum -c SHA256SUMS.txt)
+          ls -lh release/
+
+      - name: Publish release in ajjs1ajjs/Slovakia_Language
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.ver.outputs.tag }}
+          VERSION: ${{ steps.ver.outputs.version }}
+        run: |
+          set -euo pipefail
+          git tag -f -a "$TAG" -m "Slovenčina 0→B2 v${VERSION}"
+          git push -f origin "refs/tags/$TAG"
+          gh release create "$TAG" release/* \
+            --title "Slovenčina 0→B2 v${VERSION} — PDF + Web + Anki" \
+            --notes "Повний курс словацької мови 0→B2 (PDF, автономний Web-курс, колода Anki + SHA256SUMS)."
+
+      - name: Mirror PDF release to ajjs1ajjs/dist
+        if: ${{ env.HAS_DIST_TOKEN == 'true' }}
+        env:
+          HAS_DIST_TOKEN: ${{ secrets.PUBLIC_RELEASE_TOKEN != '' }}
+          GH_TOKEN: ${{ secrets.PUBLIC_RELEASE_TOKEN }}
+          DIST_TAG: ${{ steps.ver.outputs.dist_tag }}
+          VERSION: ${{ steps.ver.outputs.version }}
+        run: |
+          set -euo pipefail
+          gh release create "$DIST_TAG" release/Slovak-0-B2-full.pdf release/SHA256SUMS.txt \
+            --repo ajjs1ajjs/dist \
+            --title "Slovenčina 0→B2 v${VERSION}" \
+            --notes "Повний курс словацької мови 0→B2 (PDF). Повний комплект (Web + Anki): https://github.com/ajjs1ajjs/Slovakia_Language/releases/tag/v${VERSION}"
