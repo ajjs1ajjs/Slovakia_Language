@@ -1,0 +1,41 @@
+name: Verify dist publishing credential
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ secrets.PUBLIC_RELEASE_TOKEN }}
+      DIST_REPO: ajjs1ajjs/dist
+    steps:
+      - name: Create a private draft, upload an asset, and remove the draft
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag="rotation-probe-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          fixture="$(mktemp -d)"
+          printf '%s\n' "$tag" > "$fixture/proof.txt"
+          created=0
+          cleanup() {
+            if [[ "$created" == "1" ]]; then
+              gh release delete "$tag" --repo "$DIST_REPO" --yes
+            fi
+            rm -rf "$fixture"
+          }
+          trap cleanup EXIT
+          gh release create "$tag" --repo "$DIST_REPO" --draft --latest=false \
+            --title 'Temporary publishing credential check' --notes 'Draft used to verify release asset permissions.'
+          created=1
+          gh release upload "$tag" "$fixture/proof.txt" --repo "$DIST_REPO"
+          mkdir "$fixture/download"
+          gh release download "$tag" --repo "$DIST_REPO" --pattern proof.txt --dir "$fixture/download"
+          cmp "$fixture/proof.txt" "$fixture/download/proof.txt"
+          test "$(gh release view "$tag" --repo "$DIST_REPO" --json isDraft --jq .isDraft)" = true
+          gh release delete "$tag" --repo "$DIST_REPO" --yes
+          created=0
+          echo 'Verified workflow secret access to create, upload, read and clean up a draft in dist.'
