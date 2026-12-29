@@ -1,51 +1,51 @@
 {
  "slow": [
   {
-   "text": "veľký, väčší, najväčší.",
+   "text": "veľký — väčší — najväčší",
    "file": "slow-01.mp3"
   },
   {
-   "text": "malý, menší, najmenší.",
+   "text": "malý — menší — najmenší",
    "file": "slow-02.mp3"
   },
   {
-   "text": "dobrý, lepší, najlepší.",
+   "text": "dobrý — lepší — najlepší",
    "file": "slow-03.mp3"
   },
   {
-   "text": "zlý, horší, najhorší.",
+   "text": "zlý — horší — najhorší",
    "file": "slow-04.mp3"
   },
   {
-   "text": "lacný, lacnejší, najlacnejší.",
+   "text": "lacný — lacnejší",
    "file": "slow-05.mp3"
   },
   {
-   "text": "drahý, drahší, najdrahší.",
+   "text": "drahý — drahší",
    "file": "slow-06.mp3"
   },
   {
-   "text": "rýchly, rýchlejší, najrýchlejší.",
+   "text": "rýchly — rýchlejší",
    "file": "slow-07.mp3"
   },
   {
-   "text": "ako. než.",
+   "text": "ako, než",
    "file": "slow-08.mp3"
   },
   {
-   "text": "oveľa.",
+   "text": "oveľa",
    "file": "slow-09.mp3"
   },
   {
-   "text": "trochu.",
+   "text": "trochu",
    "file": "slow-10.mp3"
   },
   {
-   "text": "rovnako.",
+   "text": "rovnako",
    "file": "slow-11.mp3"
   },
   {
-   "text": "ten istý.",
+   "text": "ten istý",
    "file": "slow-12.mp3"
   }
  ],

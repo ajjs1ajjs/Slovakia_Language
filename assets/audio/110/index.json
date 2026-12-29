@@ -1,32 +1,52 @@
 {
  "slow": [
   {
-   "text": "Práca. Firma.",
+   "text": "práca, zamestnanie",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Učiteľ. Lekár. Vodič.",
+   "text": "učiteľ, lekár, vodič",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Kuchár. Predavač.",
+   "text": "kuchár, predavač, čašník",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Pracujem. Pracuješ. Pracujú.",
+   "text": "pracovať, robiť",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Robím. Robíš. Robia.",
+   "text": "pracujem ako",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Hľadám prácu.",
+   "text": "firma, kancelária, továreň",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Kde pracuješ?",
+   "text": "kolega, šéf",
    "file": "slow-07.mp3"
+  },
+  {
+   "text": "plat, peniaze",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "nezamestnaný",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "hľadám prácu",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "kde pracuješ?",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "som, nie som",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

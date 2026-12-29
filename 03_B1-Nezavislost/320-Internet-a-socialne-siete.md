@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Говорити про інтернет-звички, безпеку онлайн, написати пост.
 
 ### 1. FOTO
-`assets/foto/320.jpg` — смартфон із соцмережами, ноутбук, навушники. Асоціація: онлайн-життя.
+`assets/foto/320.jpg` — смартфон у руці перед відкритим ноутбуком. Асоціація: онлайн-життя.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| sieť | мережа | [si̯ɛc] | сєць | dialog-01.mp3 |
-| príspevok | допис | [ˈpriːspɛvok] | прі́спевок | slow-01.mp3 |
-| zdieľať | поширювати, шерити | [ˈzɟɛʎac] | здє́ляць | — |
-| sledovateľ | підписник | [ˈslɛdovatɛʎ] | сле́доватєль | — |
-| heslo | пароль | [ˈɦɛslo] | ге́сло | slow-02.mp3 |
-| súkromie | приватність | [ˈsuːkromi̯ɛ] | су́кроміє | slow-03.mp3 |
-| podvod | шахрайство | [ˈpodvot] | по́двод | dialog-04.mp3 |
-| nahlásiť | поскаржитись (зарепортити) | [ˈnaɦlaːsic] | на-гла́сіць | — |
-| zablokovať | заблокувати | [ˈzablokovac] | за́блоковаць | slow-04.mp3 |
-| pripojiť sa (na wifi) | підключитися | [ˈpripojic sa] | прі́поїць са | — |
-| stiahnuť | завантажити | [ˈscɛɦnuːc] | стя́гнуть | — |
-| závislosť | залежність | [ˈzaːvislosc] | за́віслость | — |
+| sieť | мережа | [si̯ɛc] | СЄЦЬ | slow-01.mp3 |
+| príspevok | допис | [ˈpriːspɛvok] | ПРІ-спе-вок | slow-02.mp3 |
+| zdieľať | поширювати, шерити | [ˈzɟɛʎac] | ЗДЄ-ляць | slow-03.mp3 |
+| sledovateľ | підписник | [ˈslɛdovatɛʎ] | СЛЕ-до-ва-тєль | slow-04.mp3 |
+| heslo | пароль | [ˈɦɛslo] | ГЕ-сло | slow-05.mp3 |
+| súkromie | приватність | [ˈsuːkromi̯ɛ] | СУ-кро-мі-є | slow-06.mp3 |
+| podvod | шахрайство | [ˈpodvot] | ПО-двод | slow-07.mp3 |
+| nahlásiť | поскаржитись (зарепортити) | [ˈnaɦlaːsic] | на-ГЛА-сіць | slow-08.mp3 |
+| zablokovať | заблокувати | [ˈzablokovac] | ЗА-бло-ко-ваць | slow-09.mp3 |
+| pripojiť sa (na wifi) | підключитися | [ˈpripojic sa] | ПРІ-по-їць са | slow-10.mp3 |
+| stiahnuť | завантажити | [ˈscɛɦnuːc] | СТЯ-гнуть | slow-11.mp3 |
+| závislosť | залежність | [ˈzaːvislosc] | ЗА-ві-слость | slow-12.mp3 |
 
 ### 3. GRAMATIKA: «aby + minulý čas» pre účel na internete (rozšírenie)
 Правило: мета дії — **aby som/si... + l-ové príčestie**.

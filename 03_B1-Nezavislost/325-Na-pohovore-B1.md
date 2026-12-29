@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Пройти співбесіду: представити досвід, відповісти на типові питання.
 
 ### 1. FOTO
-`assets/foto/325.jpg` — співбесіда в офісі, рукостискання. Асоціація: прийом на роботу.
+`assets/foto/325.jpg` — співбесіда: троє людей із документами за столом. Асоціація: прийом на роботу.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| pohovor | співбесіда | [ˈpoɦovor] | по́говор | slow-01.mp3 |
-| životopis | резюме | [ˈʒivotopis] | жи́вотопіс | — |
-| prax | досвід, практика | [praks] | пракс | slow-02.mp3 |
-| vzdelanie | освіта | [ˈvzɟɛlaɲi̯ɛ] | вздє́ланіє | slow-03.mp3 |
-| silná stránka | сильна сторона | [ˈsilnaː ˈstraːnka] | сі́лна стра́нка | — |
-| slabá stránka | слабка сторона | [ˈslabaː] | сла́ба | — |
-| nástup | вихід (на роботу) | [ˈnaːstup] | на́ступ | — |
-| platové očakávania | зарплатні очікування | [ˈplatovɛː] | пла́тове | — |
-| pracovná doba | робочий час | [ˈpratsovnaː ˈdoba] | пра́цовна до́ба | — |
-| home office | віддалена робота | [ɦoum ˈofis] | гоум-о́фіс | — |
-| uchádzač | кандидат | [ˈuxaːdʒaːtʃ] | у́хадзач | — |
-| prijať / odmietnuť | прийняти / відхилити | [ˈprijac] | прі́яць | — |
+| pohovor | співбесіда | [ˈpoɦovor] | ПО-го-вор | slow-01.mp3 |
+| životopis | резюме | [ˈʒivotopis] | ЖИ-во-то-піс | slow-02.mp3 |
+| prax | досвід, практика | [praks] | ПРАКС | slow-03.mp3 |
+| vzdelanie | освіта | [ˈvzɟɛlaɲi̯ɛ] | ВЗДЄ-ла-ні-є | slow-04.mp3 |
+| silná stránka | сильна сторона | [ˈsilnaː ˈstraːnka] | СІ-лна СТРА-нка | slow-05.mp3 |
+| slabá stránka | слабка сторона | [ˈslabaː] | СЛА-ба | slow-06.mp3 |
+| nástup | вихід (на роботу) | [ˈnaːstup] | НА-ступ | slow-07.mp3 |
+| platové očakávania | зарплатні очікування | [ˈplatovɛː] | ПЛА-то-ве | slow-08.mp3 |
+| pracovná doba | робочий час | [ˈpratsovnaː ˈdoba] | ПРА-цо-вна ДО-ба | slow-09.mp3 |
+| home office | віддалена робота | [ɦoum ˈofis] | го-у-МО-фіс | slow-10.mp3 |
+| uchádzač | кандидат | [ˈuxaːdʒaːtʃ] | У-ха-дзач | slow-11.mp3 |
+| prijať / odmietnuť | прийняти / відхилити | [ˈprijac] | ПРІ-яць | slow-12.mp3 |
 
 ### 3. GRAMATIKA: minulé časy pre skúsenosti — «pracoval som 3 roky»
 Правило: досвід = **minulý čas + dĺžka**: pracoval som, študovala som, viedol som.
@@ -48,7 +48,7 @@
 ### 5. VÝSLOVNOSŤ / Аудіограма
 - Інтонація впевненості: рівний спокійний тон, спад у фактах.
 - Зв'язне мовлення: «5-ročnú prax» — [pɛc rotʃnuː praks], числа чітко.
-- Довготи: nástup [naː-], uchádzač [xaː-], vzdelanie — [vzɟ] м'яко.
+- Довготи: nástup [naː-], uchádzač [xaː-], vzdelanie — [vzc] м'яко.
 - Наголос: завжди на 1-й склад.
 - Audio-script: `assets/audio-scripts/325.txt`
 

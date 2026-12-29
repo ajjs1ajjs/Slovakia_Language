@@ -1,64 +1,52 @@
 {
  "slow": [
   {
-   "text": "mlieko.",
+   "text": "mlieko",
    "file": "slow-01.mp3"
   },
   {
-   "text": "chlieb.",
+   "text": "chlieb",
    "file": "slow-02.mp3"
   },
   {
-   "text": "piatok.",
+   "text": "piatok",
    "file": "slow-03.mp3"
   },
   {
-   "text": "sviatok.",
+   "text": "sviatok",
    "file": "slow-04.mp3"
   },
   {
-   "text": "miesto.",
+   "text": "miesto",
    "file": "slow-05.mp3"
   },
   {
-   "text": "pieseň.",
+   "text": "pieseň",
    "file": "slow-06.mp3"
   },
   {
-   "text": "milujem.",
+   "text": "milujem",
    "file": "slow-07.mp3"
   },
   {
-   "text": "stôl.",
+   "text": "stôl",
    "file": "slow-08.mp3"
   },
   {
-   "text": "kôň.",
+   "text": "kôň",
    "file": "slow-09.mp3"
   },
   {
-   "text": "nôž.",
+   "text": "nôž",
    "file": "slow-10.mp3"
   },
   {
-   "text": "krásny.",
+   "text": "krásny",
    "file": "slow-11.mp3"
   },
   {
-   "text": "múdry.",
+   "text": "múdry",
    "file": "slow-12.mp3"
-  },
-  {
-   "text": "Mlieko je na stole.",
-   "file": "slow-13.mp3"
-  },
-  {
-   "text": "V piatok je sviatok.",
-   "file": "slow-14.mp3"
-  },
-  {
-   "text": "Krásny kôň.",
-   "file": "slow-15.mp3"
   }
  ],
  "normal": [

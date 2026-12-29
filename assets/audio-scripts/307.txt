@@ -2,12 +2,18 @@ LEKCIA 307 — Médiá a správy / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-správa. [пауза] správa.
-zdroj. [пауза] zdroj.
-hoax. [пауза] hoax.
-moderátor. [пауза] moderátor.
-Over si zdroj.
-V správach hovorili, že bude pršať.
+správa
+tlač
+spravodajstvo
+titulka
+zdroj
+overiť informáciu
+falošná správa
+reklama
+vysielať
+moderátor
+čítať medzi riadkami
+verejná mienka
 
 [NORMAL]
 — Počul si dnešné správy?

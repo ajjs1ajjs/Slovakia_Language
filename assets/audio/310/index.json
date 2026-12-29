@@ -1,28 +1,52 @@
 {
  "slow": [
   {
-   "text": "oslava.",
+   "text": "oslava",
    "file": "slow-01.mp3"
   },
   {
-   "text": "gratulovať.",
+   "text": "narodeniny",
    "file": "slow-02.mp3"
   },
   {
-   "text": "prípitok.",
+   "text": "gratulovať",
    "file": "slow-03.mp3"
   },
   {
-   "text": "torta.",
+   "text": "priať",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Prajem ti všetko najlepšie!",
+   "text": "prípitok",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Na zdravie!",
+   "text": "torta",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "sviečka",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "pozvánka",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "hostiteľ",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "usadiť sa",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "obslúžiť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "veselo",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

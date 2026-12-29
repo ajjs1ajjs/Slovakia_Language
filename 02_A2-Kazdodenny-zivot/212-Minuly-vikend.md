@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** розповісти про вихідні: неправильні дієслова + заперечення.
 
 ### 1. FOTO
-`assets/foto/212.jpg` — друзі біля мангалу ввечері. Асоціація: `víkend` = був класний.
+`assets/foto/212.jpg` — садиба з альтанкою для гриля та дитячим майданчиком. Асоціація: `víkend` = відпочинок за містом.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)
@@ -15,9 +15,9 @@
 | kúpiť — kúpil som | купити — я купив | [ˈkuːpic] | КУУ-піць | slow-05.mp3 |
 | variť — varil som | готувати — я готував | [ˈvaril sɔm] | ВА-ріл сом | slow-06.mp3 |
 | pozerať — pozeral som | дивитись — я дивився | [ˈpɔzɛral sɔm] | ПО-зе-рал сом | slow-07.mp3 |
-| hrať — hral som | грати — я грав | [ɦrac] | граць | slow-08.mp3 |
+| hrať — hral som | грати — я грав | [ɦrac] | ГРАЦЬ | slow-08.mp3 |
 | smiať sa — smial som sa | сміятись — я сміявся | [ˈsmɪac sa] | СМІ-аць са | slow-09.mp3 |
-| nikde / nikto | ніде / ніхто | [ˈɲigɟɛ] / [ˈɲiktɔ] | НІ-ґ-дє / НІ-кто | slow-10.mp3 |
+| nikde / nikto | ніде / ніхто | [ˈɲigdɛ] / [ˈɲiktɔ] | НІ-ґ-дє / НІ-кто | slow-10.mp3 |
 | spolu | разом | [ˈspɔlu] | СПО-лу | slow-11.mp3 |
 | skvelý | чудовий | [ˈskvɛliː] | СКВЕ-лі | slow-12.mp3 |
 
@@ -32,7 +32,7 @@
 Заперечення: `ne-` разом: `nebol som, nerobil som, nevidel som`.
 Приклади:
 1. Nestretol som nikoho. [ˈnɛstrɛtɔl sɔm ˈɲikɔɦɔ] — Я нікого не зустрів.
-2. Nikde sme neboli. [ˈɲigɟɛ smɛ ˈnɛbɔli] — Ми ніде не були.
+2. Nikde sme neboli. [ˈɲigdɛ smɛ ˈnɛbɔli] — Ми ніде не були.
 3. Nevaril som, boli sme v reštaurácii. [ˈnɛvaril sɔm ˈbɔli smɛ f ˈrɛʃtauraːtsɪi] — Не готував, ми були в ресторані.
 
 ### 4. DIALÓG: Aký bol víkend?

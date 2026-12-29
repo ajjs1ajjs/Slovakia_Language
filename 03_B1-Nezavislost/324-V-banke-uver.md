@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Говорити з банком про рахунок, кредит, відсотки і документи.
 
 ### 1. FOTO
-`assets/foto/324.jpg` — банківське відділення, консультант і клієнт за столом. Асоціація: банк.
+`assets/foto/324.jpg` — офіційне підписання документів за великим столом. Асоціація: `zmluva` = читай, перш ніж підписати.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| účet | рахунок | [ˈuːtʃɛt] | у́чет | slow-01.mp3 |
-| úver | кредит | [ˈuːvɛr] | у́вер | slow-02.mp3 |
-| úrok | відсоток | [ˈuːrok] | у́рок | slow-03.mp3 |
-| splátka | платіж | [ˈsplaːtka] | спла́тка | slow-04.mp3 |
-| príjem | дохід | [ˈpriːjɛm] | прі́єм | — |
-| potvrdenie o príjme | довідка про доходи | [ˈpotvrɟɛɲi̯ɛ] | по́тврдєніє | slow-06.mp3 |
-| požičať si | позичити (взяти) | [ˈpoʒitʃac si] | по́жічаць сі | — |
-| splácať | сплачувати | [ˈsplaːtsac] | спла́цаць | — |
-| debetná / kreditná karta | дебетна / кредитна картка | [ˈdɛbɛtnaː] | де́бетна | — |
-| trvalý príkaz | постійне доручення | [ˈtrvaliː ˈpriːkas] | трва́лі прі́каз | — |
-| poplatok | комісія, плата | [ˈpoplatok] | по́платок | — |
-| schváliť | схвалити | [ˈsxvaːlic] | схва́ліць | — |
+| účet | рахунок | [ˈuːtʃɛt] | У-чет | slow-01.mp3 |
+| úver | кредит | [ˈuːvɛr] | У-вер | slow-02.mp3 |
+| úrok | відсоток | [ˈuːrok] | У-рок | slow-03.mp3 |
+| splátka | платіж | [ˈsplaːtka] | СПЛА-тка | slow-04.mp3 |
+| príjem | дохід | [ˈpriːjɛm] | ПРІ-єм | slow-05.mp3 |
+| potvrdenie o príjme | довідка про доходи | [ˈpotvrɟɛɲi̯ɛ] | ПО-тврдє-ні-є | slow-06.mp3 |
+| požičať si | позичити (взяти) | [ˈpoʒitʃac si] | ПО-жі-чаць сі | slow-07.mp3 |
+| splácať | сплачувати | [ˈsplaːtsac] | СПЛА-цаць | slow-08.mp3 |
+| debetná / kreditná karta | дебетна / кредитна картка | [ˈdɛbɛtnaː] | ДЕ-бе-тна | slow-09.mp3 |
+| trvalý príkaz | постійне доручення | [ˈtrvaliː ˈpriːkas] | ТРВА-лі ПРІ-каз | slow-10.mp3 |
+| poplatok | комісія, плата | [ˈpoplatok] | ПО-пла-ток | slow-11.mp3 |
+| schváliť | схвалити | [ˈsxvaːlic] | СХВА-ліць | slow-12.mp3 |
 
 ### 3. GRAMATIKA: «o + lokál» — hovoriť o úvere (відмінок при temách)
 Правило: **hovoriť/rozprávať/pýtať sa + o + lokál** (o úvere, o účte, o splátke).

@@ -38,7 +38,10 @@ def find_font(is_bold: bool):
         Path(f"/usr/share/fonts/liberation-sans/{liberation}"),
         Path(f"/usr/share/fonts/truetype/freefont/{freesans}"),
         Path(f"/System/Library/Fonts/Supplemental/{filename}"),
+        Path(f"/System/Library/Fonts/Supplemental/{'Arial Bold.ttf' if is_bold else 'Arial.ttf'}"),
+        Path(f"/System/Library/Fonts/Supplemental/{'Arial Bold Italic.ttf' if is_bold else 'Arial Italic.ttf'}"),
         Path(f"/Library/Fonts/{filename}"),
+        Path(f"/Library/Fonts/{'Arial Bold.ttf' if is_bold else 'Arial.ttf'}"),
     ]
     for c in candidates:
         if c.exists():
@@ -244,10 +247,6 @@ def build_story(lines, W):
             in_key = False
             story.append(Paragraph(md_inline(re.sub(r"^#{2,4}\s*", "", s)), st["h2"]))
             continue
-        if re.match(r"^\d+\.\s+[A-ZÁ-ŽІ-Ї]", s) and len(s) < 60 and "—" not in s[:20]:
-            flush_tbl()
-            story.append(Paragraph(md_inline(re.sub(r"^\d+\.\s*", "", s)), st["h2"]))
-            continue
         if re.match(r"^\|.*\|$", s):
             tbl.append(s)
             continue
@@ -341,11 +340,11 @@ def build_board(lid, items):
         bp += 1
         c.setFont("Arial-B", 14)
         c.setFillColor(blue)
-        c.drawString(M, H - M, f"AUDIÓGRAMA {lid} — klikni na reproduktor = zvuk")
+        c.drawString(M, H - M, f"ZVUKOVÁ TABUĽA {lid} — klikni na reproduktor = zvuk")
         c.setFillGray(0)
         c.setFont("Arial", 9)
         c.setFillGray(0.4)
-        c.drawString(M, H - M - 16, "Pocuvaj v Adobe Acrobat Reader: klik na ikonu reproduktora.")
+        c.drawString(M, H - M - 16, "Počúvaj v Adobe Acrobat Reader: klik na ikonu reproduktora.")
         c.setFillGray(0)
         for r in range(ROWS):
             for col in range(COLS):
@@ -385,7 +384,7 @@ def build_board(lid, items):
                 break
         c.setFont("Arial", 8)
         c.setFillGray(0.5)
-        c.drawCentredString(W / 2, 24, f"Lekcia {lid} · audiodoska · {bp}")
+        c.drawCentredString(W / 2, 24, f"Lekcia {lid} · zvuková tabuľa · {bp}")
         c.setFillGray(0)
         c.showPage()
         if idx >= total:
@@ -450,8 +449,9 @@ def lesson_pdf(lid: str, md_path: Path):
     w = PdfWriter()
     w.append(PdfReader(str(content_path)))
     udir = ROOT / "build" / "wav22050" / lid
-    if items and not udir.exists():
+    if items:
         import subprocess
+        # make_pcm сам пропускає свіжі PCM і перебудовує застарілі/відсутні
         subprocess.run([sys.executable, str(ROOT / "tools" / "make_pcm.py"),
                         "--lesson", lid], check=True)
     nplay = 0
@@ -529,6 +529,34 @@ def collect():
     return out
 
 
+SLOV_HDR = re.compile(r"^#{2,4}\s*\d*\.?\s*SLOV[IÍ][ČC]KA\b", re.I)
+
+
+def collect_vocab(meta):
+    """Усі рядки таблиць SLOVÍČKA з усіх лекцій (SK, UA, IPA, транскрипція, урок)."""
+    rows = []
+    for m in meta:
+        lines = m["path"].read_text(encoding="utf-8").splitlines()
+        in_slov = False
+        for ln in lines:
+            if SLOV_HDR.match(ln):
+                in_slov = True
+                continue
+            if in_slov and re.match(r"^#{2,4}\s", ln):
+                break
+            if not in_slov or not ln.startswith("|"):
+                continue
+            if ln.lower().startswith("| sk") or re.match(r"^\|[\s\-:|]+\|$", ln):
+                continue
+            cols = [c.strip() for c in ln.strip("|").split("|")]
+            if len(cols) >= 4 and cols[0] and cols[1]:
+                rows.append({
+                    "lid": m["id"], "level": m["level"], "title": m["title"],
+                    "sk": cols[0], "ua": cols[1], "ipa": cols[2], "tr": cols[3],
+                })
+    return rows
+
+
 def course_stats(meta):
     n_audio = 0
     for m in meta:
@@ -540,11 +568,11 @@ def course_stats(meta):
             except Exception:
                 pass
     n_foto = len(list((ROOT / "assets" / "foto").glob("*.jpg")))
-    return len(meta), n_audio, n_foto
+    return len(meta), len(collect_vocab(meta)), n_audio, n_foto
 
 
 def expected_sounds(meta):
-    _, n_audio, _ = course_stats(meta)
+    _, _, n_audio, _ = course_stats(meta)
     return n_audio
 
 
@@ -584,8 +612,8 @@ def build_front(meta, starts):
         parent=st["body"], fontSize=14, leading=18, alignment=1, textColor="#344054")))
     story.append(Spacer(1, 12))
     story.append(HRFlowable(width="30%", thickness=3, color=blue, spaceAfter=12, hAlign="CENTER"))
-    nl, na, nf = course_stats(meta)
-    story.append(Paragraph(f"{nl} lekcií  •  ~3000 slov  •  {na} nahrávok  •  {nf} fotografií",
+    nl, nv, na, nf = course_stats(meta)
+    story.append(Paragraph(f"{nl} lekcií  •  {nv} slovíčok a fráz  •  {na} nahrávok  •  {nf} fotografií",
         ParagraphStyle("cov3", parent=st["body"], fontSize=11, leading=15, alignment=1)))
     story.append(Spacer(1, 24))
     story.append(Paragraph("Ako používať / Як користуватись", ParagraphStyle(
@@ -632,8 +660,7 @@ def build_front(meta, starts):
         story.append(Paragraph(f"{lv} · {nm}", ParagraphStyle("toch",
             parent=st["h2"], fontSize=12)))
         for m in [x for x in meta if x["level"] == lv]:
-            short = m["title"][:72]
-            tt = Table([[Paragraph(f"<b>{m['id']}</b>  {md_inline(short)}", st["cell"]),
+            tt = Table([[Paragraph(f"<b>{m['id']}</b>  {md_inline(m['title'])}", st["cell"]),
                          Paragraph(f"{starts[m['id']]}", pg_style)]], colWidths=[440, 70])
             tt.setStyle(row_style)
             story.append(TocRow(tt, m["id"]))
@@ -653,31 +680,42 @@ def build_credits():
     from reportlab.platypus import BaseDocTemplate, PageTemplate, Frame, Paragraph, Spacer, Table, TableStyle
     from reportlab.lib.pagesizes import A4
     from reportlab.lib import colors
+    import html as html_mod
+    from urllib.parse import unquote
     register_fonts()
     st = styles()
     blue = colors.HexColor(BLUE)
+    n_foto = len(list(FOTO.glob("*.jpg")))
     story = [
         Paragraph("Атрибуція фотоматеріалів / Photo Credits", st["h1"]),
         Paragraph(
-            "Усі 111 фотографій у курсі взято з Wikimedia Commons під вільними ліцензіями "
-            "(CC BY, CC BY-SA, CC0, Public Domain). Нижче наведено джерела та авторів.",
+            f"Усі {n_foto} фотографій у курсі взято з Wikimedia Commons під вільними ліцензіями "
+            "(CC BY, CC BY-SA, CC0, Public Domain). Нижче наведено джерела, авторів і посилання.",
             st["body"],
         ),
         Spacer(1, 6),
     ]
     rows = [[Paragraph("<b>Файл</b>", st["cellSH"]), Paragraph("<b>Лекція</b>", st["cellSH"]),
-             Paragraph("<b>Ліцензія та автор</b>", st["cellSH"])]]
+             Paragraph("<b>Ліцензія та автор</b>", st["cellSH"]),
+             Paragraph("<b>Джерело</b>", st["cellSH"])]]
     for src in sorted(FOTO.glob("SOURCES_*.md")):
         for line in src.read_text(encoding="utf-8").splitlines():
             if line.startswith("|") and not line.startswith("| file") and not line.startswith("|---"):
                 cols = [c.strip() for c in line.strip("|").split("|")]
                 if len(cols) >= 4:
+                    url = cols[2]
+                    label = unquote(url).replace("https://commons.wikimedia.org/wiki/", "")
+                    if len(label) > 58:
+                        label = label[:55] + "…"
+                    link = (f'<link href="{html_mod.escape(url, quote=True)}" color="#0b4ea2">'
+                            f'{html_mod.escape(label)}</link>')
                     rows.append([
                         Paragraph(md_inline(cols[0]), st["cellS"]),
-                        Paragraph(md_inline(cols[1][:45]), st["cellS"]),
+                        Paragraph(md_inline(cols[1]), st["cellS"]),
                         Paragraph(md_inline(cols[3]), st["cellS"]),
+                        Paragraph(link, st["cellS"]),
                     ])
-    t = Table(rows, colWidths=[80, 210, 220], repeatRows=1)
+    t = Table(rows, colWidths=[52, 112, 170, 177], repeatRows=1)
     t.setStyle(TableStyle([
         ("GRID", (0, 0), (-1, -1), 0.4, colors.grey),
         ("BACKGROUND", (0, 0), (-1, 0), blue),
@@ -699,11 +737,113 @@ def build_credits():
     return path
 
 
+def build_glossary(meta):
+    """Зведений словник-глосарій усіх лекцій (для повного PDF)."""
+    from reportlab.platypus import BaseDocTemplate, PageTemplate, Frame, Paragraph, Spacer, Table, TableStyle, PageBreak
+    from reportlab.lib.pagesizes import A4
+    from reportlab.lib import colors
+    from reportlab.lib.styles import ParagraphStyle
+    register_fonts()
+    st = styles()
+    blue = colors.HexColor(BLUE)
+    rows = collect_vocab(meta)
+    story = [
+        Paragraph("СЛОВНИК-ГЛОСАРІЙ / SLOVNÍK", st["h1"]),
+        Paragraph(
+            f"Зведений глосарій курсу: {len(rows)} словникових статей і виразів з усіх {len(meta)} лекцій. "
+            "Пошук у PDF — Ctrl+F; у веб-версії доступний окремий глосарій із фільтром за рівнем.",
+            st["body"],
+        ),
+        Spacer(1, 8),
+    ]
+    lv_names = dict(LEVELS.values())
+    for lv in ["A0", "A1", "A2", "B1", "B2"]:
+        lv_rows = [r for r in rows if r["level"] == lv]
+        if not lv_rows:
+            continue
+        story.append(Paragraph(f"{lv} · {lv_names[lv]} ({len(lv_rows)})",
+                               ParagraphStyle("gh", parent=st["h2"], fontSize=12)))
+        data = [[Paragraph("<b>SK</b>", st["cellSH"]), Paragraph("<b>UA</b>", st["cellSH"]),
+                 Paragraph("<b>IPA</b>", st["cellSH"]),
+                 Paragraph("<b>Укр. транскрипція</b>", st["cellSH"]),
+                 Paragraph("<b>Lekcia</b>", st["cellSH"])]]
+        for r in lv_rows:
+            data.append([
+                Paragraph(md_inline(r["sk"]), st["cellS"]),
+                Paragraph(md_inline(r["ua"]), st["cellS"]),
+                Paragraph(md_inline(r["ipa"]), st["cellS"]),
+                Paragraph(md_inline(r["tr"]), st["cellS"]),
+                Paragraph(r["lid"], st["cellS"]),
+            ])
+        t = Table(data, colWidths=[105, 150, 115, 95, 46], repeatRows=1)
+        t.setStyle(TableStyle([
+            ("GRID", (0, 0), (-1, -1), 0.4, colors.grey),
+            ("BACKGROUND", (0, 0), (-1, 0), blue),
+            ("VALIGN", (0, 0), (-1, -1), "TOP"),
+            ("LEFTPADDING", (0, 0), (-1, -1), 3),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 3),
+            ("TOPPADDING", (0, 0), (-1, -1), 2),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), 2),
+            ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#f6f9ff")]),
+        ]))
+        story.append(t)
+        story.append(Spacer(1, 6))
+    path = TMP / "glossary.pdf"
+    TMP.mkdir(parents=True, exist_ok=True)
+    doc = BaseDocTemplate(str(path), pagesize=A4, leftMargin=42, rightMargin=42,
+                          topMargin=42, bottomMargin=42, title="Slovník — Slovenčina 0→B2")
+    doc.addPageTemplates([PageTemplate(id="p", frames=[
+        Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id="f")])])
+    doc.build(story)
+    return path
+
+
+def build_reference():
+    """Граматичний довідник із DOVIEDOK-GRAMATIKA.md (якщо файл є)."""
+    md_path = ROOT / "DOVIEDOK-GRAMATIKA.md"
+    if not md_path.exists():
+        return None
+    from reportlab.platypus import BaseDocTemplate, PageTemplate, Frame
+    from reportlab.lib.pagesizes import A4
+    from reportlab.lib import colors
+    register_fonts()
+    st = styles()
+    blue = colors.HexColor(BLUE)
+    W, H = A4
+    lines = md_path.read_text(encoding="utf-8").splitlines()
+    story, _ = build_story(lines, W - 84)
+
+    def on_page(canv, doc):
+        canv.saveState()
+        canv.setFont("Arial", 8)
+        canv.setFillGray(0.5)
+        canv.drawString(42, H - 30, "Slovenčina 0 → B2 · Граматичний довідник")
+        canv.setStrokeColor(blue)
+        canv.setLineWidth(0.7)
+        canv.line(42, H - 35, W - 42, H - 35)
+        canv.setFillGray(0)
+        canv.setFont("Arial", 8)
+        canv.drawCentredString(W / 2, 24, f"Довідник · {doc.page}")
+        canv.restoreState()
+
+    path = TMP / "reference.pdf"
+    TMP.mkdir(parents=True, exist_ok=True)
+    doc = BaseDocTemplate(str(path), pagesize=A4, leftMargin=42, rightMargin=42,
+                          topMargin=52, bottomMargin=42, title="Граматичний довідник — Slovenčina 0→B2")
+    doc.addPageTemplates([PageTemplate(id="p", frames=[
+        Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id="f")], onPage=on_page)])
+    doc.build(story)
+    return path
+
+
 def build_full(lessons):
     from pypdf import PdfReader as R, PdfWriter
     from pypdf.annotations import Link
     for m in lessons:
         p = OUT / f"{m['id']}.pdf"
+        if not p.exists():
+            print(f"[FULL] нема {p.name} — збираю лекцію {m['id']}")
+            lesson_pdf(m["id"], m["path"])
         if not p.exists():
             sys.exit(f"нема {p} — спочатку --all")
         m["npages"] = len(R(str(p)).pages)
@@ -719,12 +859,20 @@ def build_full(lessons):
     f2, toc_links = build_front(lessons, starts)
     if len(R(str(f2)).pages) != F:
         raise RuntimeError("front matter page count changed between TOC passes")
+    glossary_pdf = build_glossary(lessons)
+    reference_pdf = build_reference()
     credits_pdf = build_credits()
     w = PdfWriter()
     w.append(R(str(f2)))
     for m in lessons:
         w.append(R(str(OUT / f"{m['id']}.pdf")))
-    credits_start = acc - 1
+    glossary_start = len(w.pages)
+    w.append(R(str(glossary_pdf)))
+    reference_start = None
+    if reference_pdf is not None:
+        reference_start = len(w.pages)
+        w.append(R(str(reference_pdf)))
+    credits_start = len(w.pages)
     w.append(R(str(credits_pdf)))
     # клікабельні посилання в змісті
     for pno, rect, lid in toc_links:
@@ -737,6 +885,9 @@ def build_full(lessons):
         parents[lv] = w.add_outline_item(f"{lv} · {nm}", starts[ms[0]["id"]] - 1, parent=None)
         for m in ms:
             w.add_outline_item(f"{m['id']} {m['title'][:60]}", starts[m["id"]] - 1, parent=parents[lv])
+    w.add_outline_item("Словник-глосарій", glossary_start, parent=None)
+    if reference_start is not None:
+        w.add_outline_item("Граматичний довідник", reference_start, parent=None)
     w.add_outline_item("Атрибуція фото / Photo Credits", credits_start, parent=None)
     out = ROOT / "build" / "Slovak-0-B2-full.pdf"
     with open(out, "wb") as fh:

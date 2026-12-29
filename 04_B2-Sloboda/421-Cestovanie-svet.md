@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** планувати cestu: letenky, ubytovanie, poistenie; розказати zážitky.
 
 ### 1. FOTO
-`assets/foto/421.jpg` — валіза з наліпками країн + паспорт і квитки на карті світу. Асоціація: `cesta` = plán + improvizácia.
+`assets/foto/421.jpg` — крило літака над хмарами на заході сонця. Асоціація: `cesta` = plán + improvizácia.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | letenka / spiatočná | квиток / туди-назад | [ˈlɛtɛnka] | ЛЄ-тєн-ка | slow-01.mp3 |
-| ubytovanie | проживання | [ˈubitɔvaɲɪɛ] | У-бі-то-ва-нє | slow-01.mp3 |
-| cestovné poistenie | туристична страховка | [ˈtsɛstɔvnɛː ˈpɔɪstɛɲɪɛ] | ЦЄС-тов-нєє по-їс-тє-нє | slow-01.mp3 |
-| pas / vízum | паспорт / віза | [ˈpas] / [ˈviːzum] | ПАС / ВІІ-зум | slow-02.mp3 |
-| odlet / prílet | виліт / приліт | [ˈɔdlɛt] | ОД-лєт | slow-02.mp3 |
-| prestup | пересадка | [ˈprɛstup] | ПРЄ-ступ | slow-02.mp3 |
-| zážitok | враження-подія | [ˈzaːʒitɔk] | ЗАА-жи-ток | slow-02.mp3 |
-| pamiatky | пам'ятки | [ˈpamɪ̯atki] | ПА-мят-кі | slow-03.mp3 |
-| sprievodca | гід / путівник | [ˈsprɪ̯ɛvɔdtsa] | СПРІЄ-вод-ца | slow-03.mp3 |
-| meškanie | запізнення | [ˈmɛʃkaɲɪɛ] | МЄШ-ка-нє | slow-03.mp3 |
-| zrušiť / presunúť | скасувати / перенести | [ˈzruʃiɟ] | ЗРУ-шіть | slow-03.mp3 |
-| all inclusive | все включено | [ˈɔl inkluːziv] | ОЛ ін-клуу-зів | — |
+| ubytovanie | проживання | [ˈubitɔvaɲɪɛ] | У-бі-то-ва-нє | slow-02.mp3 |
+| cestovné poistenie | туристична страховка | [ˈtsɛstɔvnɛː ˈpɔɪstɛɲɪɛ] | ЦЄС-тов-нєє по-їс-тє-нє | slow-03.mp3 |
+| pas / vízum | паспорт / віза | [ˈpas] / [ˈviːzum] | ПАС / ВІІ-зум | slow-04.mp3 |
+| odlet / prílet | виліт / приліт | [ˈɔdlɛt] | ОД-лєт | slow-05.mp3 |
+| prestup | пересадка | [ˈprɛstup] | ПРЄ-ступ | slow-06.mp3 |
+| zážitok | враження-подія | [ˈzaːʒitɔk] | ЗАА-жи-ток | slow-07.mp3 |
+| pamiatky | пам'ятки | [ˈpamɪ̯atki] | ПА-мят-кі | slow-08.mp3 |
+| sprievodca | гід / путівник | [ˈsprɪ̯ɛvɔdtsa] | СПРІЄ-вод-ца | slow-09.mp3 |
+| meškanie | запізнення | [ˈmɛʃkaɲɪɛ] | МЄШ-ка-нє | slow-10.mp3 |
+| zrušiť / presunúť | скасувати / перенести | [ˈzruʃic] | ЗРУ-шіть | slow-11.mp3 |
+| all inclusive | все включено | [ˈɔl inkluːziv] | ОЛ ін-клуу-зів | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: cestovné frázy + predložky (na/do; z/od)
 | Напрям | Звідки |

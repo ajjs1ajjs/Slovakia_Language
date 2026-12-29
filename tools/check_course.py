@@ -10,11 +10,15 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import sys
 from pathlib import Path
 from typing import Optional
+from urllib.parse import urlsplit
+
+from generate_audio import parse_script
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -57,6 +61,8 @@ SLOW_FILE_RE = re.compile(r"slow-\d{2}\.mp3$")
 DIALOG_FILE_RE = re.compile(r"dialog-\d{2}\.mp3$")
 CYR_RE = re.compile(r"[а-яА-ЯіІїЇєЄґҐ]")
 HEADING_RE = re.compile(r"(?m)^#{2,4}\s*\d*\.?\s*(SLOVICKA|VYSLOVNOST|CVICENIA|DIALOG)\b")
+FINAL_PALATAL_STOP_RE = re.compile(r"ɟ(?=[\s\]ˈˌ.,;:)])")
+ACUTE_RE = re.compile(r"[\u0301\u00b4]")
 
 
 class Report:
@@ -114,7 +120,6 @@ def read_audio_index(path: Path, where: str, rep: Report) -> Optional[dict[str, 
 
 def load_lessons(rep: Report) -> dict[str, Path]:
     lessons: dict[str, Path] = {}
-    total = 0
     for level, expected in LEVELS.items():
         d = ROOT / level
         if not d.is_dir():
@@ -132,10 +137,62 @@ def load_lessons(rep: Report) -> dict[str, Path]:
                 continue
             lessons[lid] = f
             found += 1
-        total += found
         if found != expected:
             rep.err(level, f"лекцій {found}, за курикулумом {expected}")
     return lessons
+
+
+def check_vocab_row(lid: str, lineno: int, cols: list[str], rep: Report) -> tuple[str, str]:
+    """Базова перевірка одного рядка SLOVÍČKA; повертає (SK, Audio)."""
+    sk = cols[0] if cols else ""
+    ipa = cols[2] if len(cols) >= 3 else ""
+    tr = cols[3] if len(cols) >= 4 else ""
+    audio = cols[4] if len(cols) >= 5 else ""
+    where = f"L{lid}:{lineno}"
+
+    if len(cols) < 4:
+        rep.err(where, f"рядок SLOVÍČKA має менше 4 колонок: {cols}")
+        return sk, audio
+    if CYR_RE.search(sk):
+        rep.err(where, f"кирилиця в словацькому слові «{sk}»")
+    if ipa and ipa not in ("—", "-"):
+        if CYR_RE.search(ipa):
+            rep.err(where, f"кирилиця в IPA «{ipa}»")
+        if "[" not in ipa or ipa.count("[") != ipa.count("]"):
+            rep.err(where, f"незбалансовані дужки IPA: «{ipa}»")
+        if sk.lower().rstrip("?!.,;:").endswith("ť") and FINAL_PALATAL_STOP_RE.search(ipa):
+            rep.err(where, f"кінцеве ť передано як ɟ замість c: «{ipa}»")
+        low = sk.lower()
+        if "ch" in low and "x" not in ipa:
+            rep.err(where, f"ch у «{sk}» має передаватися як x: «{ipa}»")
+    if ACUTE_RE.search(tr):
+        rep.err(where, f"наголос-акут у транскрипції (використовуй ВЕЛИКІ склади): «{tr}»")
+    elif tr not in ("", "—", "-") and not any(ch.isupper() for ch in tr if ch.isalpha()):
+        rep.err(where, f"у транскрипції не позначено наголос великими літерами: «{tr}»")
+    return sk, audio
+
+
+def check_vocab_audio(lid: str, rows: list[tuple[int, str, str]],
+                      index: dict[str, list[dict]], rep: Report) -> None:
+    slow_files = [e["file"] for e in index.get("slow", [])]
+    if not slow_files:
+        if rows and any(audio and audio not in ("—", "-") for _, _, audio in rows):
+            rep.err(f"L{lid}", "у таблиці SLOVÍČKA є аудіо, але index.json.slow порожній")
+        return
+    if len(rows) != len(slow_files):
+        rep.err(f"L{lid}", f"рядків SLOVÍČKA {len(rows)}, а slow-аудіо {len(slow_files)} — має бути 1 MP3 на рядок")
+    known = set(slow_files)
+    seen: dict[str, int] = {}
+    for lineno, sk, audio in rows:
+        if not SLOW_FILE_RE.fullmatch(audio):
+            rep.err(f"L{lid}:{lineno}", f"у колонці Audio очікується slow-NN.mp3 для «{sk}», знайдено {audio!r}")
+            continue
+        if audio not in known:
+            rep.err(f"L{lid}:{lineno}", f"посилання на {audio}, якого немає в index.json")
+        if audio in seen:
+            rep.err(f"L{lid}:{lineno}", f"спільний {audio} для рядків {seen[audio]} і {lineno} (різні слова)")
+        else:
+            seen[audio] = lineno
 
 
 def check_lesson(lid: str, path: Path, rep: Report) -> None:
@@ -170,8 +227,13 @@ def check_lesson(lid: str, path: Path, rep: Report) -> None:
     if SECTIONS["CVIČENIA"].search(text) and not KEY_RE.search(text):
         rep.err(f"L{lid}", "немає ключів до вправ")
 
-    # перевірка колонок SK та IPA у таблиці SLOVÍČKA на випадкову кирилицю
+    idx_path = AUDIO / lid / "index.json"
+    index = read_audio_index(idx_path, f"L{lid}", rep) if idx_path.exists() else None
+    if idx_path.exists() and index is None:
+        return
+
     in_slov = False
+    vocab_rows: list[tuple[int, str, str]] = []
     for lineno, line in enumerate(text.splitlines(), 1):
         if SECTIONS["SLOVÍČKA"].match(line):
             in_slov = True
@@ -180,16 +242,11 @@ def check_lesson(lid: str, path: Path, rep: Report) -> None:
             in_slov = False
         if in_slov and line.startswith("|") and not line.startswith("| SK") and not re.match(r"^\|[\s\-:|]+\|$", line):
             cols = [c.strip() for c in line.strip("|").split("|")]
-            if cols and CYR_RE.search(cols[0]):
-                rep.err(f"L{lid}:{lineno}", f"кирилиця в словацькому слові «{cols[0]}»")
-            if len(cols) >= 3 and CYR_RE.search(cols[2]):
-                rep.err(f"L{lid}:{lineno}", f"кирилиця в IPA «{cols[2]}»")
+            sk, audio = check_vocab_row(lid, lineno, cols, rep)
+            vocab_rows.append((lineno, sk, audio))
 
-    idx_path = AUDIO / lid / "index.json"
-    if idx_path.exists():
-        index = read_audio_index(idx_path, f"L{lid}", rep)
-        if index is None:
-            return
+    if index is not None:
+        check_vocab_audio(lid, vocab_rows, index, rep)
         have_slow = {e["file"] for e in index.get("slow", [])}
         have_norm = {e["file"] for e in index.get("normal", [])}
         have_all = have_slow | have_norm
@@ -212,8 +269,19 @@ def check_lesson(lid: str, path: Path, rep: Report) -> None:
     else:
         rep.warn(f"L{lid}", "немає assets/audio/<ID>/index.json")
 
-    if not (SCRIPTS / f"{lid}.txt").exists():
+    script_path = SCRIPTS / f"{lid}.txt"
+    if not script_path.exists():
         rep.warn(f"L{lid}", "немає audio-scripts/<ID>.txt")
+        if index and (index.get("slow") or index.get("normal")):
+            rep.err(f"L{lid}", "index.json має аудіо, але немає audio-scripts/<ID>.txt")
+    elif index is not None:
+        script_slow, script_normal = parse_script(script_path)
+        idx_slow = [e["text"] for e in index.get("slow", [])]
+        idx_normal = [e["text"] for e in index.get("normal", [])]
+        if idx_slow != script_slow:
+            rep.err(f"L{lid}", f"slow у скрипті ({len(script_slow)}) не збігається з index.json ({len(idx_slow)})")
+        if idx_normal != script_normal:
+            rep.err(f"L{lid}", f"normal у скрипті ({len(script_normal)}) не збігається з index.json ({len(idx_normal)})")
 
 
 def check_audio(lessons: dict[str, Path], rep: Report) -> None:
@@ -241,23 +309,52 @@ def check_photos(lessons: dict[str, Path], rep: Report) -> None:
     if not FOTO.is_dir():
         rep.err("assets/foto", "немає каталогу фото")
         return
-    sources = list(FOTO.glob("SOURCES_*.md"))
+    sources = sorted(FOTO.glob("SOURCES_*.md"))
     if not sources:
         rep.err("assets/foto", "немає файлів атрибуції SOURCES_*.md")
         return
-    attributed = set()
+    attributed: dict[str, str] = {}
     for s in sources:
-        for line in s.read_text(encoding="utf-8", errors="replace").splitlines():
-            m = re.match(r"^\|\s*(\S+\.jpg)\s*\|", line)
-            if m:
-                attributed.add(m.group(1))
-                cols = [c.strip() for c in line.strip("|").split("|")]
-                lic = cols[3] if len(cols) > 3 else ""
-                if ("CC BY" in lic) and ("(" not in lic):
-                    rep.warn(s.name, f"{m.group(1)}: CC BY/BY-SA без автора в дужках")
+        for lineno, line in enumerate(s.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+            if not line.startswith("|"):
+                continue
+            cols = [c.strip() for c in line.strip("|").split("|")]
+            if not cols or cols[0].lower() == "file" or re.fullmatch(r"[\s\-:|]+", cols[0]):
+                continue
+            where = f"{s.name}:{lineno}"
+            if len(cols) != 4:
+                rep.err(where, f"рядок атрибуції має 4 колонки, знайдено {len(cols)}")
+                continue
+            fname, _lesson, url, lic = cols
+            if not fname.lower().endswith(".jpg"):
+                rep.err(where, f"атрибуція для не-jpg файлу: {fname}")
+                continue
+            if fname in attributed:
+                rep.err(where, f"дубль атрибуції для {fname} (вже є в {attributed[fname]})")
+            attributed[fname] = s.name
+            if "..." in line or "…" in line:
+                rep.err(where, f"обрізана атрибуція для {fname} (є «...»)")
+            parsed = urlsplit(url)
+            if parsed.scheme.lower() not in {"http", "https"} or not parsed.netloc or any(ch.isspace() for ch in url):
+                rep.err(where, f"некоректний URL джерела для {fname}: {url!r}")
+            if not lic:
+                rep.err(where, f"порожня ліцензія для {fname}")
+            elif "CC BY" in lic and "(" not in lic:
+                rep.warn(s.name, f"{fname}: CC BY/BY-SA без автора в дужках")
+            if not (FOTO / fname).exists():
+                rep.err(where, f"атрибуція вказує на відсутній файл {fname}")
     for jpg in sorted(FOTO.glob("*.jpg")):
         if jpg.name not in attributed:
             rep.err("assets/foto", f"{jpg.name} без атрибуції в SOURCES_*.md")
+
+    # однакові файли фото під різними номерами лекцій — ознака дубліката
+    by_hash: dict[str, list[str]] = {}
+    for jpg in sorted(FOTO.glob("*.jpg")):
+        digest = hashlib.md5(jpg.read_bytes()).hexdigest()
+        by_hash.setdefault(digest, []).append(jpg.name)
+    for names in by_hash.values():
+        if len(names) > 1:
+            rep.err("assets/foto", f"однакові фото-дублікати: {', '.join(names)}")
 
 
 def main() -> int:

@@ -1,20 +1,52 @@
 {
  "slow": [
   {
-   "text": "Byť v kaši. Mať muchy. Liezť na nervy. Mať maslo na hlave.",
+   "text": "byť v kaši",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Lámať si hlavu. Mať plné zuby. Hodiť uterák do ringu.",
+   "text": "mať muchy",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Spať ako drevo. Šťastie v nešťastí. Trefa do čierneho.",
+   "text": "liezť na nervy",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Držať palce. Stáť za to.",
+   "text": "mať maslo na hlave",
    "file": "slow-04.mp3"
+  },
+  {
+   "text": "lámať si hlavu",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "mať plné zuby",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "hodiť uterák do ringu",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "spať ako drevo",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "mať šťastie v nešťastí",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "trefa do čierneho",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "držať palce",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "stáť za to",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

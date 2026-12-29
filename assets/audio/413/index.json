@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Médium. Médiá. Titulok. Clickbait. Manipulácia. Hoax.",
+   "text": "médium, médiá",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Overiť fakty. Dôveryhodný. Zaujatý. Emócie. Komentár. Správa.",
+   "text": "titulok",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Šíriť. Vyvrátiť.",
+   "text": "clickbait",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "manipulácia",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "hoax",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "overiť fakty",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "dôveryhodný",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "zaujatý",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "emócie vs fakty",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "komentár vs správa",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "šíriť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "vyvrátiť",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

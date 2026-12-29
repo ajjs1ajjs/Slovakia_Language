@@ -2,7 +2,7 @@
 **Úroveň:** A1 | **Cieľ:** замовити їжу і сказати «я маю / хочу / не маю».
 
 ### 1. FOTO
-`assets/foto/102.jpg` — стіл у словацькій reštaurácia: halušky, polievka, káva.
+`assets/foto/102.jpg` — тарілка білих галушок зі шкварками та зеленню. Асоціація: `halušky` = смак Словаччини.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
@@ -12,13 +12,13 @@
 | polievka / mäso | суп / м'ясо | [ˈpɔlɪɛfka] / [ˈmæsɔ] | ПО-ліеф-ка / МЕ-со | slow-03.mp3 |
 | káva / čaj | кава / чай | [ˈkaːva] / [t͡ʃaj] | КАА-ва / чай | slow-04.mp3 |
 | účet / menu | рахунок / меню | [ˈuːt͡ʃɛt] / [ˈmɛnu] | УУ-чет / МЕ-ну | slow-05.mp3 |
-| reštaurácia / čašník | ресторан / офіціант | [ˈrɛʃtau̯raːt͡sija] / [ˈt͡ʃaʃɲiːk] | РЕШ-тау-ра-ці-я / ЧАШ-нік | — |
-| mám / nemám | маю / не маю | [maːm] / [ˈnɛmaːm] | маам / НЕ-маам | slow-06.mp3 |
-| chcem / nechcem | хочу / не хочу | [xt͡sɛm] / [ˈnɛxt͡sɛm] | хцем / НЕ-хцем | slow-07.mp3 |
-| prosím si... | прошу мені... (замовляю) | [ˈprosiːm si] | ПРО-сім сі | slow-08.mp3 |
-| chutné / studené / teplé | смачне / холодне / тепле | [ˈxutɲɛː] / [ˈstudɛnɛː] / [ˈtɛplɛː] | ХУТ-нє / СТУ-де-нє / ТЕ-плє | dialog-06.mp3 |
-| raňajky / obed / večera | сніданок / обід / вечеря | [ˈraɲajki] / [ˈɔbɛt] / [ˈvɛt͡ʃɛra] | РА-няй-кі / О-бет / ВЕ-че-ра | — |
-| koľko stojí? | скільки коштує? | [ˈkɔʎkɔ ˈstɔjiː] | КО-ль-ко СТО-ї? | slow-10.mp3 |
+| reštaurácia / čašník | ресторан / офіціант | [ˈrɛʃtau̯raːt͡sija] / [ˈt͡ʃaʃɲiːk] | РЕШ-тау-ра-ці-я / ЧАШ-нік | slow-06.mp3 |
+| mám / nemám | маю / не маю | [maːm] / [ˈnɛmaːm] | маам / НЕ-маам | slow-07.mp3 |
+| chcem / nechcem | хочу / не хочу | [xt͡sɛm] / [ˈnɛxt͡sɛm] | хцем / НЕ-хцем | slow-08.mp3 |
+| prosím si... | прошу мені... (замовляю) | [ˈprosiːm si] | ПРО-сім сі | slow-09.mp3 |
+| chutné / studené / teplé | смачне / холодне / тепле | [ˈxutɲɛː] / [ˈstudɛnɛː] / [ˈtɛplɛː] | ХУТ-нє / СТУ-де-нє / ТЕ-плє | slow-10.mp3 |
+| raňajky / obed / večera | сніданок / обід / вечеря | [ˈraɲajki] / [ˈɔbɛt] / [ˈvɛt͡ʃɛra] | РА-няй-кі / О-бет / ВЕ-че-ра | slow-11.mp3 |
+| koľko stojí? | скільки коштує? | [ˈkɔʎkɔ ˈstɔjiː] | КО-ль-ко СТО-ї? | slow-12.mp3 |
 
 ### 3. GRAMATIKA: **mať** + akuzatív (koho? čo?)
 | osoba | mať | negácia |

@@ -1,24 +1,52 @@
 {
  "slow": [
   {
-   "text": "svadba.",
+   "text": "svadba",
    "file": "slow-01.mp3"
   },
   {
-   "text": "ženích.",
+   "text": "ženích, nevesta",
    "file": "slow-02.mp3"
   },
   {
-   "text": "nevesta.",
+   "text": "sobáš",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Pozývame vás na svadbu.",
+   "text": "hostina",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Tešíme sa na vás.",
+   "text": "svedok, svedkyňa",
    "file": "slow-05.mp3"
+  },
+  {
+   "text": "obrúčky",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "gratulácia",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "potvrdiť účasť",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "dress code",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "dar",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "tešíme sa na vás",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "s úctou pozývame",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

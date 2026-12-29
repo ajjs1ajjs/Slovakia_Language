@@ -2,12 +2,18 @@ LEKCIA 317 — Počasie: rozhovor / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-predpoveď. [пауза] predpoveď.
-zamračené. [пауза] zamračené.
-búrka. [пауза] búrka.
-vyčasí sa. [пауза] vyčasí sa.
-Vezmi si dáždnik.
-Bude okolo 20 stupňov.
+predpoveď počasia
+zamračené
+prehánky
+búrka
+mrholenie
+oteplenie, ochladenie
+vietor
+hmla
+sneženie
+stupne Celzia
+dáždnik
+vyčasí sa
 
 [NORMAL]
 — Aká je predpoveď na víkend?

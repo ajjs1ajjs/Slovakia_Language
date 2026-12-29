@@ -2,9 +2,18 @@ LEKCIA 425 — Veda / Аудіо-скрипт
 Інструкція: науковий рівний темп; паузи між krokmi.
 
 [SLOW]
-Veda. Vedec. Výskum. Objav. Experiment. Pokus.
-Hypotéza. Dôkaz. Vzorka. Graf. Trend.
-Výrazne. Mierne. Stúpať. Klesať. Zistenie. Publikovať.
+veda, vedec
+výskum
+objav
+experiment, pokus
+hypotéza
+dôkaz
+vzorka
+graf, trend
+výrazne, mierne
+stúpať, klesať
+zistenie
+publikovať
 
 [NORMAL]
 Graf ukazuje, že teploty výrazne stúpajú.

@@ -1,32 +1,52 @@
 {
  "slow": [
   {
-   "text": "názor.",
+   "text": "názor",
    "file": "slow-01.mp3"
   },
   {
-   "text": "súhlasiť.",
+   "text": "myslieť si",
    "file": "slow-02.mp3"
   },
   {
-   "text": "nesúhlasím.",
+   "text": "súhlasiť",
    "file": "slow-03.mp3"
   },
   {
-   "text": "podľa mňa.",
+   "text": "nesúhlasiť",
    "file": "slow-04.mp3"
   },
   {
-   "text": "úprimne.",
+   "text": "podľa mňa",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Myslím si, že máš pravdu.",
+   "text": "presvedčenie",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Dúfam, že prídeš včas.",
+   "text": "pravda",
    "file": "slow-07.mp3"
+  },
+  {
+   "text": "omyl",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "argument",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "diskusia",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "presvedčiť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "úprimne",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

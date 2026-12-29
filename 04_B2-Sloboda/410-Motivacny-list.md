@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** написати motivačný list: структура, формальний тон, аргументація «чому я».
 
 ### 1. FOTO
-`assets/foto/410.jpg` — ноутбук з відкритим листом + резюме і кава поруч. Асоціація: `motivácia` = конкретний зв'язок «я ↔ фірма».
+`assets/foto/410.jpg` — людина пише в блокноті поруч із ноутбуком. Асоціація: `motivácia` = конкретний зв'язок «я ↔ фірма».
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | motivačný list | мотиваційний лист | [ˈmɔtivaʧniː ˈlist] | МО-ті-вач-ніі ліст | slow-01.mp3 |
-| uchádzať sa o | претендувати на | [ˈuɦaːdzaɟ sa] | У-гаа-дзать са | slow-01.mp3 |
-| pozícia | посада | [ˈpɔziːtsɪja] | ПО-зіі-ці-я | slow-01.mp3 |
-| inzerát | оголошення | [ˈinzɛraːt] | ІН-зе-раат | slow-01.mp3 |
-| spĺňať požiadavky | відповідати вимогам | [ˈsp̩lɲaɟ] | СПЛ-нять | slow-02.mp3 |
-| prínos | внесок, користь | [ˈpriːnɔs] | ПРІІ-нос | slow-02.mp3 |
-| týmto | цим (цим листом) | [ˈtiːmtɔ] | ТІІМ-то | dialog-01.mp3 |
-| rád by som | радо би (чол.) / rada by som (жін.) | [ˈraːt bi sɔm] | РААД бі сом | slow-02.mp3 |
-| teším sa na | з нетерпінням чекаю | [ˈtɛʃiːm sa] | ТЄ-шіїм са | slow-03.mp3 |
-| k dispozícii | до розпорядження | [ˈdispɔziːtsiɪ] | ДІС-по-зіі-ці-і | slow-03.mp3 |
-| s úctou | з повагою | [ˈuːtstɔu] | УУЦ-тоу | slow-03.mp3 |
-| príloha | вкладення | [ˈpriːlɔɦa] | ПРІІ-ло-га | slow-03.mp3 |
+| uchádzať sa o | претендувати на | [ˈuxaːdzac sa] | У-хаа-дзаць са | slow-02.mp3 |
+| pozícia | посада | [ˈpɔziːtsɪja] | ПО-зіі-ці-я | slow-03.mp3 |
+| inzerát | оголошення | [ˈinzɛraːt] | ІН-зе-раат | slow-04.mp3 |
+| spĺňať požiadavky | відповідати вимогам | [ˈsp̩lɲac] | СПЛ-нять | slow-05.mp3 |
+| prínos | внесок, користь | [ˈpriːnɔs] | ПРІІ-нос | slow-06.mp3 |
+| týmto | цим (цим листом) | [ˈtiːmtɔ] | ТІІМ-то | slow-07.mp3 |
+| rád by som | радо би (чол.) / rada by som (жін.) | [ˈraːt bi sɔm] | РААД бі сом | slow-08.mp3 |
+| teším sa na | з нетерпінням чекаю | [ˈtɛʃiːm sa] | ТЄ-шіїм са | slow-09.mp3 |
+| k dispozícii | до розпорядження | [ˈdispɔziːtsiɪ] | ДІС-по-зіі-ці-і | slow-10.mp3 |
+| s úctou | з повагою | [ˈuːtstɔu] | УУЦ-тоу | slow-11.mp3 |
+| príloha | вкладення | [ˈpriːlɔɦa] | ПРІІ-ло-га | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: zdvorilý kondicionál v listoch
 | Прямо (ні) | B2-лист (так) |

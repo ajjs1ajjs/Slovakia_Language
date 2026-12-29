@@ -2,9 +2,18 @@ LEKCIA 428 — Opakovanie B2 / Аудіо-скрипт
 Інструкція: марафон — по 1 реченню з кожної ключової теми.
 
 [SLOW]
-Zhrnúť. Konektor. Navyše. Avšak. Preto. Zdvorilosť.
-Idióm. Register. Esej. Prejav. Argument. Protiargument.
-Overiť zdroj. Plynulosť. Sebahodnotenie. Medzera.
+zhrnúť
+konektor
+navyše, avšak, preto
+zdvorilosť
+idióm
+register
+esej, prejav
+argument, protiargument
+overiť zdroj
+plynulosť
+sebahodnotenie
+medzera
 
 [NORMAL]
 Síce som sa učil, ale idiómy mi dávajú zabrať.

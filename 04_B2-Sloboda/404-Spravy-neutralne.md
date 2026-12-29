@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** розуміти новини і переказувати їх нейтрально, без емоцій та оцінок.
 
 ### 1. FOTO
-`assets/foto/404.jpg` — телестудія новин, ведучий за столом, екрани. Асоціація: `správy` = факти, не думки.
+`assets/foto/404.jpg` — студія телевізійних новин. Асоціація: `správy` = факти, не думки.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | správa | новина, повідомлення | [ˈspraːva] | СПРАА-ва | slow-01.mp3 |
-| udalosť | подія | [ˈudalɔsɟ] | У-да-лость | slow-01.mp3 |
-| zdroj | джерело | [ˈzdrɔj] | Здрой | slow-01.mp3 |
-| overiť | перевірити | [ˈɔvɛriɟ] | О-вє-ріть | slow-01.mp3 |
-| podľa zdroja | за даними джерела | [ˈpɔdʎa ˈzdrɔja] | ПОД-ліа здроя | slow-01.mp3 |
-| nestranný | неупереджений | [ˈnɛstranniː] | НЄ-стран-ніі | slow-01.mp3 |
-| došlo k | сталося | [ˈdɔʃlɔ k] | ДО-ш-ло к | slow-02.mp3 |
-| účastníci | учасники | [ˈuːʧastɲiːtsi] | УУ-част-ніі-ці | slow-02.mp3 |
-| škoda | шкода, збитки | [ˈʃkɔda] | ШКО-да | slow-02.mp3 |
-| svedok | свідок | [ˈsvɛdɔk] | СВЄ-док | slow-02.mp3 |
-| tlačová správa | прес-реліз | [ˈtlaʧɔvaː] | ТЛА-чо-ваа | slow-02.mp3 |
-| zverejniť | опублікувати | [ˈzvɛrɛjɲiɟ] | ЗВЄ-рєй-ніть | slow-02.mp3 |
+| udalosť | подія | [ˈudalɔsc] | У-да-лость | slow-02.mp3 |
+| zdroj | джерело | [ˈzdrɔj] | Здрой | slow-03.mp3 |
+| overiť | перевірити | [ˈɔvɛric] | О-вє-ріть | slow-04.mp3 |
+| podľa zdroja | за даними джерела | [ˈpɔdʎa ˈzdrɔja] | ПОД-ліа здроя | slow-05.mp3 |
+| nestranný | неупереджений | [ˈnɛstranniː] | НЄ-стран-ніі | slow-06.mp3 |
+| došlo k | сталося | [ˈdɔʃlɔ k] | ДО-ш-ло к | slow-07.mp3 |
+| účastníci | учасники | [ˈuːʧastɲiːtsi] | УУ-част-ніі-ці | slow-08.mp3 |
+| škoda | шкода, збитки | [ˈʃkɔda] | ШКО-да | slow-09.mp3 |
+| svedok | свідок | [ˈsvɛdɔk] | СВЄ-док | slow-10.mp3 |
+| tlačová správa | прес-реліз | [ˈtlaʧɔvaː] | ТЛА-чо-ваа | slow-11.mp3 |
+| zverejniť | опублікувати | [ˈzvɛrɛjɲic] | ЗВЄ-рєй-ніть | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: trpný rod / neosobné konštrukcie (нейтральність)
 Новини уникають «я думаю»: `Došlo k nehode. Bolo oznámené, že... Podľa polície...`

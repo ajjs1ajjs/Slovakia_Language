@@ -1,28 +1,52 @@
 {
  "slow": [
   {
-   "text": "príspevok.",
+   "text": "sieť",
    "file": "slow-01.mp3"
   },
   {
-   "text": "heslo.",
+   "text": "príspevok",
    "file": "slow-02.mp3"
   },
   {
-   "text": "súkromie.",
+   "text": "zdieľať",
    "file": "slow-03.mp3"
   },
   {
-   "text": "zablokovať.",
+   "text": "sledovateľ",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Nezdieľaj adresu!",
+   "text": "heslo",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Nahlás ho a zablokuj odosielateľa!",
+   "text": "súkromie",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "podvod",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "nahlásiť",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "zablokovať",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "pripojiť sa",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "stiahnuť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "závislosť",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

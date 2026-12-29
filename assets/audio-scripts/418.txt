@@ -2,9 +2,18 @@ LEKCIA 418 — Technológie / Аудіо-скрипт
 Інструкція: англіцизми з наголосом на 1-й склад.
 
 [SLOW]
-Umelá inteligencia. Aplikácia. Dáta. Súkromie.
-Kyberbezpečnosť. Heslo. Zálohovať. Vývoj.
-Nahradiť. Závislosť. Inovácia. Budúcnosť.
+umelá inteligencia
+aplikácia
+dáta
+súkromie
+kyberbezpečnosť
+heslo
+zálohovať
+vývoj
+nahradiť
+závislosť
+inovácia
+budúcnosť
 
 [NORMAL]
 Umelá inteligencia nám uľahčí prácu, ale nenahradí nás.

@@ -1,35 +1,35 @@
 {
  "slow": [
   {
-   "text": "volám sa Olena.",
+   "text": "volám sa",
    "file": "slow-01.mp3"
   },
   {
-   "text": "teší ma.",
+   "text": "teší ma",
    "file": "slow-02.mp3"
   },
   {
-   "text": "som z Ukrajiny.",
+   "text": "som z Ukrajiny",
    "file": "slow-03.mp3"
   },
   {
-   "text": "bývam v Bratislave.",
+   "text": "bývam v Bratislave",
    "file": "slow-04.mp3"
   },
   {
-   "text": "hovorím po slovensky.",
+   "text": "hovorím po slovensky",
    "file": "slow-05.mp3"
   },
   {
-   "text": "hovorím trochu.",
+   "text": "hovorím trochu",
    "file": "slow-06.mp3"
   },
   {
-   "text": "rozumiem, nerozumiem.",
+   "text": "rozumiem, nerozumiem",
    "file": "slow-07.mp3"
   },
   {
-   "text": "odkiaľ ste? odkiaľ si?",
+   "text": "odkiaľ ste?, odkiaľ si?",
    "file": "slow-08.mp3"
   },
   {
@@ -37,15 +37,15 @@
    "file": "slow-09.mp3"
   },
   {
-   "text": "manžel, manželka.",
+   "text": "manžel, manželka",
    "file": "slow-10.mp3"
   },
   {
-   "text": "deti, rodina.",
+   "text": "deti, rodina",
    "file": "slow-11.mp3"
   },
   {
-   "text": "pracujem, študujem.",
+   "text": "pracujem, študujem",
    "file": "slow-12.mp3"
   }
  ],

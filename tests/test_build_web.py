@@ -65,6 +65,27 @@ class BuildWebTests(unittest.TestCase):
             self.assertNotIn("${x.title.replace", generated)
             self.assertIn("tabs.replaceChildren()", generated)
 
+    def test_dialog_audio_is_matched_to_its_text_line(self) -> None:
+        lines = [
+            "### 4. ROZHOVOR",
+            "— Ahoj, ako sa voláš?",
+            "— Volám sa Peter.",
+            "— Dovidenia.",
+        ]
+        entries = [
+            {"text": "Volám sa Peter.", "file": "dialog-01.mp3"},
+            {"text": "Ahoj, ako sa voláš?", "file": "dialog-02.mp3"},
+            {"text": "Dovidenia.", "file": "dialog-03.mp3"},
+        ]
+        self.assertEqual(
+            build_web.map_dialog_audio(lines, entries),
+            {
+                1: ["dialog-02.mp3"],
+                2: ["dialog-01.mp3"],
+                3: ["dialog-03.mp3"],
+            },
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

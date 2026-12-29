@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** розрізняти sa/si: umývam sa, myslím si, teším sa.
 
 ### 1. FOTO
-`assets/foto/223.jpg` — дзеркало, людина вмивається. Асоціація: `umývam SA` = себе.
+`assets/foto/223.jpg` — ванна кімната: умивальник і дзеркало. Асоціація: `umývam sa` = себе.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)
@@ -15,7 +15,7 @@
 | báť sa | боятись | [baːc sa] | БАА-ць са | slow-05.mp3 |
 | myslieť si | думати (собі) | [ˈmisliɛc si] | МІ-сліець сі | slow-06.mp3 |
 | sadnúť si | сісти | [ˈsadnuːc si] | САД-нууць сі | slow-07.mp3 |
-| dať si | взяти собі / замовити | [dac si] | даць сі | slow-08.mp3 |
+| dať si | взяти собі / замовити | [dac si] | ДАЦЬ СІ | slow-08.mp3 |
 | kúpiť si | купити собі | [ˈkuːpic si] | КУУ-піць сі | slow-09.mp3 |
 | oddýchnuť si | відпочити | [ˈɔddiːxnuːc si] | ОД-діі-х-нууць сі | slow-10.mp3 |
 | pozrieť sa | подивитись | [ˈpɔzrɪɛc sa] | ПО-зріець са | slow-11.mp3 |

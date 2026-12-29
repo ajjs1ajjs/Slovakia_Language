@@ -1,36 +1,52 @@
 {
  "slow": [
   {
-   "text": "Kaviareň. Čašník.",
+   "text": "kaviareň, čašník",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Káva. Presso. Kapučíno.",
+   "text": "káva, presso, kapučíno",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Zákusok. Torta.",
+   "text": "čaj, džús, minerálka",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Prosím si presso.",
+   "text": "zákusok, torta, zmrzlina",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Pre mňa kapučíno.",
+   "text": "prosím si, pre mňa",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Ešte jeden čaj.",
+   "text": "účet, prosím!",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Účet, prosím.",
+   "text": "spolu, zvlášť",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Spolu. Zvlášť.",
+   "text": "chutné, sladké",
    "file": "slow-08.mp3"
+  },
+  {
+   "text": "ešte jedno",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "nie, ďakujem",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "môžete doniesť?",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "je obsadené?",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

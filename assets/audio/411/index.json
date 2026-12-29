@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Sťažnosť. Reklamácia. Chyba. Vada. Požadovať. Náhrada.",
+   "text": "sťažnosť",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Vrátenie peňazí. Lehota. Bezodkladne. Týmto žiadam.",
+   "text": "reklamácia",
    "file": "slow-02.mp3"
   },
   {
-   "text": "V opačnom prípade. Príloha: doklad. Vybavenie.",
+   "text": "chyba, vada",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "požadovať",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "náhrada",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "vrátenie peňazí",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "lehota",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "bezodkladne",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "týmto žiadam",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "v opačnom prípade",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "príloha: doklad",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "vybavenie",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

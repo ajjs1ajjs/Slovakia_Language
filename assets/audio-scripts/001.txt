@@ -2,13 +2,13 @@ LEKCIA 001 — Abeceda a výslovnosť / Аудіо-скрипт для озву�
 Інструкція: записати ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW - повільно, по складах]
-Dobrý deň. [пауза] Dobrý deň.
-Ahoj. [пауза] Ahoj.
-Ďakujem. [пауза] Ďakujem.
-Prosím. [пауза] Prosím.
-Áno. Nie.
-Volám sa Peter.
-Teší ma.
+dobrý deň
+ahoj
+ďakujem
+prosím
+áno, nie
+volám sa
+teší ma
 
 [NORMAL - нормальний темп, діалог]
 — Dobrý deň! Volám sa Peter.

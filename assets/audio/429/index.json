@@ -1,20 +1,52 @@
 {
  "slow": [
   {
-   "text": "Zadanie. Možnosť. Čítanie s porozumením. Doplniť.",
+   "text": "zadanie",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Vybrať správne. Časový limit. Body. Hodnotenie.",
+   "text": "možnosť",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Hranica. Chyba z nepozornosti. Preskočiť a vrátiť sa.",
+   "text": "čítanie s porozumením",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Koncept. Načisto. Úspešnosť.",
+   "text": "doplniť",
    "file": "slow-04.mp3"
+  },
+  {
+   "text": "vybrať správne",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "časový limit",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "body, hodnotenie",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "hranica",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "chyba z nepozornosti",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "preskočiť a vrátiť sa",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "koncept, načisto",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "úspešnosť",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** замовити меню, попросити рахунок, поскаржитись ввічливо.
 
 ### 1. FOTO
-`assets/foto/215.jpg` — офіціант подає страви в ресторані. Асоціація: `jedálny lístok` = вибір.
+`assets/foto/215.jpg` — десерт на тарілці в ресторані. Асоціація: `jedálny lístok` = вибір.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)

@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Prejav. Oslovenie. Myšlienka. Príbeh. Výzva.",
+   "text": "prejav",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Vážené dámy a páni. Dovoľte mi. Predstavte si.",
+   "text": "oslovenie",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Tréma. Očný kontakt. Spomaliť. Zrýchliť. Potlesk.",
+   "text": "myšlienka",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "príbeh",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "výzva",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "vážené dámy a páni",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "dovoľte mi",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "predstavte si",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "tréma",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "očný kontakt",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "spomaliť, zrýchliť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "potlesk",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

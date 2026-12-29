@@ -2,12 +2,18 @@ LEKCIA 320 — Internet a sociálne siete / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-príspevok. [пауза] príspevok.
-heslo. [пауза] heslo.
-súkromie. [пауза] súkromie.
-zablokovať. [пауза] zablokovať.
-Nezdieľaj adresu!
-Nahlás ho a zablokuj odosielateľa!
+sieť
+príspevok
+zdieľať
+sledovateľ
+heslo
+súkromie
+podvod
+nahlásiť
+zablokovať
+pripojiť sa
+stiahnuť
+závislosť
 
 [NORMAL]
 — Koľko času tráviš na sieťach?

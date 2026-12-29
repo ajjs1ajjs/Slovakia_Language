@@ -2,12 +2,18 @@ LEKCIA 304 — Pracovné e-maily / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-predmet. [пауза] predmet.
-príloha. [пауза] príloha.
-vážená pani. [пауза] vážená pani.
-s pozdravom. [пауза] s pozdravom.
-V prílohe posielam návrh.
-Prosím o odpoveď do piatka.
+predmet
+príloha
+vážený pán, vážená pani
+s pozdravom
+prosím o potvrdenie
+v prílohe posielam
+urgentné
+odpoveď
+preposlať
+kópia
+dohodnúť si stretnutie
+teším sa na spoluprácu
 
 [NORMAL]
 Vážená pani Horváthová,

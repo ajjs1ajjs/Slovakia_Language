@@ -2,8 +2,18 @@ LEKCIA 412 — Vyjednávanie / Аудіо-скрипт
 Інструкція: цифри повільно; пауза 1-2 сек між репліками.
 
 [SLOW]
-Vyjednávanie. Ponuka. Protiponuka. Podmienky. Zľava. Ústupok.
-Navrhnúť. Súhlasiť s. Trvať na. Dohodnúť sa. Win-win. Zmluva.
+vyjednávanie
+ponuka
+protiponuka
+podmienky
+zľava
+ústupok
+navrhnúť
+súhlasiť s
+trvať na
+dohodnúť sa
+win-win
+podpísať zmluvu
 
 [NORMAL]
 — Navrhujem nájom 700 eur mesačne vrátane energií.

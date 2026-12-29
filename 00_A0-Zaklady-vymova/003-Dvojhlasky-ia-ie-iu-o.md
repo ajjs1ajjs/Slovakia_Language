@@ -2,7 +2,7 @@
 **Úroveň:** A0 | **Cieľ:** правильно читати ia-ie-iu та ô, не ставити дві довготи поруч.
 
 ### 1. FOTO
-`assets/foto/003-dvojhlasky.jpg` — відкрита книга, поруч чашка молока (mlieko) і стіл (stôl) з хлібом. Асоціація: `mlieko + chlieb + stôl` = сніданок з дифтонгами.
+`assets/foto/003-dvojhlasky.jpg` — сніданок на дерев’яному столі: тости, яйця, сосиски й чашка кави з молоком. Асоціація: `mlieko + chlieb + stôl` = сніданок із дифтонгами та ô.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
@@ -46,7 +46,7 @@
 ### 4. DIALÓG: Raňajky / Сніданок (6 реплік)
 1. — Dobré ráno! Čo je na stole? [ˈdɔbrɛː ˈraːnɔ ˈtʃɔ jɛ na ˈstɔlɛ] — Доброго ранку! Що на столі?
 2. — Chlieb a mlieko. Dobrú chuť! [ˈxlɪɛp a ˈmlɪɛkɔ ˈdɔbruː ˈxuc] — Хліб і молоко. Смачного!
-3. — Ďakujem. Kde je môj nôž? [ˈɟakujɛm gɟɛ jɛ ˈmʊɔj ˈnʊɔʃ] — Дякую. Де мій ніж?
+3. — Ďakujem. Kde je môj nôž? [ˈɟakujɛm gdɛ jɛ ˈmʊɔj ˈnʊɔʃ] — Дякую. Де мій ніж?
 4. — Tu je. Vedľa je krásna pieseň v rádiu. [tu jɛ ˈvɛɟʎa jɛ ˈkraːsna ˈpɪɛsɛɲ f ˈraːdɪju] — Ось. Поруч гарна пісня по радіо.
 5. — Milujem piatok! V piatok je sviatok. [ˈmilujɛm ˈpɪatɔk f ˈpɪatɔk jɛ ˈsfɪatɔk] — Люблю п'ятницю! У п'ятницю свято.
 6. — Áno! Moje miesto je tu pri stole. [ˈaːnɔ ˈmɔjɛ ˈmɪɛstɔ jɛ tu pri ˈstɔlɛ] — Так! Моє місце тут біля столу.

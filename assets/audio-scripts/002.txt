@@ -3,22 +3,18 @@ Voice: ženský + mužský hlas, 44.1kHz MP3. Pauza 2 s medzi frázami v [SLOW].
 Súbory: 002-01.mp3 ... 002-12.mp3 + 002-dialog.mp3
 
 [SLOW - pomaly, po slabikách, každé slovo 2x]
-deň. [pauza] deň.
-ďakujem. [pauza] ďakujem.
-dieťa. [pauza] dieťa.
-divadlo. [pauza] divadlo.
-ticho. [pauza] ticho.
-chuť. [pauza] chuť.
-chlieb. [pauza] chlieb.
-kôň. [pauza] kôň.
-posteľ. [pauza] posteľ.
-ľudia. [pauza] ľudia.
-džús. [pauza] džús.
-medzi. [pauza] medzi.
-Páry: di — dí, ti — tí, ni — ní, li — lí.
-Deti idú do divadla. [pauza] Deti idú do divadla.
-Ticho, prosím! [pauza] Ticho, prosím!
-Kde je posteľ? [pauza] Kde je posteľ?
+deň
+ďakujem
+dieťa
+divadlo
+ticho
+chuť
+chlieb
+kôň
+posteľ
+ľudia
+džús
+medzi
 
 [NORMAL - prirodzené tempo, dialóg V jazykovej škole]
 — Dobrý deň! Čo je to „ď"?

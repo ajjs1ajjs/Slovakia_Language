@@ -2,18 +2,18 @@ LEKCIA 221 — Porovnávanie: komparatív / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-veľký, väčší, najväčší.
-malý, menší, najmenší.
-dobrý, lepší, najlepší.
-zlý, horší, najhorší.
-lacný, lacnejší, najlacnejší.
-drahý, drahší, najdrahší.
-rýchly, rýchlejší, najrýchlejší.
-ako. než.
-oveľa. [пауза] oveľa.
-trochu. [пауза] trochu.
-rovnako. [пауза] rovnako.
-ten istý. [пауза] ten istý.
+veľký — väčší — najväčší
+malý — menší — najmenší
+dobrý — lepší — najlepší
+zlý — horší — najhorší
+lacný — lacnejší
+drahý — drahší
+rýchly — rýchlejší
+ako, než
+oveľa
+trochu
+rovnako
+ten istý
 
 [NORMAL]
 — Ktorý telefón je lepší?

@@ -3,6 +3,12 @@
 
   python tools/build_anki.py
 Вивід: build/Slovak-0-B2.apkg
+
+Особливості:
+- стабільні ID нот/карток (sha1 від лекції + слова) — повторна збірка оновлює
+  ту саму колоду, не створюючи дублікатів;
+- підколоди за рівнями A0..B2;
+- два напрямки картки: SK → UA та UA → SK.
 """
 from __future__ import annotations
 
@@ -29,14 +35,24 @@ LEVELS = {
     "03_B1-Nezavislost": "B1",
     "04_B2-Sloboda": "B2",
 }
+LEVEL_NAMES = {
+    "A0": "Основи вимови",
+    "A1": "Виживання",
+    "A2": "Щоденне життя",
+    "B1": "Незалежність",
+    "B2": "Вільне спілкування",
+}
+DECK_ROOT = "Slovenčina 0 → B2"
 
 SLOV_HDR = re.compile(r"(?m)^#{2,4}\s*\d*\.?\s*SLOV[IÍ][ČC]KA\b", re.I)
 ANY_HDR = re.compile(r"^#{2,4}\s")
 AUDIO_REF = re.compile(r"((?:slow|dialog)-\d{2}\.mp3)")
 
 
-def stable_id(seed: str) -> int:
-    return int(hashlib.sha1(seed.encode("utf-8")).hexdigest()[:12], 16)
+def stable_id(seed: str, salt: str = "") -> int:
+    digest = hashlib.sha1(f"{salt}|{seed}".encode("utf-8")).hexdigest()[:12]
+    value = int(digest, 16)
+    return value or 1
 
 
 def parse_vocab() -> list[dict]:
@@ -86,10 +102,17 @@ def parse_vocab() -> list[dict]:
     return cards
 
 
+def _field(name: str, ord_: int, size: int = 18) -> dict:
+    return {"name": name, "ord": ord_, "sticky": False, "rtl": False,
+            "font": "Arial", "size": size}
+
+
 def build_apkg(cards: list[dict], out_path: Path) -> None:
     now = int(time.time())
     model_id = 1710000001001
-    deck_id = 1710000002001
+    root_deck_id = 1710000002001
+    deck_ids = {lv: root_deck_id + i + 1 for i, lv in enumerate(LEVEL_NAMES)}
+    subdeck_name = {lv: f"{DECK_ROOT}::{lv} {LEVEL_NAMES[lv]}" for lv in LEVEL_NAMES}
 
     models = {
         str(model_id): {
@@ -99,7 +122,7 @@ def build_apkg(cards: list[dict], out_path: Path) -> None:
             "mod": now,
             "usn": -1,
             "sortf": 0,
-            "did": deck_id,
+            "did": root_deck_id,
             "tmpls": [
                 {
                     "name": "SK -> UA",
@@ -120,16 +143,36 @@ def build_apkg(cards: list[dict], out_path: Path) -> None:
                     "did": None,
                     "bfont": "",
                     "bsize": 0,
-                }
+                },
+                {
+                    "name": "UA -> SK",
+                    "ord": 1,
+                    "qfmt": (
+                        "<div class='meta'>{{Level}} · {{Lesson}}</div>"
+                        "<div class='ua'>{{UA}}</div>"
+                    ),
+                    "afmt": (
+                        "{{FrontSide}}<hr id='answer'>"
+                        "<div class='sk'>{{SK}}</div>"
+                        "<div class='ipa'>{{IPA}}</div>"
+                        "<div class='tr'>{{Transcription}}</div>"
+                        "<div class='aud'>{{Audio}}</div>"
+                    ),
+                    "bqfmt": "",
+                    "bafmt": "",
+                    "did": None,
+                    "bfont": "",
+                    "bsize": 0,
+                },
             ],
             "flds": [
-                {"name": "SK", "ord": 0, "sticky": False, "rtl": False, "font": "Arial", "size": 20},
-                {"name": "UA", "ord": 1, "sticky": False, "rtl": False, "font": "Arial", "size": 18},
-                {"name": "IPA", "ord": 2, "sticky": False, "rtl": False, "font": "Arial", "size": 14},
-                {"name": "Transcription", "ord": 3, "sticky": False, "rtl": False, "font": "Arial", "size": 15},
-                {"name": "Audio", "ord": 4, "sticky": False, "rtl": False, "font": "Arial", "size": 12},
-                {"name": "Level", "ord": 5, "sticky": False, "rtl": False, "font": "Arial", "size": 12},
-                {"name": "Lesson", "ord": 6, "sticky": False, "rtl": False, "font": "Arial", "size": 12},
+                _field("SK", 0, 20),
+                _field("UA", 1, 18),
+                _field("IPA", 2, 14),
+                _field("Transcription", 3, 15),
+                _field("Audio", 4, 12),
+                _field("Level", 5, 12),
+                _field("Lesson", 6, 12),
             ],
             "css": (
                 ".card { font-family: Arial, sans-serif; text-align: center; color: #1e293b; background: #fff; padding: 18px; }\n"
@@ -138,16 +181,21 @@ def build_apkg(cards: list[dict], out_path: Path) -> None:
                 ".ua { font-size: 21px; font-weight: 600; color: #0f172a; margin: 10px 0 6px; }\n"
                 ".ipa { font-size: 14px; color: #475569; margin-bottom: 4px; }\n"
                 ".tr { font-size: 15px; color: #166534; }\n"
+                ".aud { margin-top: 10px; }\n"
+                ".night_mode .card { background: #1e293b; color: #e2e8f0; }\n"
+                ".night_mode .sk { color: #60a5fa; }\n"
+                ".night_mode .ua { color: #f1f5f9; }\n"
+                ".night_mode .tr { color: #86efac; }\n"
             ),
             "latexPre": "",
             "latexPost": "",
-            "req": [[0, "all", [0]]],
+            "req": [[0, "all", [0]], [1, "all", [1]]],
         }
     }
     decks = {
-        str(deck_id): {
-            "id": deck_id,
-            "name": "Slovenčina 0 → B2",
+        str(root_deck_id): {
+            "id": root_deck_id,
+            "name": DECK_ROOT,
             "mod": now,
             "usn": -1,
             "lrnToday": [0, 0],
@@ -163,6 +211,24 @@ def build_apkg(cards: list[dict], out_path: Path) -> None:
             "extendRev": 50,
         }
     }
+    for lv, did in deck_ids.items():
+        decks[str(did)] = {
+            "id": did,
+            "name": subdeck_name[lv],
+            "mod": now,
+            "usn": -1,
+            "lrnToday": [0, 0],
+            "revToday": [0, 0],
+            "newToday": [0, 0],
+            "timeToday": [0, 0],
+            "collapsed": False,
+            "browserCollapsed": False,
+            "desc": f"Рівень {lv} · {LEVEL_NAMES[lv]}",
+            "dyn": 0,
+            "conf": 1,
+            "extendNew": 10,
+            "extendRev": 50,
+        }
     dconf = {
         "1": {
             "id": 1,
@@ -179,8 +245,8 @@ def build_apkg(cards: list[dict], out_path: Path) -> None:
         }
     }
     conf = {
-        "activeDecks": [deck_id],
-        "curDeck": deck_id,
+        "activeDecks": [root_deck_id],
+        "curDeck": root_deck_id,
         "newSpread": 0,
         "collapseTime": 1200,
         "timeLim": 0,
@@ -235,8 +301,17 @@ def build_apkg(cards: list[dict], out_path: Path) -> None:
         media_map = {}
         media_files = {}
         seen_media = {}
+        seen_seeds = {}
 
+        def unique_seed(card: dict) -> str:
+            base = f"{card['lid']}|{card['sk']}|{card['ua']}"
+            seen_seeds[base] = seen_seeds.get(base, 0) + 1
+            return base if seen_seeds[base] == 1 else f"{base}|{seen_seeds[base]}"
+
+        n_notes = 0
+        n_cards = 0
         for idx, c in enumerate(cards, 1):
+            seed = unique_seed(c)
             aud_tag = ""
             if c["audio_path"] is not None:
                 mname = f"{c['lid']}-{c['audio_path'].name}"
@@ -250,18 +325,22 @@ def build_apkg(cards: list[dict], out_path: Path) -> None:
             fields = [c["sk"], c["ua"], c["ipa"], c["tr"], aud_tag, c["level"], c["title"]]
             flds = "\x1f".join(fields)
             csum = int(hashlib.sha1(c["sk"].encode("utf-8")).hexdigest()[:8], 16)
-            nid = 1710000100000 + idx
-            cid = 1710000200000 + idx
-            guid = hashlib.sha1(f"{c['lid']}:{idx}:{c['sk']}".encode("utf-8")).hexdigest()[:10]
+            nid = stable_id(seed, "note")
+            guid = hashlib.sha1(f"guid|{seed}".encode("utf-8")).hexdigest()[:12]
             tags = f" Slovak_0_B2 {c['level']} L{c['lid']} "
             cur.execute(
                 "INSERT INTO notes VALUES (?,?,?,?,?,?,?,?,?,0,'')",
                 (nid, guid, model_id, now, -1, tags, flds, c["sk"], csum),
             )
-            cur.execute(
-                "INSERT INTO cards VALUES (?,?,?,0,?,?,0,0,?,0,0,0,0,0,0,0,0,'')",
-                (cid, nid, deck_id, now, -1, idx),
-            )
+            n_notes += 1
+            did = deck_ids.get(c["level"], root_deck_id)
+            for ord_ in (0, 1):
+                cid = stable_id(f"{seed}|{ord_}", "card")
+                cur.execute(
+                    "INSERT INTO cards VALUES (?,?,?,?,?,?,0,0,?,0,0,0,0,0,0,0,0,'')",
+                    (cid, nid, did, ord_, now, -1, idx * 2 + ord_),
+                )
+                n_cards += 1
 
         conn.commit()
         conn.close()
@@ -273,7 +352,10 @@ def build_apkg(cards: list[dict], out_path: Path) -> None:
             for midx, mpath in media_files.items():
                 zf.write(mpath, midx)
 
-    print(f"ANKI OK: {out_path} (cards={len(cards)}, audio={len(media_files)}, size={out_path.stat().st_size // 1024}KB)")
+    print(
+        f"ANKI OK: {out_path} (notes={n_notes}, cards={n_cards}, "
+        f"decks={len(deck_ids) + 1}, audio={len(media_files)}, size={out_path.stat().st_size // 1024}KB)"
+    )
 
 
 def main() -> int:

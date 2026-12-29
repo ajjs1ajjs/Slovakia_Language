@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Розповісти про книжку, рекомендувати, говорити про читацькі звички.
 
 ### 1. FOTO
-`assets/foto/319.jpg` — затишна бібліотека, людина з книжкою і кавою. Асоціація: читання.
+`assets/foto/319.jpg` — людина читає книжку, вкрившись пледом. Асоціація: читання.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| román | роман | [ˈromaːn] | ро́ман | slow-01.mp3 |
-| detektívka | детектив | [ˈɟɛtɛktiːfka] | дє́тектівка | — |
-| autor / autorka | автор / авторка | [ˈautor] | а́утор | slow-02.mp3 |
-| hlavná postava | головний герой | [ˈɦlavnaː ˈpostava] | гла́вна по́става | — |
-| dej | сюжет | [ɟɛj] | дєй | — |
-| kapitola | розділ | [ˈkapitola] | ка́пітола | slow-03.mp3 |
-| knižnica | бібліотека | [ˈkɲiʒnitsa] | кні́жніца | — |
-| požičať si | позичити (взяти) | [ˈpoʒitʃac si] | по́жічаць сі | — |
-| vrátiť | повернути | [ˈvraːcic] | вра́тіць | — |
-| napínavý | захопливий | [ˈnapiːnaviː] | на-пі́наві | slow-04.mp3 |
-| dočítať | дочитати | [ˈdotʃiːtac] | до́чітаць | — |
-| odporúčanie | рекомендація | [ˈodporuːtʃaɲi̯ɛ] | о́дпоручаніє | — |
+| román | роман | [ˈromaːn] | РО-ман | slow-01.mp3 |
+| detektívka | детектив | [ˈɟɛtɛktiːfka] | ДЄ-те-кті-вка | slow-02.mp3 |
+| autor / autorka | автор / авторка | [ˈautor] | А-у-тор | slow-03.mp3 |
+| hlavná postava | головний герой | [ˈɦlavnaː ˈpostava] | ГЛА-вна ПО-ста-ва | slow-04.mp3 |
+| dej | сюжет | [ɟɛj] | ДЄЙ | slow-05.mp3 |
+| kapitola | розділ | [ˈkapitola] | КА-пі-то-ла | slow-06.mp3 |
+| knižnica | бібліотека | [ˈkɲiʒnitsa] | КНІ-жні-ца | slow-07.mp3 |
+| požičať si | позичити (взяти) | [ˈpoʒitʃac si] | ПО-жі-чаць сі | slow-08.mp3 |
+| vrátiť | повернути | [ˈvraːcic] | ВРА-тіць | slow-09.mp3 |
+| napínavý | захопливий | [ˈnapiːnaviː] | на-ПІ-на-ві | slow-10.mp3 |
+| dočítať | дочитати | [ˈdotʃiːtac] | ДО-чі-таць | slow-11.mp3 |
+| odporúčanie | рекомендація | [ˈodporuːtʃaɲi̯ɛ] | О-дпо-ру-ча-ні-є | slow-12.mp3 |
 
 ### 3. GRAMATIKA: vzťahné zámená «ktorý, ktorá, ktoré»
 Правило: **ktorý** узгоджується в роді/числі з іменником.

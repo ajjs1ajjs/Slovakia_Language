@@ -1,36 +1,52 @@
 {
  "slow": [
   {
-   "text": "výlet.",
+   "text": "výlet",
    "file": "slow-01.mp3"
   },
   {
-   "text": "hrad.",
+   "text": "hrad",
    "file": "slow-02.mp3"
   },
   {
-   "text": "jaskyňa.",
+   "text": "jaskyňa",
    "file": "slow-03.mp3"
   },
   {
-   "text": "ubytovanie.",
+   "text": "vrch",
    "file": "slow-04.mp3"
   },
   {
-   "text": "spiatočný lístok.",
+   "text": "ubytovanie",
    "file": "slow-05.mp3"
   },
   {
-   "text": "prestupovať.",
+   "text": "spiatočný lístok",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Cestujem s rodinou.",
+   "text": "cestovný poriadok",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Vlak meškal 10 minút.",
+   "text": "pamiatka",
    "file": "slow-08.mp3"
+  },
+  {
+   "text": "termálne kúpalisko",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "turistický chodník",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "prestupovať",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "meškať",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

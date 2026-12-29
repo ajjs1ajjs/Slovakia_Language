@@ -1,36 +1,52 @@
 {
  "slow": [
   {
-   "text": "Predavač. Zákazník.",
+   "text": "predavač, zákazník",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Veľkosť. Farba.",
+   "text": "veľkosť, farba",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Môžem si vyskúšať?",
+   "text": "môžem si vyskúšať?",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Kabínka. Zrkadlo.",
+   "text": "kabínka, zrkadlo",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Je mi malé.",
+   "text": "je mi malé, veľké",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Beriem si ho.",
+   "text": "koľko stojí?, zľava",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Koľko stojí?",
+   "text": "beriem, neberiem",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Platím kartou.",
+   "text": "taška, bloček, pokladňa",
    "file": "slow-08.mp3"
+  },
+  {
+   "text": "platiť kartou, hotovosť",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "otvorené do",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "iná farba, iná veľkosť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "máte ?, nemáte ?",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

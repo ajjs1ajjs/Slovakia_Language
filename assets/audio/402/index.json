@@ -1,12 +1,52 @@
 {
  "slow": [
   {
-   "text": "Prezentácia. Úvod. Jadro. Záver. Snímka. Graf.",
+   "text": "prezentácia",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Prejsť k. Zhrnúť. Otázky a odpovede. Publikum. Plynulo. Presvedčivo.",
+   "text": "úvod",
    "file": "slow-02.mp3"
+  },
+  {
+   "text": "jadro",
+   "file": "slow-03.mp3"
+  },
+  {
+   "text": "záver",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "snímka, slajd",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "graf",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "prejsť k",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "zhrnúť",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "otázky a odpovede",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "publikum",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "plynulo",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "presvedčivo",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

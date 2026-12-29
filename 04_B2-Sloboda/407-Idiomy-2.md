@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** вживати 12 ідіом з тілом і характером; відрізняти формальні/розмовні.
 
 ### 1. FOTO
-`assets/foto/407.jpg` — руки вгору (здаюсь) + очі, що дивляться вгору. Асоціація: тіло говорить ідіомами.
+`assets/foto/407.jpg` — крупний план ока. Асоціація: ідіоми з тілом: `mať oči aj vzadu`.
 
 ### 2. SLOVÍČKA-ідіоми (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | mať dlhé prsty | мати довгі пальці → красти | [ˈprsti] | ПРС-ті | slow-01.mp3 |
-| mať oči všade | мати очі всюди → все бачити | [ˈɔʧi] | О-чі | slow-01.mp3 |
-| pustiť si hubu na špacír | відпустити рота → бовкнути зайве | [ˈɦubu] | ГУ-бу | slow-01.mp3 |
-| držať jazyk za zubami | тримати язик за зубами | [ˈjazik] | Я-зик | slow-02.mp3 |
-| mať srdce na jazyku | мати серце на язиці → щирий | [ˈsrdtsɛ] | СРД-це | slow-02.mp3 |
-| brať niečo na ľahkú váhu | брати легко → недооцінювати | [ˈvaːɦu] | ВАА-гу | — |
-| hodiť niečo za hlavu | кинути за голову → забути | [ˈɦlavu] | ГЛА-ву | — |
-| mať niečo v malíčku | мати в мізинці → знати досконало | [ˈmaliːʧku] | МА-лііч-ку | — |
-| stáť nohami na zemi | стояти ногами на землі → реаліст | [ˈnɔɦami] | НО-га-мі | slow-03.mp3 |
-| sedieť na dvoch stoličkách | сидіти на двох стільцях | [ˈstɔliʧkaːʧ] | СТО-ліч-ках | slow-04.mp3 |
-| otvoriť niekomu oči | відкрити очі → показати правду | [ˈɔtvɔriɟ] | ОТ-во-ріть | — |
-| ísť z ruky do ruky | йти з рук у руки | [ˈruki] | РУ-кі | — |
+| mať oči všade | мати очі всюди → все бачити | [ˈɔʧi] | О-чі | slow-02.mp3 |
+| pustiť si hubu na špacír | відпустити рота → бовкнути зайве | [ˈɦubu] | ГУ-бу | slow-03.mp3 |
+| držať jazyk za zubami | тримати язик за зубами | [ˈjazik] | Я-зик | slow-04.mp3 |
+| mať srdce na jazyku | мати серце на язиці → щирий | [ˈsrdtsɛ] | СРД-це | slow-05.mp3 |
+| brať niečo na ľahkú váhu | брати легко → недооцінювати | [ˈvaːɦu] | ВАА-гу | slow-06.mp3 |
+| hodiť niečo za hlavu | кинути за голову → забути | [ˈɦlavu] | ГЛА-ву | slow-07.mp3 |
+| mať niečo v malíčku | мати в мізинці → знати досконало | [ˈmaliːʧku] | МА-лііч-ку | slow-08.mp3 |
+| stáť nohami na zemi | стояти ногами на землі → реаліст | [ˈnɔɦami] | НО-га-мі | slow-09.mp3 |
+| sedieť na dvoch stoličkách | сидіти на двох стільцях | [ˈdvɔx] / [ˈstɔliʧkaːx] | СТО-ліч-ках | slow-10.mp3 |
+| otvoriť niekomu oči | відкрити очі → показати правду | [ˈɔtvɔric] | ОТ-во-ріть | slow-11.mp3 |
+| ísť z ruky do ruky | йти з рук у руки | [ˈruki] | РУ-кі | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: predpony menia význam (do-, od-, pre-, vy-)
 Префікс змінює напрям: `držať → zadržať / udržať; hovoriť → prehovoriť / dohovoriť sa`.

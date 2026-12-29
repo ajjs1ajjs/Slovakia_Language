@@ -2,7 +2,7 @@
 **Úroveň:** A0 | **Cieľ:** вітатися, прощатися, дякувати й перепрошувати формально і неформально.
 
 ### 1. FOTO
-`assets/foto/004-pozdravy.jpg` — усміхнена пара вітається на вулиці Братислави: рукостискання вдень, махання рукою на прощання. Асоціація: ранок/день/вечір = різне привітання.
+`assets/foto/004-pozdravy.jpg` — старовинна стереофотографія: натовп на пристані махає кораблю на прощання. Асоціація: `dovidenia` = помах рукою на прощання.
 
 ### 2. SLOVÍČKA (12 фраз)
 | SK | UA | IPA | Укр. транскрипція | Audio |
@@ -36,7 +36,7 @@
 - Питання-відповідь: `Ako sa máte?` (Як ви?) → `Ďakujem, dobre.` (Дякую, добре.)
 
 3 приклади:
-1. `Prepáčte, kde je stanica?` [ˈprɛpaːtʃcɛ gɟɛ jɛ ˈstaɲitsa] — ПРЕ-паач-тє, ґдє є СТА-ні-ца? (Перепрошую, де вокзал?)
+1. `Prepáčte, kde je stanica?` [ˈprɛpaːtʃcɛ gdɛ jɛ ˈstaɲitsa] — ПРЕ-паач-тє, ґдє є СТА-ні-ца? (Перепрошую, де вокзал?)
 2. `Nech sa páči, ďakujem pekne!` [ˈnɛx sa ˈpaːtʃi ˈɟakujɛm ˈpɛknɛ] — НЕх са ПАА-чі, ДЯ-ку-єм ПЕ-кне!
 3. `Majte sa! Dovidenia!` [ˈmajtɛ sa ˈdɔviɟɛɲɪa] — МАЙ-тє са! ДО-ві-дє-ня!
 
@@ -45,7 +45,7 @@
 2. — Dobrý deň! Áno, trochu. [ˈdɔbriː ˈɟɛɲ ˈaːnɔ ˈtrɔxu] — Добрий день! Так, трохи.
 3. — Ako sa máte? [ˈakɔ sa ˈmaːtɛ] — Як справи? (Як ви ся маєте?)
 4. — Ďakujem, dobre. A vy? [ˈɟakujɛm ˈdɔbrɛ a ˈvi] — Дякую, добре. А ви?
-5. — Tiež dobre, ďakujem pekne. Prosím, kde je centrum? [ˈtɪɛʒ ˈdɔbrɛ ˈɟakujɛm ˈpɛknɛ ˈprɔsiːm gɟɛ jɛ ˈtsɛntrum] — Теж добре, щиро дякую. Скажіть, будь ласка, де центр?
+5. — Tiež dobre, ďakujem pekne. Prosím, kde je centrum? [ˈtɪɛʒ ˈdɔbrɛ ˈɟakujɛm ˈpɛknɛ ˈprɔsiːm gdɛ jɛ ˈtsɛntrum] — Теж добре, щиро дякую. Скажіть, будь ласка, де центр?
 6. — Rovno a doprava. Nech sa páči. [ˈrɔvnɔ a ˈdɔprava ˈnɛx sa ˈpaːtʃi] — Прямо і праворуч. Ось, будь ласка. (показує)
 7. — Ďakujem! Majte sa! [ˈɟakujɛm ˈmajtɛ sa] — Дякую! Бувайте!
 8. — Dovidenia! [ˈdɔviɟɛɲɪa] — До побачення!

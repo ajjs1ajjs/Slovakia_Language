@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Повторити ключову граматику B1: kondicionál, imperatív, vedľajšie vety, trpné príčestie.
 
 ### 1. FOTO
-`assets/foto/328.jpg` — конспект з підсумками, стікери і маркери. Асоціація: повторення.
+`assets/foto/328.jpg` — стіл, устелений списаними аркушами конспектів. Асоціація: повторення.
 
 ### 2. SLOVÍČKA (12) — opakovanie kľúčových
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| keby | якби | [ˈkɛbi] | ке́бі | slow-01.mp3 |
-| aby | щоб | [ˈabi] | а́бі | slow-02.mp3 |
-| lebo | бо | [ˈlɛbo] | ле́бо | — |
-| keď | коли | [kɛc] | кедь | — |
-| že | що | [ʒɛ] | же | — |
-| urob! | зроби! | [ˈurɔp] | у́роб | slow-03.mp3 |
-| chcel by som | я хотів би | [ˈxtsɛl bi som] | хцел бі сом | — |
-| je urobené | зроблено (пасив) | [jɛ ˈurobɛnɛː] | є у́робене | slow-04.mp3 |
-| hoci | хоча | [ˈɦotsi] | го́ці | — |
-| preto | тому | [ˈprɛto] | пре́то | — |
-| podmienka | умова | [ˈpodmi̯ɛnka] | по́дмієнка | — |
-| výsledok | результат | [ˈviːslɛdok] | ві́следок | — |
+| keby | якби | [ˈkɛbi] | КЕ-бі | slow-01.mp3 |
+| aby | щоб | [ˈabi] | А-бі | slow-02.mp3 |
+| lebo | бо | [ˈlɛbo] | ЛЕ-бо | slow-03.mp3 |
+| keď | коли | [kɛc] | КЕДЬ | slow-04.mp3 |
+| že | що | [ʒɛ] | ЖЕ | slow-05.mp3 |
+| urob! | зроби! | [ˈurɔp] | У-роб | slow-06.mp3 |
+| chcel by som | я хотів би | [ˈxtsɛl bi som] | ХЦЕЛ БІ СОМ | slow-07.mp3 |
+| je urobené | зроблено (пасив) | [jɛ ˈurobɛnɛː] | є У-ро-бе-не | slow-08.mp3 |
+| hoci | хоча | [ˈɦotsi] | ГО-ці | slow-09.mp3 |
+| preto | тому | [ˈprɛto] | ПРЕ-то | slow-10.mp3 |
+| podmienka | умова | [ˈpodmi̯ɛnka] | ПО-дмі-є-нка | slow-11.mp3 |
+| výsledok | результат | [ˈviːslɛdok] | ВІ-сле-док | slow-12.mp3 |
 
 ### 3. GRAMATIKA: veľká tabuľka B1 — 4 javy naraz
 | Jav | Vzorec | Príklad |

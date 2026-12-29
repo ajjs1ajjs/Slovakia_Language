@@ -31,10 +31,16 @@ class ResourceParser(HTMLParser):
 
 def verify(path: Path) -> tuple[int, int]:
     source = path.read_text(encoding="utf-8")
-    match = re.search(r"const LESSONS = (.*?);\s*\nlet activeLevel", source, re.S)
+    match = re.search(
+        r"const LESSONS = (.*?);\nconst GLOSSARY = (.*?);\nconst REFERENCE_HTML = (.*?);\nlet activeLevel",
+        source,
+        re.S,
+    )
     if not match:
-        raise ValueError("не знайдено масив LESSONS у згенерованому HTML")
+        raise ValueError("не знайдено LESSONS/GLOSSARY/REFERENCE_HTML у згенерованому HTML")
     lessons = json.loads(match.group(1))
+    glossary = json.loads(match.group(2))
+    reference_html = json.loads(match.group(3))
     if not isinstance(lessons, list) or len(lessons) != 111:
         raise ValueError(f"очікувалося 111 лекцій, знайдено {len(lessons) if isinstance(lessons, list) else 'не масив'}")
     if any(not isinstance(lesson, dict) for lesson in lessons):
@@ -44,16 +50,35 @@ def verify(path: Path) -> tuple[int, int]:
         raise ValueError("ID лекції має бути рядком")
     if len(set(ids)) != 111 or any(not re.fullmatch(r"\d{3}", lid) for lid in ids):
         raise ValueError("ID лекцій відсутні, дублюються або мають некоректний формат")
+    if not isinstance(glossary, list) or len(glossary) < 1000:
+        raise ValueError(f"очікувався глосарій >= 1000 записів, знайдено {len(glossary) if isinstance(glossary, list) else 'не масив'}")
+    if not isinstance(reference_html, str) or not reference_html.strip():
+        raise ValueError("REFERENCE_HTML має бути непорожнім рядком (очікується DOVIEDOK-GRAMATIKA.md)")
 
     parser = ResourceParser()
     for lesson in lessons:
         if not isinstance(lesson.get("title"), str) or not isinstance(lesson.get("html"), str):
             raise ValueError(f"некоректні поля лекції {lesson.get('id')}")
+        if not isinstance(lesson.get("searchText"), str) or not lesson["searchText"].strip():
+            raise ValueError(f"у лекції {lesson.get('id')} немає searchText для повнотекстового пошуку")
         parser.feed(lesson["html"])
+
+    for entry in glossary:
+        if not isinstance(entry, dict) or not all(isinstance(entry.get(k), str) for k in ("lid", "level", "sk", "ua", "ipa", "tr")):
+            raise ValueError("некоректний запис глосарію")
+        if not re.fullmatch(r"\d{3}", entry["lid"]):
+            raise ValueError(f"некоректний lid у глосарії: {entry['lid']!r}")
+        audio = entry.get("audio", "")
+        if audio:
+            parser.resources.append(audio)
 
     asset_root = path.parent / "assets"
     checked = 0
+    seen_resources: set[str] = set()
     for resource in parser.resources:
+        if resource in seen_resources:
+            continue
+        seen_resources.add(resource)
         parsed = urlsplit(resource)
         if parsed.scheme or parsed.netloc or not resource.startswith("assets/"):
             raise ValueError(f"посилання на ресурс не є локальним: {resource}")

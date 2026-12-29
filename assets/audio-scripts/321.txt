@@ -2,11 +2,18 @@ LEKCIA 321 — Životné prostredie / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-prostredie. [пауза] prostredie.
-triediť odpad. [пауза] triediť odpad.
-recyklovať. [пауза] recyklovať.
-Čím viac triedime, tým menej odpadu.
-Chráňme prírodu!
+prostredie
+triediť odpad
+recyklovať
+znečistenie
+ovzdušie
+šetriť vodou
+taška
+jednorazový
+uhlíková stopa
+chrániť prírodu
+globálne otepľovanie
+dobrovoľník
 
 [NORMAL]
 — Prečo triedime odpad?

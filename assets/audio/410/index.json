@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Motivačný list. Uchádzať sa o. Pozícia. Inzerát.",
+   "text": "motivačný list",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Spĺňať požiadavky. Prínos. Rád by som. Rada by som.",
+   "text": "uchádzať sa o",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Teším sa na. K dispozícii. S úctou. Príloha.",
+   "text": "pozícia",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "inzerát",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "spĺňať požiadavky",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "prínos",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "týmto",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "rád by som",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "teším sa na",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "k dispozícii",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "s úctou",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "príloha",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

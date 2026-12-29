@@ -2,18 +2,18 @@ LEKCIA 208 — Pošta a balíky / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-pošta. [пауза] pošta.
-balík. [пауза] balík.
-list. pohľadnica.
-známka. [пауза] známka.
-adresa. odosielateľ.
-príjemca. [пауза] príjemca.
-poslať. [пауза] poslať.
-doporučene. [пауза] doporučene.
-dobierka. [пауза] dobierka.
-podacie číslo. [пауза] podacie číslo.
-doručiť. [пауза] doručiť.
-PSČ. [пауза] PSČ.
+pošta
+balík
+list, pohľadnica
+známka
+adresa, odosielateľ
+príjemca
+poslať
+doporučene
+dobierka
+podacie číslo
+doručiť
+PSČ
 
 [NORMAL]
 — Dobrý deň, chcem poslať balík.

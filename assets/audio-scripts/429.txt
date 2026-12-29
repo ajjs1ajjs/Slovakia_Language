@@ -2,10 +2,18 @@ LEKCIA 429 — Mock test písomný / Аудіо-скрипт
 Інструкція: прочитай zadanie вголос двічі; дихання 4-7-8.
 
 [SLOW]
-Zadanie. Možnosť. Čítanie s porozumením. Doplniť.
-Vybrať správne. Časový limit. Body. Hodnotenie.
-Hranica. Chyba z nepozornosti. Preskočiť a vrátiť sa.
-Koncept. Načisto. Úspešnosť.
+zadanie
+možnosť
+čítanie s porozumením
+doplniť
+vybrať správne
+časový limit
+body, hodnotenie
+hranica
+chyba z nepozornosti
+preskočiť a vrátiť sa
+koncept, načisto
+úspešnosť
 
 [NORMAL - inštrukcie k testu]
 Prečítajte si zadanie dvakrát, potom podčiarknite kľúčové slová.

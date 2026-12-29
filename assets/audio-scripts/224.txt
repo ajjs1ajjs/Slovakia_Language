@@ -2,18 +2,18 @@ LEKCIA 224 — Opakovanie A2 / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-opakovať. [пауза] opakovať.
-chyba. [пауза] chyba.
-správne. zle.
-rozumieť. [пауза] rozumieť.
-pamätať si. [пауза] pamätať si.
-zabudnúť. [пауза] zabudnúť.
-slovník. [пауза] slovník.
-veta. [пауза] veta.
-otázka. odpoveď.
-test. [пауза] test.
-úspech. [пауза] úspech.
-držím palce! [пауза] držím palce!
+opakovať
+chyba
+správne, zle
+rozumieť
+pamätať si
+zabudnúť
+slovník
+veta
+otázka, odpoveď
+test
+úspech
+držím palce!
 
 [NORMAL]
 — Učíš sa na test?

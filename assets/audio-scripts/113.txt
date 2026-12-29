@@ -1,14 +1,18 @@
 LEKCIA 113 — Na ulici / Аудіо-скрипт
 
 [SLOW]
-Prepáčte. Prosím vás.
-Neviem. Viem.
-Pomôžete mi?
-Hľadám Hlavnú ulicu.
-Rovno. Doprava. Doľava.
-Koľko je hodín?
-Nie je začo.
-Dovidenia!
+prepáčte, pozor!
+prosím vás
+neviem, viem
+pomôžete mi?
+hľadám, idem
+rovno, doprava, doľava
+koľko je hodín?
+nie je začo
+tu, tam, vedľa
+ulica, roh
+ďaleko, blízko
+dovidenia!
 
 [NORMAL]
 — Prepáčte, prosím vás...

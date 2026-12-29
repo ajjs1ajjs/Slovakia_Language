@@ -2,18 +2,18 @@ LEKCIA 211 — Rozprávanie v minulosti 1 / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-včera. predvčerom.
-minulý týždeň. [пауза] minulý týždeň.
-bol som. [пауза] bol som.
-robil som. [пауза] robil som.
-išiel som. [пауза] išiel som.
-videl som. [пауза] videl som.
-jedol som. [пауза] jedol som.
-spal som. [пауза] spal som.
-hovoril som. [пауза] hovoril som.
-potom. najprv.
-zrazu. [пауза] zrazu.
-nakoniec. [пауза] nakoniec.
+včera, predvčerom
+minulý
+byť — bol som
+robiť — robil som
+ísť — išiel som
+vidieť — videl som
+jesť — jedol som
+spať — spal som
+hovoriť — hovoril som
+potom, najprv
+zrazu
+nakoniec
 
 [NORMAL]
 — Čo si robil včera?

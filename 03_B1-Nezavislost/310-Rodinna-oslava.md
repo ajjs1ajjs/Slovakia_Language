@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Організувати родинне свято: запросити, привітати, виголосити тост.
 
 ### 1. FOTO
-`assets/foto/310.jpg` — святковий стіл, торт зі свічками, родина разом. Асоціація: свято.
+`assets/foto/310.jpg` — торт із запаленими свічками-літерами. Асоціація: свято.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| oslava | свято, святкування | [ˈoslava] | о́слава | slow-01.mp3 |
-| narodeniny | день народження | [ˈnaroɟɛnini] | на́родєніні | dialog-02.mp3 |
-| gratulovať | вітати | [ˈgratulovac] | гра́туловаць | slow-02.mp3 |
-| priať | бажати | [ˈpri̯ac] | пріяць | — |
-| prípitok | тост | [ˈpriːpitok] | прі́піток | slow-03.mp3 |
-| torta | торт | [ˈtorta] | то́рта | slow-04.mp3 |
-| sviečka | свічка | [ˈsvi̯ɛtʃka] | свіє́чка | — |
-| pozvánka | запрошення | [ˈpozvaːnka] | по́званка | — |
-| hostiteľ | господар (свята) | [ˈɦoscitɛʎ] | го́стітєль | — |
-| usadiť sa | сісти (за стіл) | [ˈusadic sa] | у́садіць са | — |
-| obslúžiť | обслужити, пригостити | [ˈopsluːʒic] | о́пслужіць | — |
-| veselo | весело | [ˈvɛsɛlo] | ве́село | dialog-05.mp3 |
+| oslava | свято, святкування | [ˈoslava] | О-сла-ва | slow-01.mp3 |
+| narodeniny | день народження | [ˈnaroɟɛnini] | НА-ро-дє-ні-ні | slow-02.mp3 |
+| gratulovať | вітати | [ˈgratulovac] | ГРА-ту-ло-ваць | slow-03.mp3 |
+| priať | бажати | [ˈpri̯ac] | ПРІЯЦЬ | slow-04.mp3 |
+| prípitok | тост | [ˈpriːpitok] | ПРІ-пі-ток | slow-05.mp3 |
+| torta | торт | [ˈtorta] | ТО-рта | slow-06.mp3 |
+| sviečka | свічка | [ˈsvi̯ɛtʃka] | сві-Є-чка | slow-07.mp3 |
+| pozvánka | запрошення | [ˈpozvaːnka] | ПО-зва-нка | slow-08.mp3 |
+| hostiteľ | господар (свята) | [ˈɦoscitɛʎ] | ГО-сті-тєль | slow-09.mp3 |
+| usadiť sa | сісти (за стіл) | [ˈusadic sa] | У-са-діць са | slow-10.mp3 |
+| obslúžiť | обслужити, пригостити | [ˈopsluːʒic] | О-пслу-жіць | slow-11.mp3 |
+| veselo | весело | [ˈvɛsɛlo] | ВЕ-се-ло | slow-12.mp3 |
 
 ### 3. GRAMATIKA: datív pri blahoželaní — «priať komu čo»
 Правило: **priať + datív (komu) + akuzatív (čo)**.

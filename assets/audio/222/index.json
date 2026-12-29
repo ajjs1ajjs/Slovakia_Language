@@ -1,64 +1,52 @@
 {
  "slow": [
   {
-   "text": "musieť.",
+   "text": "musieť",
    "file": "slow-01.mp3"
   },
   {
-   "text": "musieť. musím. musíš. musí.",
+   "text": "môcť",
    "file": "slow-02.mp3"
   },
   {
-   "text": "môcť.",
+   "text": "chcieť",
    "file": "slow-03.mp3"
   },
   {
-   "text": "môcť. môžem. môžeš. môže.",
+   "text": "smieť",
    "file": "slow-04.mp3"
   },
   {
-   "text": "chcieť.",
+   "text": "vedieť",
    "file": "slow-05.mp3"
   },
   {
-   "text": "chcieť. chcem. chceš. chce.",
+   "text": "mať",
    "file": "slow-06.mp3"
   },
   {
-   "text": "smieť. nesmie sa.",
+   "text": "zákaz",
    "file": "slow-07.mp3"
   },
   {
-   "text": "vedieť.",
+   "text": "povolené, zakázané",
    "file": "slow-08.mp3"
   },
   {
-   "text": "mať povinnosť.",
+   "text": "ihneď",
    "file": "slow-09.mp3"
   },
   {
-   "text": "zákaz.",
+   "text": "prestať",
    "file": "slow-10.mp3"
   },
   {
-   "text": "povolené. zakázané.",
+   "text": "začať",
    "file": "slow-11.mp3"
   },
   {
-   "text": "ihneď.",
+   "text": "skúsiť",
    "file": "slow-12.mp3"
-  },
-  {
-   "text": "prestať.",
-   "file": "slow-13.mp3"
-  },
-  {
-   "text": "začať.",
-   "file": "slow-14.mp3"
-  },
-  {
-   "text": "skúsiť.",
-   "file": "slow-15.mp3"
   }
  ],
  "normal": [

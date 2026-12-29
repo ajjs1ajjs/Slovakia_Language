@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Подати скаргу ввічливо але твердо: описати проблему, вимагати рішення.
 
 ### 1. FOTO
-`assets/foto/314.jpg` — клієнт на рецепції зі зламаним товаром, чек у руці. Асоціація: рекламація.
+`assets/foto/314.jpg` — стійка рецепції в холі. Асоціація: рекламація.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| sťažnosť | скарга | [ˈscɛʒnosc] | сця́жность | slow-01.mp3 |
-| reklamácia | рекламація, повернення | [ˈrɛklamaːtsi̯a] | ре́кламація | slow-02.mp3 |
-| pokazený | зламаний, зіпсований | [ˈpokazɛniː] | по́казені | slow-03.mp3 |
-| záruka | гарантія | [ˈzaːruka] | за́рука | slow-04.mp3 |
-| bloček / pokladničný doklad | чек | [ˈblotʃɛk] | бло́чек | — |
-| vrátenie peňazí | повернення грошей | [ˈvraːcɛɲi̯ɛ ˈpɛɲaziː] | вра́ценіє пе́нязі | dialog-03.mp3 |
-| výmena | обмін | [ˈviːmɛna] | ві́мена | — |
-| chyba | помилка, дефект | [ˈxiba] | хі́ба | — |
-| nespokojný | незадоволений | [ˈnɛspokojniː] | не́спокойні | — |
-| žiadať | вимагати | [ˈʒi̯adac] | жя́даць | — |
-| ospravedlnenie | вибачення | [ˈospravɛdlnɛɲi̯ɛ] | о́справедлненіє | — |
-| lehota na vybavenie | строк розгляду | [ˈlɛɦota] | ле́гота | — |
+| sťažnosť | скарга | [ˈscɛʒnosc] | СЦЯ-жность | slow-01.mp3 |
+| reklamácia | рекламація, повернення | [ˈrɛklamaːtsi̯a] | РЕ-кла-ма-ці-я | slow-02.mp3 |
+| pokazený | зламаний, зіпсований | [ˈpokazɛniː] | ПО-ка-зе-ні | slow-03.mp3 |
+| záruka | гарантія | [ˈzaːruka] | ЗА-ру-ка | slow-04.mp3 |
+| bloček / pokladničný doklad | чек | [ˈblotʃɛk] | БЛО-чек | slow-05.mp3 |
+| vrátenie peňazí | повернення грошей | [ˈvraːcɛɲi̯ɛ ˈpɛɲaziː] | ВРА-це-ні-є ПЕ-ня-зі | slow-06.mp3 |
+| výmena | обмін | [ˈviːmɛna] | ВІ-ме-на | slow-07.mp3 |
+| chyba | помилка, дефект | [ˈxiba] | ХІ-ба | slow-08.mp3 |
+| nespokojný | незадоволений | [ˈnɛspokojniː] | НЕ-спо-ко-йні | slow-09.mp3 |
+| žiadať | вимагати | [ˈʒi̯adac] | ЖЯ-даць | slow-10.mp3 |
+| ospravedlnenie | вибачення | [ˈospravɛdlnɛɲi̯ɛ] | О-спра-ве-длне-ні-є | slow-11.mp3 |
+| lehota na vybavenie | строк розгляду | [ˈlɛɦota] | ЛЕ-го-та | slow-12.mp3 |
 
 ### 3. GRAMATIKA: trpné príčestie — «je pokazený» (пасивний стан, частина 1)
 Правило: **byť + trpné príčestie** (urobený, pokazený, zaplatený).

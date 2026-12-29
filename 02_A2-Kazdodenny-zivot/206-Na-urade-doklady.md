@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** оформити документи, дозвіл на проживання, зрозуміти формуляр.
 
 ### 1. FOTO
-`assets/foto/206.jpg` — вікно прийому в установі, формуляри. Асоціація: `úrad` = черга + папір.
+`assets/foto/206.jpg` — віконце установи зі стосами паспортів. Асоціація: `úrad` = документи + черга.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)
@@ -35,7 +35,7 @@
 ### 4. DIALÓG: Na cudzineckej polícii
 1. — Dobrý deň, potrebujem povolenie na pobyt. [ˈdɔbriː ɟɛɲ ˈpɔtrɛbujɛm ˈpɔvɔlɛɲɪɛ na ˈpɔbit] — Добрий день, мені потрібен дозвіл на проживання.
 2. — Vyplňte tento formulár, prosím. [ˈvipl̥ɲtɛ ˈtɛntɔ ˈfɔrmulaːr ˈprɔsiːm] — Заповніть цей формуляр, будь ласка.
-3. — Kde ho podpíšem? [gɟɛ ɦɔ ˈpɔtpiːʃɛm] — Де підписати?
+3. — Kde ho podpíšem? [gdɛ ɦɔ ˈpɔtpiːʃɛm] — Де підписати?
 4. — Dole, tu. Máte kópiu pasu? [ˈdɔlɛ tu ˈmaːtɛ ˈkɔːpɪu ˈpasu] — Внизу, тут. Маєте копію паспорта?
 5. — Áno, tu je. [ˈaːnɔ tu jɛ] — Так, ось.
 6. — Poplatok je desať eur. [ˈpɔplatɔk jɛ ˈɟɛsac ˈɛur] — Збір десять євро.

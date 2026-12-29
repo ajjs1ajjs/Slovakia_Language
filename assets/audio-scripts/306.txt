@@ -2,12 +2,18 @@ LEKCIA 306 — Zdravý životný štýl / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-strava. [пауза] strava.
-pohyb. [пауза] pohyb.
-spánok. [пауза] spánok.
-pravidelne. [пауза] pravidelne.
-Mal by si viac oddychovať.
-Cítim sa fit.
+životný štýl
+strava
+pohyb
+spánok
+zlozvyk
+prestať fajčiť
+pravidelne
+vyvážený
+stres
+oddych
+cvičiť
+cítiť sa fit
 
 [NORMAL]
 — Ako sa cítite? Spíte dobre?

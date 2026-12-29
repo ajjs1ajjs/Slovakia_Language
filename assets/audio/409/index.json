@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Pohovor. Životopis. Silné stránky. Slabé stránky. Skúsenosti.",
+   "text": "pohovor",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Platové očakávania. Nástup. Pracovná náplň.",
+   "text": "životopis, CV",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Výpovedná lehota. Uchádzač. Personalista. Spätná väzba.",
+   "text": "silné stránky",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "slabé stránky",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "skúsenosti",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "platové očakávania",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "nástup",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "pracovná náplň",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "výpovedná lehota",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "uchádzač",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "personalista",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "spätná väzba",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

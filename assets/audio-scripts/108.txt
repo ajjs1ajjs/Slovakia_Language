@@ -1,13 +1,18 @@
 LEKCIA 108 — Počasie a oblečenie / Аудіо-скрипт
 
 [SLOW]
-Počasie. Slnko. Dážď.
-Teplo. Zima. Veterno.
-Kabát. Bunda. Sveter.
-Je slnečno. Prší.
-Nie je teplo.
-Mám bundu.
-Aké je počasie?
+počasie, slnko, dážď
+teplo, zima, veterno
+kabát, bunda, sveter
+tričko, nohavice, sukňa
+topánky, čižmy
+je slnečno, prší
+nie je teplo
+mám na sebe
+farba: biely, čierny, modrý
+veľkosť, číslo
+dáždnik, šál, čiapka
+aké je počasie?
 
 [NORMAL]
 — Aké je dnes počasie?

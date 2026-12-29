@@ -1,28 +1,52 @@
 {
  "slow": [
   {
-   "text": "porada.",
+   "text": "porada",
    "file": "slow-01.mp3"
   },
   {
-   "text": "návrh.",
+   "text": "návrh",
    "file": "slow-02.mp3"
   },
   {
-   "text": "zápisnica.",
+   "text": "zápisnica",
    "file": "slow-03.mp3"
   },
   {
-   "text": "termín.",
+   "text": "termín",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Navrhujem odsunúť deadline.",
+   "text": "úloha",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Môžem vás prerušiť?",
+   "text": "zodpovednosť",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "navrhnúť",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "prerušiť",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "súhlasiť s návrhom",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "odsunúť",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "vedenie",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "efektívny",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

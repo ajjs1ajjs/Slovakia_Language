@@ -1,14 +1,18 @@
 LEKCIA 116 — V kaviarni / Аудіо-скрипт
 
 [SLOW]
-Kaviareň. Čašník.
-Káva. Presso. Kapučíno.
-Zákusok. Torta.
-Prosím si presso.
-Pre mňa kapučíno.
-Ešte jeden čaj.
-Účet, prosím.
-Spolu. Zvlášť.
+kaviareň, čašník
+káva, presso, kapučíno
+čaj, džús, minerálka
+zákusok, torta, zmrzlina
+prosím si, pre mňa
+účet, prosím!
+spolu, zvlášť
+chutné, sladké
+ešte jedno
+nie, ďakujem
+môžete doniesť?
+je obsadené?
 
 [NORMAL]
 — Dobrý deň! Je tu voľné?

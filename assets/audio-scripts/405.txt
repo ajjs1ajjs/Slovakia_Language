@@ -2,8 +2,18 @@ LEKCIA 405 — Humor / Аудіо-скрипт
 Інструкція: весело! Пауза перед pointou 2 сек.
 
 [SLOW]
-Vtip. Sranda. Smiať sa. Žartovať. Irónia. Slovná hračka.
-Trápny. Trápas. Suchý humor. Pointa. Robím si srandu! To ma pobavilo!
+vtip
+sranda
+smiať sa
+žartovať
+irónia
+slovná hračka
+trápny
+trápas
+suchý humor
+pointa
+Robím si srandu!
+To ma pobavilo!
 
 [NORMAL - dialóg]
 — Počul si ten vtip o programátorovi?

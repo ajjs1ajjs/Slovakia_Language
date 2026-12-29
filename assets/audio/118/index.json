@@ -1,40 +1,52 @@
 {
  "slow": [
   {
-   "text": "Moje mesto.",
+   "text": "moje mesto, dedina",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Hrad. Rieka. Most.",
+   "text": "hrad, rieka, most",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Park. Divadlo. Múzeum.",
+   "text": "park, divadlo, múzeum",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Páči sa mi park.",
+   "text": "páči sa mi, nepáči",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Mám rád moje mesto.",
+   "text": "mám rád, nemám rád",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Nemám rád hluk.",
+   "text": "krásny, starý, nový",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Je tu hrad.",
+   "text": "je tu, nie je tu",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Nie je tu metro.",
+   "text": "blízko centra",
    "file": "slow-08.mp3"
   },
   {
-   "text": "Vitajte!",
+   "text": "ľudia, život",
    "file": "slow-09.mp3"
+  },
+  {
+   "text": "tichý, hlučný",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "bývam tu rok",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "vitajte!",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

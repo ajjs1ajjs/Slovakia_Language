@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Вести формальну телефонну розмову: представитися, попросити з'єднати, залишити повідомлення.
 
 ### 1. FOTO
-`assets/foto/326.jpg` — ділова жінка з телефоном і блокнотом. Асоціація: формальний дзвінок.
+`assets/foto/326.jpg` — людина розмовляє по телефону й нотує. Асоціація: формальний дзвінок.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| volať (zavolať) | дзвонити | [ˈvolac] | во́лаць | — |
-| spojiť (prepojiť) | з'єднати | [ˈspojic] | спо́їць | — |
-| linka je obsadená | лінія зайнята | [ˈlinka jɛ ˈopsaɟɛnaː] | лі́нка є о́бсадєна | slow-03.mp3 |
-| vydržte chvíľu | зачекайте хвильку | [ˈvidrʃtɛ ˈxviːʎu] | ві́држте хві́лю | slow-02.mp3 |
-| odkaz | повідомлення (записка) | [ˈotkas] | о́дказ | slow-01.mp3 |
-| dovolať sa | додзвонитися | [ˈdovolac sa] | до́волаць са | — |
-| číslo klapky | номер внутрішньої лінії | [ˈtʃiːslo ˈklapki] | чі́сло кла́пкі | — |
-| ozvem sa | я зв'яжуся | [ˈozvɛm sa] | о́звем са | — |
-| nepočuť sa dobre | погано чути | [ˈnɛpotʃuc sa] | не́почуць са | — |
-| zopakovať | повторити | [ˈzopakovaːc] | зо́паковаць | — |
-| počkajte na linke | залишайтеся на лінії | [ˈpotʃkajcɛ] | по́чкайте | — |
-| spätné volanie | зворотний дзвінок | [ˈspɛtnɛː ˈvolaɲi̯ɛ] | спе́тне во́ланіє | dialog-04.mp3 |
+| volať (zavolať) | дзвонити | [ˈvolac] | ВО-лаць | slow-01.mp3 |
+| spojiť (prepojiť) | з'єднати | [ˈspojic] | СПО-їць | slow-02.mp3 |
+| linka je obsadená | лінія зайнята | [ˈlinka jɛ ˈopsaɟɛnaː] | ЛІ-нка є О-бса-дє-на | slow-03.mp3 |
+| vydržte chvíľu | зачекайте хвильку | [ˈvidrʃtɛ ˈxviːʎu] | ВІ-држте ХВІ-лю | slow-04.mp3 |
+| odkaz | повідомлення (записка) | [ˈotkas] | О-дказ | slow-05.mp3 |
+| dovolať sa | додзвонитися | [ˈdovolac sa] | ДО-во-лаць са | slow-06.mp3 |
+| číslo klapky | номер внутрішньої лінії | [ˈtʃiːslo ˈklapki] | ЧІ-сло КЛА-пкі | slow-07.mp3 |
+| ozvem sa | я зв'яжуся | [ˈozvɛm sa] | О-звем са | slow-08.mp3 |
+| nepočuť sa dobre | погано чути | [ˈnɛpotʃuc sa] | НЕ-по-чуць са | slow-09.mp3 |
+| zopakovať | повторити | [ˈzopakovaːc] | ЗО-па-ко-ваць | slow-10.mp3 |
+| počkajte na linke | залишайтеся на лінії | [ˈpotʃkajcɛ] | ПО-чка-йте | slow-11.mp3 |
+| spätné volanie | зворотний дзвінок | [ˈspɛtnɛː ˈvolaɲi̯ɛ] | СПЕ-тне ВО-ла-ні-є | slow-12.mp3 |
 
 ### 3. GRAMATIKA: kondicionál zdvorilosti v telefóne
 Правило: у телефоні — kondicionál: **mohol by som, chcel by som, potreboval by som**.

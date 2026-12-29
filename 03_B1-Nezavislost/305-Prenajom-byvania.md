@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Домовитись про оренду квартири: запитати умови, кауцію, договір.
 
 ### 1. FOTO
-`assets/foto/305.jpg` — сучасна вітальня орендованої квартири, ключі на столі. Асоціація: пошук житла.
+`assets/foto/305.jpg` — світла вітальня з килимом і дерев’яною підлогою. Асоціація: пошук житла.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| prenájom | оренда | [ˈprɛnaːjom] | пре́найом | slow-01.mp3 |
-| kaucia (depozit) | застава, кауція | [ˈkautsi̯a] | ка́уція | slow-02.mp3 |
-| nájomné | орендна плата | [ˈnaːjomneː] | на́йомне | slow-03.mp3 |
-| energie | комунальні послуги | [ˈɛnɛrgi̯ɛ] | е-не́ргіє | slow-04.mp3 |
-| zariadený byt | мебльована квартира | [ˈzari̯adɛniː bit] | за́рядені біт | — |
-| výpovedná lehota | строк розірвання договору | [ˈviːpovɛdnaː ˈlɛɦota] | ві́повед-на ле́гота | — |
-| majiteľ | власник | [ˈmajitɛʎ] | ма́йітель | — |
-| zmluva | договір | [ˈzmluva] | змлу́ва | slow-05.mp3 |
-| obhliadka | огляд (квартири) | [ˈobɦli̯atka] | о́бглядка | — |
-| voľný od | вільна з (дати) | [ˈvolniː od] | во́льні од | slow-07.mp3 |
-| mesačne | щомісяця | [ˈmɛsatʃnɛ] | ме́сячне | dialog-02.mp3 |
-| podpísať | підписати | [ˈpotpiːsac] | по́тпісаць | — |
+| prenájom | оренда | [ˈprɛnaːjom] | ПРЕ-на-йом | slow-01.mp3 |
+| kaucia (depozit) | застава, кауція | [ˈkautsi̯a] | КА-у-ці-я | slow-02.mp3 |
+| nájomné | орендна плата | [ˈnaːjomneː] | НА-йо-мне | slow-03.mp3 |
+| energie | комунальні послуги | [ˈɛnɛrgi̯ɛ] | е-НЕ-ргі-є | slow-04.mp3 |
+| zariadený byt | мебльована квартира | [ˈzari̯adɛniː bit] | ЗА-ря-де-ні біт | slow-05.mp3 |
+| výpovedná lehota | строк розірвання договору | [ˈviːpovɛdnaː ˈlɛɦota] | ВІ-по-ве-дна ЛЕ-го-та | slow-06.mp3 |
+| majiteľ | власник | [ˈmajitɛʎ] | МА-йі-тель | slow-07.mp3 |
+| zmluva | договір | [ˈzmluva] | ЗМЛУ-ва | slow-08.mp3 |
+| obhliadka | огляд (квартири) | [ˈobɦli̯atka] | О-бгля-дка | slow-09.mp3 |
+| voľný od | вільна з (дати) | [ˈvolniː od] | ВО-льні од | slow-10.mp3 |
+| mesačne | щомісяця | [ˈmɛsatʃnɛ] | МЕ-ся-чне | slow-11.mp3 |
+| podpísať | підписати | [ˈpotpiːsac] | ПО-тпі-саць | slow-12.mp3 |
 
 ### 3. GRAMATIKA: otázky na podmienky — «koľko + genitív»
 Правило: після **koľko** — родовий відмінок множини.

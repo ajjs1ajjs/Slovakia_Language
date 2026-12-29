@@ -2,9 +2,18 @@ LEKCIA 403 — Štúdium na univerzite / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-Vysoká škola. Prednáška. Seminár. Skúška. Zápočet.
-Bakalárka. Diplomovka. Štipendium. Prihláška.
-Študijné oddelenie. Internát. Vedúci práce. Obhájiť.
+vysoká škola
+prednáška
+seminár
+skúška
+zápočet
+bakalárka, diplomovka
+štipendium
+prihláška
+študijné oddelenie
+ubytovňa, internát
+vedúci práce
+obhájiť
 
 [NORMAL - dialóg]
 — Dobrý deň, chcela by som podať prihlášku na magisterské štúdium.

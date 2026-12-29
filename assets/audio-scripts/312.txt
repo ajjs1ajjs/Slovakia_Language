@@ -2,12 +2,18 @@ LEKCIA 312 — Rozkazovací spôsob / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-choď! [пауза] choď!
-poď! [пауза] poď!
-povedz! [пауза] povedz!
-urob! [пауза] urob!
-Poď sem a sadni si!
-Neboj sa, skús to ešte raz!
+choď!
+poď!
+povedz!, povedzte!
+urob!, urobte!
+nehovor!
+počkaj!
+sadni si!
+pomôž!
+daj pozor!
+neboj sa!
+nechaj tak!
+skús!
 
 [NORMAL]
 — Poď sem, prosím, a pomôž mi!

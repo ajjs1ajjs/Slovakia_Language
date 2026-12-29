@@ -2,7 +2,7 @@
 **Úroveň:** A0 | **Cieľ:** представитись: хто я, звідки, де живу, якими мовами говорю.
 
 ### 1. FOTO
-`assets/foto/006-predstavenie.jpg` — двоє студентів з кавою, один показує на мапі «Ukrajina → Bratislava». Асоціація: `Som z Ukrajiny. Bývam v Bratislave.`
+`assets/foto/006-predstavenie.jpg` — молодь за столом слухає людину, яка щось зачитує. Асоціація: перше знайомство в групі: `Volám sa... Som z Ukrajiny.`
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
@@ -15,10 +15,10 @@
 | hovorím trochu | говорю трохи | [ˈɦɔvɔriːm ˈtrɔxu] | ГО-во-ріім ТРО-ху | slow-06.mp3 |
 | rozumiem / nerozumiem | розумію / не розумію | [ˈrɔzumiɛm] / [ˈnɛrɔzumiɛm] | РО-зу-міем / НЕ-ро-зу-міем | slow-07.mp3 |
 | odkiaľ ste? / odkiaľ si? | звідки ви? / звідки ти? | [ˈɔtkaʎ stɛ] / [ˈɔtkaʎ si] | ОТ-каль стє / ОТ-каль сі | slow-08.mp3 |
-| kde bývate? | де ви живете? | [gɟɛ ˈbiːvacɛ] | ҐДЄ БІІ-ва-тє? | slow-09.mp3 |
+| kde bývate? | де ви живете? | [gdɛ ˈbiːvacɛ] | ҐДЄ БІІ-ва-тє? | slow-09.mp3 |
 | manžel / manželka | чоловік / дружина | [ˈmanʒɛl] / [ˈmanʒɛlka] | МАН-жел / МАН-жел-ка | slow-10.mp3 |
 | deti / rodina | діти / родина | [ˈɟɛci] / [ˈrɔɟina] | ДЄ-ці / РО-ді-на | slow-11.mp3 |
-| pracujem / študujem | працюю / навчаюся | [ˈpratsujɛm] / [ˈʃtuɟujɛm] | ПРА-цу-єм / ШТУ-ду-єм | slow-12.mp3 |
+| pracujem / študujem | працюю / навчаюся | [ˈpratsujɛm] / [ˈʃtudujɛm] | ПРА-цу-єм / ШТУ-ду-єм | slow-12.mp3 |
 
 ### 3. GRAMATIKA-mini: byť + -ám/-ím дієслова (ja / ty / on-ona / my / vy / oni)
 Для знайомства досить 4 дієслів. Закінчення теперішнього часу регулярні.
@@ -47,7 +47,7 @@
 2. — Ahoj, Jana! Volám sa Olena. Teší ma. [ˈaɦɔj ˈjana ˈvɔlaːm sa ɔˈlɛna ˈtɛʃiː ma] — Привіт, Яно! Я Олена. Приємно познайомитись.
 3. — Teší ma, Olena. Odkiaľ si? [ˈtɛʃiː ma ɔˈlɛna ˈɔtkaʎ si] — Приємно, Олено. Звідки ти?
 4. — Som z Ukrajiny, z Kyjeva. A ty? [sɔm z ˈukrajini z ˈkijɛva a ˈti] — Я з України, з Києва. А ти?
-5. — Ja som zo Slovenska. Bývam v Bratislave. A kde bývaš ty? [ja sɔm zɔ ˈslɔvɛnska ˈbiːvam v ˈbracislavɛ a gɟɛ ˈbiːvaʃ ˈti] — Я зі Словаччини. Живу в Братиславі. А де живеш ти?
+5. — Ja som zo Slovenska. Bývam v Bratislave. A kde bývaš ty? [ja sɔm zɔ ˈslɔvɛnska ˈbiːvam v ˈbracislavɛ a gdɛ ˈbiːvaʃ ˈti] — Я зі Словаччини. Живу в Братиславі. А де живеш ти?
 6. — Bývam v Bratislave. Hovorím po slovensky trochu. [ˈbiːvam v ˈbracislavɛ ˈɦɔvɔriːm pɔ ˈslɔvɛnski ˈtrɔxu] — Живу в Братиславі. Говорю словацькою трохи.
 7. — To nevadí. Rozumieš dobre? [tɔ ˈnɛvaɟiː ˈrɔzumiɛʃ ˈdɔbrɛ] — Нічого страшного. Розумієш добре?
 8. — Trochu rozumiem, ale veľa nerozumiem. [ˈtrɔxu ˈrɔzumiɛm ˈalɛ ˈvɛʎa ˈnɛrɔzumiɛm] — Трохи розумію, але багато чого не розумію.

@@ -2,12 +2,18 @@ LEKCIA 324 — V banke: úver / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-účet. [пауза] účet.
-úver. [пауза] úver.
-úrok. [пауза] úrok.
-splátka. [пауза] splátka.
-Aký je úrok?
-Potrebujem potvrdenie o príjme.
+účet
+úver
+úrok
+splátka
+príjem
+potvrdenie o príjme
+požičať si
+splácať
+debetná, kreditná karta
+trvalý príkaz
+poplatok
+schváliť
 
 [NORMAL]
 — Zaujímam sa o úver na auto.

@@ -2,9 +2,18 @@ LEKCIA 423 — Právo a povinnosti / Аудіо-скрипт
 Інструкція: офіційна чіткість; строки повільно й двічі.
 
 [SLOW]
-Právo. Povinnosť. Zákon. Pobyt. Povolenie. Zmluva.
-Nájom. Podnájom. Výpoveď. Pokuta. Odvolať sa.
-Bezplatná právna pomoc. Úrad. Cudzinecká polícia. Dane.
+právo, povinnosť
+zákon
+pobyt
+povolenie
+zmluva
+nájom, podnájom
+výpoveď
+pokuta
+odvolať sa
+bezplatná právna pomoc
+úrad, cudzinecká polícia
+platiť dane
 
 [NORMAL]
 Cudzinec má povinnosť nahlásiť zmenu adresy do piatich pracovných dní.

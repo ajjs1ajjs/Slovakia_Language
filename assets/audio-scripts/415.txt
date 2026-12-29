@@ -2,9 +2,18 @@ LEKCIA 415 — História Slovenska / Аудіо-скрипт
 Інструкція: кожне речення = одна епоха, пауза 2 сек.
 
 [SLOW]
-Dejiny. Veľká Morava. Kráľovstvo. Vzniknúť. Samostatnosť.
-Československo. Rozdelenie. EÚ. Euro. Povstanie. Pamiatka.
-Vládnuť. Patriť k.
+dejiny
+Veľká Morava
+kráľovstvo
+vzniknúť
+samostatnosť
+Československo
+rozdelenie
+EÚ a euro
+povstanie
+pamiatka
+vládnuť
+patriť k
 
 [NORMAL]
 V 9. storočí tu existovala Veľká Morava.

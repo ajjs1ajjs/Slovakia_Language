@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Mzda. Hrubá. Čistá. Výplatná páska. Daň. Odvody.",
+   "text": "mzda",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Inflácia. Hypotéka. Úrok. Účet. Sporenie. Rozpočet.",
+   "text": "výplatná páska",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Zdražieť. Zlacnieť. Minimálna mzda. Brigáda. Dôchodok.",
+   "text": "daň, odvody",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "inflácia",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "hypotéka",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "úrok",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "účet, sporenie",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "rozpočet",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "zdražieť, zlacnieť",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "minimálna mzda",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "brigáda, TPP",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "dôchodok",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

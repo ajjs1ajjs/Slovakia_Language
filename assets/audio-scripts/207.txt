@@ -2,18 +2,18 @@ LEKCIA 207 — Banka a peniaze / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-banka. bankomat.
-účet. [пауза] účet.
-peniaze. hotovosť.
-karta. [пауза] karta.
-PIN-kód. [пауза] PIN-kód.
-vybrať. vložiť.
-prevod. platba.
-poplatok. [пауза] poplatok.
-otvoriť účet. [пауза] otvoriť účet.
-kurz. euro.
-pokladňa. [пауза] pokladňa.
-dlh. [пауза] dlh.
+banka, bankomat
+účet
+peniaze, hotovosť
+karta
+PIN-kód
+vybrať, vložiť
+prevod, platba
+poplatok
+otvoriť účet
+kurz, euro
+pokladňa
+dlh
 
 [NORMAL]
 — Dobrý deň, chcem si otvoriť účet.

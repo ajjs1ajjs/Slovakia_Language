@@ -2,14 +2,18 @@ LEKCIA 302 — Cestovanie po Slovensku / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-výlet. [пауза] výlet.
-hrad. [пауза] hrad.
-jaskyňa. [пауза] jaskyňa.
-ubytovanie. [пауза] ubytovanie.
-spiatočný lístok. [пауза] spiatočný lístok.
-prestupovať. [пауза] prestupovať.
-Cestujem s rodinou.
-Vlak meškal 10 minút.
+výlet
+hrad
+jaskyňa
+vrch
+ubytovanie
+spiatočný lístok
+cestovný poriadok
+pamiatka
+termálne kúpalisko
+turistický chodník
+prestupovať
+meškať
 
 [NORMAL]
 — Kde si bol cez víkend?

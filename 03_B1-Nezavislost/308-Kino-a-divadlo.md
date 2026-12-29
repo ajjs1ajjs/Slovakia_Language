@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Купити квитки, обговорити фільм/виставу, висловити враження.
 
 ### 1. FOTO
-`assets/foto/308.jpg` — кінозал або театральна сцена з червоною завісою. Асоціація: культура.
+`assets/foto/308.jpg` — театральна сцена з червоною завісою. Асоціація: культура.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| predstavenie | вистава | [ˈprɛtstavɛɲi̯ɛ] | пре́дставеніє | slow-01.mp3 |
-| premietanie | кіносеанс | [ˈprɛmi̯ɛtaɲi̯ɛ] | пре́мієтаніє | — |
-| vstupenka | квиток | [ˈfstupɛnka] | фсту́пенка | slow-02.mp3 |
-| rad / sedadlo | ряд / місце | [rat] / [ˈsɛdadlo] | рад / се́дадло | — |
-| dabing / titulky | дубляж / субтитри | [ˈdabing] / [ˈtitulki] | да́бінг / ті́тулкі | slow-03.mp3 |
-| herec / herečka | актор / акторка | [ˈɦɛrɛts] | ге́рец | slow-04.mp3 |
-| dej | сюжет | [ɟɛj] | дєй | — |
-| nudný / napínavý | нудний / захопливий | [ˈnudniː] / [ˈnapiːnaviː] | ну́дні / на-пі́наві | — |
-| odporúčať | рекомендувати | [ˈodporuːtʃac] | о́дпоручаць | — |
-| vypredané | розпродано | [ˈviprɛdanɛː] | ві́преддане | — |
-| prestávka | антракт | [ˈprɛstaːvka] | пре́ставка | — |
-| tlieskať | аплодувати | [ˈtli̯ɛskac] | тліє́скаць | — |
+| predstavenie | вистава | [ˈprɛtstavɛɲi̯ɛ] | ПРЕ-дста-ве-ні-є | slow-01.mp3 |
+| premietanie | кіносеанс | [ˈprɛmi̯ɛtaɲi̯ɛ] | ПРЕ-мі-є-та-ні-є | slow-02.mp3 |
+| vstupenka | квиток | [ˈfstupɛnka] | ФСТУ-пе-нка | slow-03.mp3 |
+| rad / sedadlo | ряд / місце | [rat] / [ˈsɛdadlo] | рад / СЕ-да-дло | slow-04.mp3 |
+| dabing / titulky | дубляж / субтитри | [ˈdabing] / [ˈtitulki] | ДА-бінг / ТІ-ту-лкі | slow-05.mp3 |
+| herec / herečka | актор / акторка | [ˈɦɛrɛts] | ГЕ-рец | slow-06.mp3 |
+| dej | сюжет | [ɟɛj] | ДЄЙ | slow-07.mp3 |
+| nudný / napínavý | нудний / захопливий | [ˈnudniː] / [ˈnapiːnaviː] | НУ-дні / на-ПІ-на-ві | slow-08.mp3 |
+| odporúčať | рекомендувати | [ˈodporuːtʃac] | О-дпо-ру-чаць | slow-09.mp3 |
+| vypredané | розпродано | [ˈviprɛdanɛː] | ВІ-пре-дда-не | slow-10.mp3 |
+| prestávka | антракт | [ˈprɛstaːvka] | ПРЕ-ста-вка | slow-11.mp3 |
+| tlieskať | аплодувати | [ˈtli̯ɛskac] | тлі-Є-скаць | slow-12.mp3 |
 
 ### 3. GRAMATIKA: stupňovanie prídavných mien (opakovanie B1)
 Правило: -ší/-ejší + naj- для найвищого ступеня.

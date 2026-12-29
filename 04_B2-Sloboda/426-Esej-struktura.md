@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** написати esej B2: úvod–argumenty–protiargument–záver (200–250 слів).
 
 ### 1. FOTO
-`assets/foto/426.jpg` — рука пише есе в зошиті, поруч план-схема úvod–telo–záver. Асоціація: `esej` = budova so 4 izbami.
+`assets/foto/426.jpg` — людина з ручкою над блокнотом біля ноутбука. Асоціація: `esej` = budova so 4 izbami.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | esej | есе | [ˈɛsɛj] | Є-СЕЙ | slow-01.mp3 |
-| úvod | вступ | [ˈuːvɔt] | УУ-вод | slow-01.mp3 |
-| hlavná časť | основна частина | [ˈɦlavnaː ˈʧasɟ] | ГЛАВ-наа часть | slow-01.mp3 |
-| protiargument | контраргумент | [ˈprɔcɪ̯arɡumɛnt] | ПРО-ті-ар-ґу-мєнт | slow-01.mp3 |
-| záver | висновок | [ˈzaːvɛr] | ЗАА-вєр | slow-01.mp3 |
-| téma | тема | [ˈtɛːma] | ТЄЄ-ма | slow-01.mp3 |
-| tvrdenie | твердження | [ˈtvr̩dɛɲɪɛ] | ТВР-дє-нє | slow-02.mp3 |
-| príkladom je | прикладом є | [ˈpriːkladɔm jɛ] | ПРІІ-кла-дом є | slow-02.mp3 |
-| na záver | на завершення | [ˈzaːvɛr] | НА ЗАА-вєр | slow-02.mp3 |
-| podľa štatistík | за статистикою | [ˈʃtacistiːk] | ШТА-тіс-тіік | slow-02.mp3 |
-| som presvedčený | переконаний | [ˈprɛsvɛtʧɛniː] | ПРЄ-свєд-че-нії | slow-03.mp3 |
-| rozsah ( slov) | обсяг (слів) | [ˈrɔssaɦ] | РОС-саг | — |
+| úvod | вступ | [ˈuːvɔt] | УУ-вод | slow-02.mp3 |
+| hlavná časť | основна частина | [ˈɦlavnaː ˈʧasc] | ГЛАВ-наа часть | slow-03.mp3 |
+| protiargument | контраргумент | [ˈprɔcɪ̯arɡumɛnt] | ПРО-ті-ар-ґу-мєнт | slow-04.mp3 |
+| záver | висновок | [ˈzaːvɛr] | ЗАА-вєр | slow-05.mp3 |
+| téma | тема | [ˈtɛːma] | ТЄЄ-ма | slow-06.mp3 |
+| tvrdenie | твердження | [ˈtvr̩dɛɲɪɛ] | ТВР-дє-нє | slow-07.mp3 |
+| príkladom je | прикладом є | [ˈpriːkladɔm jɛ] | ПРІІ-кла-дом є | slow-08.mp3 |
+| na záver | на завершення | [ˈzaːvɛr] | НА ЗАА-вєр | slow-09.mp3 |
+| podľa štatistík | за статистикою | [ˈʃtacistiːk] | ШТА-тіс-тіік | slow-10.mp3 |
+| som presvedčený | переконаний | [ˈprɛsvɛtʧɛniː] | ПРЄ-свєд-че-нії | slow-11.mp3 |
+| rozsah ( slov) | обсяг (слів) | [ˈrɔssaɦ] | РОС-саг | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: štruktúra odsekov + konektory (práve B2)
 | Časť | Konektory |

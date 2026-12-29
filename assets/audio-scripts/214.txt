@@ -2,18 +2,18 @@ LEKCIA 214 — Pozvánka a oslava / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-pozvánka. [пауза] pozvánka.
-oslava. narodeniny.
-pozvať. [пауза] pozvať.
-prísť. [пауза] prísť.
-doniesť. [пауза] doniesť.
-darček. [пауза] darček.
-torta. [пауза] torta.
-blahoželať. gratulovať.
-všetko najlepšie! [пауза] všetko najlepšie!
-tešiť sa. [пауза] tešiť sa.
-bohužiaľ. rád.
-svadba. [пауза] svadba.
+pozvánka
+oslava, narodeniny
+pozvať
+prísť
+doniesť
+darček
+torta
+blahoželať, gratulovať
+všetko najlepšie!
+tešiť sa
+bohužiaľ, rád
+svadba
 
 [NORMAL]
 — Ahoj, pozývam ťa na oslavu!

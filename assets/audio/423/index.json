@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Právo. Povinnosť. Zákon. Pobyt. Povolenie. Zmluva.",
+   "text": "právo, povinnosť",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Nájom. Podnájom. Výpoveď. Pokuta. Odvolať sa.",
+   "text": "zákon",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Bezplatná právna pomoc. Úrad. Cudzinecká polícia. Dane.",
+   "text": "pobyt",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "povolenie",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "zmluva",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "nájom, podnájom",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "výpoveď",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "pokuta",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "odvolať sa",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "bezplatná právna pomoc",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "úrad, cudzinecká polícia",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "platiť dane",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

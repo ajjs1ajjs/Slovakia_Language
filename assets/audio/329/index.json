@@ -1,24 +1,52 @@
 {
  "slow": [
   {
-   "text": "úvod.",
+   "text": "úvod",
    "file": "slow-01.mp3"
   },
   {
-   "text": "jadro.",
+   "text": "jadro",
    "file": "slow-02.mp3"
   },
   {
-   "text": "záver.",
+   "text": "záver",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Podľa môjho názoru.",
+   "text": "argument pre, proti",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Zhrnuté a podčiarknuté.",
+   "text": "podľa môjho názoru",
    "file": "slow-05.mp3"
+  },
+  {
+   "text": "na jednej strane",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "na druhej strane",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "som presvedčený, á",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "zhrnuté a podčiarknuté",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "príkladom je",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "nevýhoda, výhoda",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "počet slov",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

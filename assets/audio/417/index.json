@@ -1,20 +1,52 @@
 {
  "slow": [
   {
-   "text": "Prostredie. Znečistenie. Triediť odpad. Recyklovať.",
+   "text": "prostredie",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Klimatická zmena. Obnoviteľný zdroj. Uhlíková stopa.",
+   "text": "znečistenie",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Ochrana prírody. Národný park. Zakázať. Obmedziť.",
+   "text": "triediť odpad",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Dobrovoľník. Udržateľný.",
+   "text": "recyklovať",
    "file": "slow-04.mp3"
+  },
+  {
+   "text": "klimatická zmena",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "obnoviteľný zdroj",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "uhlíková stopa",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "ochrana prírody",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "národný park",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "zakázať, obmedziť",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "dobrovoľník",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "udržateľný",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

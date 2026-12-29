@@ -2,9 +2,18 @@ LEKCIA 410 — Motivačný list / Аудіо-скрипт
 Інструкція: читати абзацами, пауза 2 сек між блоками.
 
 [SLOW]
-Motivačný list. Uchádzať sa o. Pozícia. Inzerát.
-Spĺňať požiadavky. Prínos. Rád by som. Rada by som.
-Teším sa na. K dispozícii. S úctou. Príloha.
+motivačný list
+uchádzať sa o
+pozícia
+inzerát
+spĺňať požiadavky
+prínos
+týmto
+rád by som
+teším sa na
+k dispozícii
+s úctou
+príloha
 
 [NORMAL - list]
 Vážená pani personalistka, týmto sa uchádzam o pozíciu office manažérky.

@@ -2,18 +2,18 @@ LEKCIA 219 — Telefonát / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-telefonát. [пауза] telefonát.
-haló. prosím?
-volať. zavolať.
-zdvihnúť. [пауза] zdvihnúť.
-obsadené. [пауза] obsadené.
-odkaz. správa.
-nechať odkaz. [пауза] nechať odkaz.
-ozvem sa. [пауза] ozvem sa.
-číslo. [пауза] číslo.
-spojiť ma. [пауза] spojiť ma.
-počkajte chvíľu. [пауза] počkajte chvíľu.
-zle počuť. [пауза] zle počuť.
+telefonát
+haló, prosím?
+volať, zavolať
+zdvihnúť
+obsadené
+odkaz, správa
+nechať odkaz
+ozvem sa
+číslo
+spojiť
+počkajte chvíľu
+zle počuť
 
 [NORMAL]
 — Haló, firma ABC, prosím?

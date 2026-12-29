@@ -1,13 +1,18 @@
 LEKCIA 107 — Čas, dni, hodiny / Аудіо-скрипт
 
 [SLOW]
-Pondelok. Utorok. Streda. Štvrtok. Piatok. Sobota. Nedeľa.
-Dnes. Zajtra. Včera.
-Koľko je hodín?
-Je pol tretej.
-O desiatej.
-Nie je sobota.
-Nemám čas.
+čas, hodina, minúta
+pondelok, utorok, streda
+štvrtok, piatok, sobota
+nedeľa, víkend
+dnes, zajtra, včera
+ráno, večer, v noci
+koľko je hodín?
+o tretej, o pol ôsmej
+nie, nie je
+každý deň
+mesiac, rok, týždeň
+kedy?, o koľkej?
 
 [NORMAL]
 — Prosím, koľko je hodín?

@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Написати і прийняти запрошення на весілля, привітати молодят.
 
 ### 1. FOTO
-`assets/foto/327.jpg` — весільні обручки і запрошення на столі. Асоціація: весілля.
+`assets/foto/327.jpg` — дві обручки. Асоціація: весілля.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| svadba | весілля | [ˈsvadba] | сва́дьба | slow-01.mp3 |
-| ženích / nevesta | наречений / наречена | [ˈʒɛɲiːx] / [ˈɲɛvɛsta] | же́ніх / не́веста | slow-02.mp3, slow-03.mp3 |
-| sobáš | шлюб, церемонія | [ˈsobaːʃ] | со́баш | dialog-02.mp3 |
-| hostina | банкет | [ˈɦoscina] | го́стіна | — |
-| svedok / svedkyňa | свідок / свідкиня | [ˈsvɛdok] | све́док | — |
-| obrúčky | обручки | [ˈobruːtʃki] | о́бручки | — |
-| gratulácia | привітання | [ˈgratulaːtsi̯a] | гратула́ція | — |
-| potvrdiť účasť | підтвердити участь | [ˈpotvrɟic ˈuːtʃasc] | по́тврдіць у́часть | — |
-| dress code | дрес-код | [drɛs koud] | дрес-коуд | — |
-| dar | подарунок | [dar] | дар | — |
-| tešíme sa na vás | чекаємо на вас | [ˈtɛʃiːmɛ sa] | те́шіме са | slow-05.mp3 |
-| s úctou pozývame | з повагою запрошуємо | [s ˈuːtstou] | с у́цтоу | — |
+| svadba | весілля | [ˈsvadba] | СВА-дьба | slow-01.mp3 |
+| ženích / nevesta | наречений / наречена | [ˈʒɛɲiːx] / [ˈɲɛvɛsta] | ЖЕ-ніх / НЕ-ве-ста | slow-02.mp3 |
+| sobáš | шлюб, церемонія | [ˈsobaːʃ] | СО-баш | slow-03.mp3 |
+| hostina | банкет | [ˈɦoscina] | ГО-сті-на | slow-04.mp3 |
+| svedok / svedkyňa | свідок / свідкиня | [ˈsvɛdok] | СВЕ-док | slow-05.mp3 |
+| obrúčky | обручки | [ˈobruːtʃki] | О-бру-чки | slow-06.mp3 |
+| gratulácia | привітання | [ˈgratulaːtsi̯a] | гра-ту-ЛА-ці-я | slow-07.mp3 |
+| potvrdiť účasť | підтвердити участь | [ˈpotvrɟic ˈuːtʃasc] | ПО-тврдіць У-часть | slow-08.mp3 |
+| dress code | дрес-код | [drɛs koud] | ДРЕС-КОУД | slow-09.mp3 |
+| dar | подарунок | [dar] | ДАР | slow-10.mp3 |
+| tešíme sa na vás | чекаємо на вас | [ˈtɛʃiːmɛ sa] | ТЕ-ші-ме са | slow-11.mp3 |
+| s úctou pozývame | з повагою запрошуємо | [s ˈuːtstou] | с У-цто-у | slow-12.mp3 |
 
 ### 3. GRAMATIKA: budúci čas + formálne «dovoľujeme si pozvať»
 Правило: формальне запрошення = **Dovoľujeme si vás pozvať + na + akuzatív**.

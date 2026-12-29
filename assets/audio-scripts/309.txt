@@ -2,12 +2,18 @@ LEKCIA 309 — Vzťahy / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-vzťah. [пауза] vzťah.
-dôvera. [пауза] dôvera.
-zmieriť sa. [пауза] zmieriť sa.
-spoľahlivý. [пауза] spoľahlivý.
-Rozumieme si veľmi dobre.
-Dôverujeme si.
+vzťah
+priateľstvo
+dôvera
+hádať sa
+zmieriť sa
+žiarliť
+podporovať
+úprimný
+spoľahlivý
+rozísť sa
+zasnúbiť sa
+rozumieť si
 
 [NORMAL]
 — Ako dlho sa poznáte s Martinom?

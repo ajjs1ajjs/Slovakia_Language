@@ -1,51 +1,51 @@
 {
  "slow": [
   {
-   "text": "ubytovanie.",
+   "text": "ubytovanie",
    "file": "slow-01.mp3"
   },
   {
-   "text": "hotel. penzión.",
+   "text": "hotel, penzión",
    "file": "slow-02.mp3"
   },
   {
-   "text": "izba. posteľ.",
+   "text": "izba, posteľ",
    "file": "slow-03.mp3"
   },
   {
-   "text": "rezervácia.",
+   "text": "rezervácia",
    "file": "slow-04.mp3"
   },
   {
-   "text": "recepcia. kľúč.",
+   "text": "recepcia, kľúč",
    "file": "slow-05.mp3"
   },
   {
-   "text": "raňajky v cene.",
+   "text": "raňajky v cene",
    "file": "slow-06.mp3"
   },
   {
-   "text": "sprcha. uterák.",
+   "text": "sprcha, uterák",
    "file": "slow-07.mp3"
   },
   {
-   "text": "prenájom. nájom.",
+   "text": "prenájom, nájom",
    "file": "slow-08.mp3"
   },
   {
-   "text": "majiteľ.",
+   "text": "majiteľ",
    "file": "slow-09.mp3"
   },
   {
-   "text": "kúrenie. teplá voda.",
+   "text": "kúrenie, teplá voda",
    "file": "slow-10.mp3"
   },
   {
-   "text": "hluk.",
+   "text": "hluk",
    "file": "slow-11.mp3"
   },
   {
-   "text": "odhlásiť sa. prihlásiť sa.",
+   "text": "odhlásiť sa, prihlásiť sa",
    "file": "slow-12.mp3"
   }
  ],

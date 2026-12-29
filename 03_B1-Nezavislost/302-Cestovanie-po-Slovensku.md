@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Розповісти про подорож Словаччиною і спланувати маршрут.
 
 ### 1. FOTO
-`assets/foto/302.jpg` — Високі Татри, туристична стежка, Штрбське плесо. Асоціація: подорожі і природа Словаччини.
+`assets/foto/302.jpg` — Штрбське плесо з відображенням Високих Татр. Асоціація: подорожі і природа Словаччини.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| výlet | прогулянка, поїздка | [ˈviːlɛt] | ві́лет | slow-01.mp3 |
-| hrad | замок | [ɦrat] | град | slow-02.mp3 |
-| jaskyňa | печера | [ˈjaskɪɲa] | я́скіня | slow-03.mp3 |
-| vrch | вершина | [vrx] | врх | — |
-| ubytovanie | проживання | [ˈubitovaɲi̯ɛ] | у-бі-то́ваніє | slow-04.mp3 |
-| spiatočný lístok | квиток туди-назад | [ˈspi̯atɔtʃniː ˈliːstok] | спя́точні лі́сток | slow-05.mp3 |
-| cestovný poriadok | розклад руху | [ˈtsɛstovniː ˈpori̯adok] | це́стовні по́рядок | — |
-| pamiatka | пам'ятка | [ˈpami̯atka] | па́мятка | — |
-| termálne kúpalisko | термальний басейн | [ˈtɛrmaːlnɛ ˈkuːpalisko] | терма́лне ку́паліско | — |
-| turistický chodník | туристична стежка | [ˈturistitskiː ˈxodɲiːk] | ту-ріс-ті́цкі хо́днік | — |
-| prestupovať | пересідати | [ˈprɛstupovac] | пре́ступоваць | slow-06.mp3 |
-| meškať | запізнюватись | [ˈmɛʃkac] | ме́шкаць | — |
+| výlet | прогулянка, поїздка | [ˈviːlɛt] | ВІ-лет | slow-01.mp3 |
+| hrad | замок | [ɦrat] | ГРАД | slow-02.mp3 |
+| jaskyňa | печера | [ˈjaskɪɲa] | Я-скі-ня | slow-03.mp3 |
+| vrch | вершина | [vrx] | ВРХ | slow-04.mp3 |
+| ubytovanie | проживання | [ˈubitovaɲi̯ɛ] | у-бі-ТО-ва-ні-є | slow-05.mp3 |
+| spiatočný lístok | квиток туди-назад | [ˈspi̯atɔtʃniː ˈliːstok] | СПЯ-то-чні ЛІ-сток | slow-06.mp3 |
+| cestovný poriadok | розклад руху | [ˈtsɛstovniː ˈpori̯adok] | ЦЕ-сто-вні ПО-ря-док | slow-07.mp3 |
+| pamiatka | пам'ятка | [ˈpami̯atka] | ПА-мя-тка | slow-08.mp3 |
+| termálne kúpalisko | термальний басейн | [ˈtɛrmaːlnɛ ˈkuːpalisko] | те-РМА-лне КУ-па-лі-ско | slow-09.mp3 |
+| turistický chodník | туристична стежка | [ˈturistitskiː ˈxodɲiːk] | ту-рі-СТІ-цкі ХО-днік | slow-10.mp3 |
+| prestupovať | пересідати | [ˈprɛstupovac] | ПРЕ-сту-по-ваць | slow-11.mp3 |
+| meškať | запізнюватись | [ˈmɛʃkac] | МЕ-шкаць | slow-12.mp3 |
 
 ### 3. GRAMATIKA: inštrumentál «s kým? s čím?» (cestovať s...)
 Правило: подорожуємо **s** + орудний відмінок (so mnou, s rodinou, vlakom — без s для транспорту).

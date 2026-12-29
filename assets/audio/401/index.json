@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Názor. Argument. Súhlasiť. Nesúhlasiť. Presvedčiť. Dôkaz.",
+   "text": "názor",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Hľadisko. Na jednej strane. Na druhej strane. Podľa mňa.",
+   "text": "argument",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Dovoliť si tvrdiť. Kompromis.",
+   "text": "súhlasiť",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "nesúhlasiť",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "presvedčiť",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "dôkaz",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "hľadisko",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "na jednej strane",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "na druhej strane",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "podľa mňa",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "dovoliť si tvrdiť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "kompromis",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

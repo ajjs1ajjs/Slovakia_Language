@@ -1,28 +1,52 @@
 {
  "slow": [
   {
-   "text": "predstavenie.",
+   "text": "predstavenie",
    "file": "slow-01.mp3"
   },
   {
-   "text": "vstupenka.",
+   "text": "premietanie",
    "file": "slow-02.mp3"
   },
   {
-   "text": "titulky.",
+   "text": "vstupenka",
    "file": "slow-03.mp3"
   },
   {
-   "text": "herec.",
+   "text": "rad, sedadlo",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Dva lístky, prosím.",
+   "text": "dabing, titulky",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Odporúčam ti túto komédiu.",
+   "text": "herec, herečka",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "dej",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "nudný, napínavý",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "odporúčať",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "vypredané",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "prestávka",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "tlieskať",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

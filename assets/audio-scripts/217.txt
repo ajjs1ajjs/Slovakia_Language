@@ -2,18 +2,18 @@ LEKCIA 217 — Cesta vlakom / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-vlak. [пауза] vlak.
-stanica. nástupište.
-lístok. spiatočný.
-cestovný poriadok. [пауза] cestovný poriadok.
-meškanie. [пауза] meškanie.
-prestupovať. [пауза] prestupovať.
-odchádza. prichádza.
-vozeň. [пауза] vozeň.
-miesto. miestenka.
-cestujúci. [пауза] cestujúci.
-pokladňa. [пауза] pokladňa.
-priamy. rýchlik.
+vlak
+stanica, nástupište
+lístok, spiatočný
+cestovný poriadok
+meškanie
+prestupovať
+odchádza, prichádza
+vozeň
+miesto, miestenka
+cestujúci
+pokladňa
+priamy, rýchlik
 
 [NORMAL]
 — Jeden lístok do Košíc, prosím.

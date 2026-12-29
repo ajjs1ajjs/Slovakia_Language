@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Написати формальний робочий e-mail: тема, звернення, прохання, підпис.
 
 ### 1. FOTO
-`assets/foto/304.jpg` — ноутбук з відкритим e-mail клієнтом, чашка кави. Асоціація: ділова переписка.
+`assets/foto/304.jpg` — ноутбук, чашка кави та олівці на дерев’яному столі. Асоціація: ділова переписка.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| predmet | тема (листа) | [ˈprɛdmɛt] | пре́дмет | slow-01.mp3 |
-| príloha | вкладення | [ˈpriːloɦa] | прі́лога | slow-02.mp3 |
-| vážený pán / vážená pani | шановний пане / шановна пані | [ˈvaːʒɛniː paːn] | ва́жені па́н | slow-03.mp3 |
-| s pozdravom | з повагою | [s ˈpozdravom] | с по́здравом | slow-04.mp3 |
-| prosím o potvrdenie | прошу про підтвердження | [ˈprosiːm o ˈpotvrɟɛɲi̯ɛ] | про́сім о по́тврдєніє | — |
-| v prílohe posielam | у вкладенні надсилаю | [v ˈpriːloɦɛ ˈposi̯ɛlam] | в прі́логе по́сєлам | slow-05.mp3 |
-| urgentné | терміново | [ˈurgɛntneː] | у́ргентне | — |
-| odpoveď | відповідь | [ˈodpovɛc] | о́дповедь | slow-06.mp3 |
-| preposlať | переслати | [ˈprɛposlac] | пре́послаць | — |
-| kópia | копія | [ˈkoːpi̯a] | ко́пія | — |
-| dohodnúť si stretnutie | домовитись про зустріч | [ˈdoɦodnuːc si ˈstrɛtnuci̯ɛ] | до́годнуть сі стре́тнуціє | — |
-| teším sa na spoluprácu | з нетерпінням чекаю співпраці | [ˈtɛʃiːm sa] | те́шім са | — |
+| predmet | тема (листа) | [ˈprɛdmɛt] | ПРЕ-дмет | slow-01.mp3 |
+| príloha | вкладення | [ˈpriːloɦa] | ПРІ-ло-га | slow-02.mp3 |
+| vážený pán / vážená pani | шановний пане / шановна пані | [ˈvaːʒɛniː paːn] | ВА-же-ні ПАН | slow-03.mp3 |
+| s pozdravom | з повагою | [s ˈpozdravom] | с ПО-здра-вом | slow-04.mp3 |
+| prosím o potvrdenie | прошу про підтвердження | [ˈprosiːm o ˈpotvrɟɛɲi̯ɛ] | ПРО-сім о ПО-тврдє-ні-є | slow-05.mp3 |
+| v prílohe posielam | у вкладенні надсилаю | [v ˈpriːloɦɛ ˈposi̯ɛlam] | в ПРІ-ло-ге ПО-сє-лам | slow-06.mp3 |
+| urgentné | терміново | [ˈurgɛntneː] | У-рге-нтне | slow-07.mp3 |
+| odpoveď | відповідь | [ˈodpovɛc] | О-дпо-ведь | slow-08.mp3 |
+| preposlať | переслати | [ˈprɛposlac] | ПРЕ-по-слаць | slow-09.mp3 |
+| kópia | копія | [ˈkoːpi̯a] | КО-пі-я | slow-10.mp3 |
+| dohodnúť si stretnutie | домовитись про зустріч | [ˈdoɦodnuːc si ˈstrɛtnuci̯ɛ] | ДО-го-днуть сі СТРЕ-тну-ці-є | slow-11.mp3 |
+| teším sa na spoluprácu | з нетерпінням чекаю співпраці | [ˈtɛʃiːm sa] | ТЕ-шім са | slow-12.mp3 |
 
 ### 3. GRAMATIKA: zdvorilé prosby — «prosím + infinitív / aby»
 Правило: ввічливе прохання = **Prosím o + akuzatív** або **Prosím, aby + min. čas**.

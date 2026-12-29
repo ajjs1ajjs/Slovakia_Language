@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** скласти просте CV і пройти співбесіду: досвід, освіта, навички.
 
 ### 1. FOTO
-`assets/foto/204.jpg` — співбесіда в офісі, рукостискання. Асоціація: `pohovor` = шанс.
+`assets/foto/204.jpg` — конференц-зал: доповідач за трибуною та слухачі. Асоціація: `práca` = виступити й показати себе.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)
@@ -16,7 +16,7 @@
 | zručnosť | навичка | [ˈzrutʃnɔsc] | ЗРУЧ-носць | slow-06.mp3 |
 | pracovať ako | працювати ким | [ˈpratsɔvac ˈakɔ] | ПРА-цо-ваць А-ко | slow-07.mp3 |
 | hľadať prácu | шукати роботу | [ˈɦʎadac ˈpraːtsu] | ГЛЯ-даць ПРАА-цу | slow-08.mp3 |
-| plat | зарплата | [plat] | плат | slow-09.mp3 |
+| plat | зарплата | [plat] | ПЛАТ | slow-09.mp3 |
 | pracovný čas | робочий час | [ˈpratsɔvniː tʃas] | ПРА-цов-ні час | slow-10.mp3 |
 | zamestnávateľ | роботодавець | [ˈzamɛstnaːvatɛʎ] | ЗА-мест-наа-ва-тель | slow-11.mp3 |
 | nastúpiť | стати до роботи | [ˈnastuːpic] | НА-стуу-піць | slow-12.mp3 |

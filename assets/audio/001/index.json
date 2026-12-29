@@ -1,31 +1,31 @@
 {
  "slow": [
   {
-   "text": "Dobrý deň.",
+   "text": "dobrý deň",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Ahoj.",
+   "text": "ahoj",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Ďakujem.",
+   "text": "ďakujem",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Prosím.",
+   "text": "prosím",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Áno. Nie.",
+   "text": "áno, nie",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Volám sa Peter.",
+   "text": "volám sa",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Teší ma.",
+   "text": "teší ma",
    "file": "slow-07.mp3"
   }
  ],

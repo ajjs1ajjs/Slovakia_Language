@@ -1,20 +1,52 @@
 {
  "slow": [
   {
-   "text": "odkaz.",
+   "text": "volať",
    "file": "slow-01.mp3"
   },
   {
-   "text": "vydržte chvíľu.",
+   "text": "spojiť",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Linka je obsadená.",
+   "text": "linka je obsadená",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Mohli by ste ma spojiť?",
+   "text": "vydržte chvíľu",
    "file": "slow-04.mp3"
+  },
+  {
+   "text": "odkaz",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "dovolať sa",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "číslo klapky",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "ozvem sa",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "nepočuť sa dobre",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "zopakovať",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "počkajte na linke",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "spätné volanie",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

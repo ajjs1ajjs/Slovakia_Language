@@ -1,28 +1,52 @@
 {
  "slow": [
   {
-   "text": "že.",
+   "text": "že",
    "file": "slow-01.mp3"
   },
   {
-   "text": "keď.",
+   "text": "keď",
    "file": "slow-02.mp3"
   },
   {
-   "text": "lebo.",
+   "text": "lebo",
    "file": "slow-03.mp3"
   },
   {
-   "text": "aby.",
+   "text": "aby",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Myslím, že máš pravdu.",
+   "text": "preto",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Učím sa, aby som vedel.",
+   "text": "hoci",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "kým",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "odkedy",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "príčina",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "účel",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "podmienka",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "následok",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

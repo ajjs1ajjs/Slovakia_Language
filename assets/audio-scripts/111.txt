@@ -1,15 +1,18 @@
 LEKCIA 111 — Telefón a e-mail / Аудіо-скрипт
 
 [SLOW]
-Telefón. Číslo.
-Volať. Zavolať.
-E-mail. Správa.
-Napísať. Poslať.
-Moje číslo je...
-Tvoje číslo je...
-Zopakujte, prosím.
-Nerozumiem.
-Zavolám zajtra.
+telefón, mobil
+číslo, číslo telefónu
+volať, zavolať
+e-mail, správa
+napísať, poslať
+haló, prosím?
+moje číslo je
+zopakujte, prosím
+nerozumiem, počujem
+tvoj, tvoja, tvoje
+neskôr, teraz
+zavolám zajtra
 
 [NORMAL]
 — Haló! Kto volá?

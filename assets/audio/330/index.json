@@ -1,20 +1,52 @@
 {
  "slow": [
   {
-   "text": "test.",
+   "text": "test",
    "file": "slow-01.mp3"
   },
   {
-   "text": "správna odpoveď.",
+   "text": "úloha",
    "file": "slow-02.mp3"
   },
   {
-   "text": "uspieť.",
+   "text": "správna odpoveď",
    "file": "slow-03.mp3"
   },
   {
-   "text": "gratulujeme.",
+   "text": "body",
    "file": "slow-04.mp3"
+  },
+  {
+   "text": "hodnotenie",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "uspieť",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "neuspieť",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "časový limit",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "prejsť",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "skúšajúci",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "certifikát",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "gratulujeme",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

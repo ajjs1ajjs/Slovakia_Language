@@ -1,27 +1,27 @@
 {
  "slow": [
   {
-   "text": "reštaurácia.",
+   "text": "reštaurácia",
    "file": "slow-01.mp3"
   },
   {
-   "text": "jedálny lístok.",
+   "text": "jedálny lístok",
    "file": "slow-02.mp3"
   },
   {
-   "text": "predjedlo. hlavné jedlo.",
+   "text": "predjedlo, hlavné jedlo",
    "file": "slow-03.mp3"
   },
   {
-   "text": "dezert.",
+   "text": "dezert",
    "file": "slow-04.mp3"
   },
   {
-   "text": "čašník. čašníčka.",
+   "text": "čašník, čašníčka",
    "file": "slow-05.mp3"
   },
   {
-   "text": "objednať si.",
+   "text": "objednať si",
    "file": "slow-06.mp3"
   },
   {
@@ -37,15 +37,15 @@
    "file": "slow-09.mp3"
   },
   {
-   "text": "sprepitné.",
+   "text": "sprepitné",
    "file": "slow-10.mp3"
   },
   {
-   "text": "rezervovať stôl.",
+   "text": "rezervovať stôl",
    "file": "slow-11.mp3"
   },
   {
-   "text": "platiť kartou. hotovosťou.",
+   "text": "platiť kartou, hotovosťou",
    "file": "slow-12.mp3"
   }
  ],

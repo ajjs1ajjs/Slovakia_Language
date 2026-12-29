@@ -2,12 +2,18 @@ LEKCIA 311 — Kondicionál: by som / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-keby. [пауза] keby.
-chcel by som. [пауза] chcel by som.
-išiel by som. [пауза] išiel by som.
-mohli by ste. [пауза] mohli by ste.
-Keby som mal čas, išiel by som s tebou.
-Mohli by ste mi pomôcť?
+keby
+chcel by som
+išiel by som
+bol by som
+dala by som
+mohli by ste
+rád by som
+podmienka
+želanie
+zdvorilá prosba
+inak
+ináč by
 
 [NORMAL]
 — Čo by si robil, keby si mal voľný týždeň?

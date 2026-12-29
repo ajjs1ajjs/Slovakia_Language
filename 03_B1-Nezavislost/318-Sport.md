@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Говорити про спорт: вболівати, описувати матч, запросити на тренування.
 
 ### 1. FOTO
-`assets/foto/318.jpg` — футбольний стадіон у Братиславі, вболівальники. Асоціація: спорт.
+`assets/foto/318.jpg` — трибуна стадіону «Теґельне поле» в Братиславі. Асоціація: спорт.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| zápas | матч | [ˈzaːpas] | за́пас | slow-01.mp3 |
-| polčas | тайм | [ˈpol̟tʃas] | по́лчас | — |
-| gól | гол | [goːl] | гол | slow-02.mp3 |
-| remíza | нічия | [ˈrɛmiːza] | ре́міза | — |
-| výhra / prehra | перемога / поразка | [ˈviːɦra] | ві́гра | slow-03.mp3 |
-| fanúšik | вболівальник | [ˈfanuːʃiːk] | фа́нушік | slow-04.mp3 |
-| tréning | тренування | [ˈtrɛːning] | тре́нінг | — |
-| súťaž | змагання | [ˈsuːcas] | су́тязь | — |
-| rozhodca | суддя | [ˈrozɦotsa] | ро́згодца | dialog-03.mp3 |
-| fandiť | вболівати | [ˈfandic] | фа́ндіць | — |
-| vyhrať / prehrať | виграти / програти | [ˈviɦrac] | ві́граць | — |
-| kondícia | фізична форма | [ˈkonditsi̯a] | ко́ндіція | — |
+| zápas | матч | [ˈzaːpas] | ЗА-пас | slow-01.mp3 |
+| polčas | тайм | [ˈpol̟tʃas] | ПО-лчас | slow-02.mp3 |
+| gól | гол | [goːl] | ГОЛ | slow-03.mp3 |
+| remíza | нічия | [ˈrɛmiːza] | РЕ-мі-за | slow-04.mp3 |
+| výhra / prehra | перемога / поразка | [ˈviːɦra] | ВІ-гра | slow-05.mp3 |
+| fanúšik | вболівальник | [ˈfanuːʃiːk] | ФА-ну-шік | slow-06.mp3 |
+| tréning | тренування | [ˈtrɛːning] | ТРЕ-нінг | slow-07.mp3 |
+| súťaž | змагання | [ˈsuːcas] | СУ-тязь | slow-08.mp3 |
+| rozhodca | суддя | [ˈrozɦotsa] | РО-зго-дца | slow-09.mp3 |
+| fandiť | вболівати | [ˈfandic] | ФА-ндіць | slow-10.mp3 |
+| vyhrať / prehrať | виграти / програти | [ˈviɦrac] | ВІ-граць | slow-11.mp3 |
+| kondícia | фізична форма | [ˈkonditsi̯a] | КО-нді-ці-я | slow-12.mp3 |
 
 ### 3. GRAMATIKA: slovesá dokonavé/nedokonavé v športe (vyhrávať/vyhrať)
 Правило: процес — nedokonavé (vyhrávať), результат — dokonavé (vyhrať).

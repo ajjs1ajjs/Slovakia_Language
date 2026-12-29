@@ -1,51 +1,51 @@
 {
  "slow": [
   {
-   "text": "lekár. lekárka.",
+   "text": "lekár, lekárka",
    "file": "slow-01.mp3"
   },
   {
-   "text": "bolí ma hlava.",
+   "text": "bolí ma",
    "file": "slow-02.mp3"
   },
   {
-   "text": "horúčka. kašeľ.",
+   "text": "horúčka, kašeľ",
    "file": "slow-03.mp3"
   },
   {
-   "text": "nádcha. chrípka.",
+   "text": "nádcha, chrípka",
    "file": "slow-04.mp3"
   },
   {
-   "text": "recept. lieky.",
+   "text": "recept, lieky",
    "file": "slow-05.mp3"
   },
   {
-   "text": "objednať sa.",
+   "text": "objednať sa",
    "file": "slow-06.mp3"
   },
   {
-   "text": "čakáreň.",
+   "text": "čakáreň",
    "file": "slow-07.mp3"
   },
   {
-   "text": "vyšetrenie.",
+   "text": "vyšetrenie",
    "file": "slow-08.mp3"
   },
   {
-   "text": "pohotovosť.",
+   "text": "pohotovosť",
    "file": "slow-09.mp3"
   },
   {
-   "text": "poisťovňa.",
+   "text": "poisťovňa",
    "file": "slow-10.mp3"
   },
   {
-   "text": "bolesť.",
+   "text": "bolesť",
    "file": "slow-11.mp3"
   },
   {
-   "text": "uzdraviť sa.",
+   "text": "uzdraviť sa",
    "file": "slow-12.mp3"
   }
  ],

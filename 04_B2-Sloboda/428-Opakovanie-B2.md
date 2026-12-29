@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** повторити klíčové B2: konektory, kondicionál, nominalizácia, idiómy, registre.
 
 ### 1. FOTO
-`assets/foto/428.jpg` — стіл з картками, стікерами і чек-листом, чашка кави. Асоціація: `opakovanie` = upratať si v hlave.
+`assets/foto/428.jpg` — стоси книжок перед книжковими полицями. Асоціація: `opakovanie` = upratať si v hlave.
 
 ### 2. SLOVÍČKA-opakovanie (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| zhrnúť | підсумувати | [ˈzɦr̩nuːɟ] | ЗГР-нууть | slow-01.mp3 |
-| konektor | зв'язка | [ˈkɔnɛktɔr] | КО-нєк-тор | slow-01.mp3 |
-| navyše / avšak / preto | до того ж / однак / тому | [ˈnaviʃɛ] | НА-ві-шє | slow-01.mp3 |
-| zdvorilosť | ввічливість | [ˈzdvɔrilɔsɟ] | ЗДВО-рі-лость | slow-01.mp3 |
-| idióm | ідіома | [ˈidɪ̯ɔːm] | І-діоом | slow-02.mp3 |
-| register (formálny) | регістр | [ˈrɛɡistɛr] | РЄ-ґіс-тєр | — |
-| esej / prejav | есе / виступ | [ˈɛsɛj] | Є-СЕЙ | slow-02.mp3 |
-| argument/protiargument | аргумент/контраргумент | [ˈprɔcɪ̯arɡumɛnt] | ПРО-ті-ар-ґу-мєнт | slow-02.mp3 |
-| overiť zdroj | перевірити джерело | [ˈzdrɔj] | ЗДРОЙ | slow-03.mp3 |
-| plynulosť | плинність | [ˈplinulɔsɟ] | ПЛИ-ну-лость | slow-03.mp3 |
-| sebahodnotenie | самооцінка | [ˈsɛbaɦɔdnɔtɛɲɪɛ] | СЄ-ба-год-но-тє-нє | slow-03.mp3 |
-| medzera | прогалина | [ˈmɛdzɛra] | МЄ-дзє-ра | slow-03.mp3 |
+| zhrnúť | підсумувати | [ˈzɦr̩nuːc] | ЗГР-нууть | slow-01.mp3 |
+| konektor | зв'язка | [ˈkɔnɛktɔr] | КО-нєк-тор | slow-02.mp3 |
+| navyše / avšak / preto | до того ж / однак / тому | [ˈnaviʃɛ] | НА-ві-шє | slow-03.mp3 |
+| zdvorilosť | ввічливість | [ˈzdvɔrilɔsc] | ЗДВО-рі-лость | slow-04.mp3 |
+| idióm | ідіома | [ˈidɪ̯ɔːm] | І-діоом | slow-05.mp3 |
+| register (formálny) | регістр | [ˈrɛɡistɛr] | РЄ-ґіс-тєр | slow-06.mp3 |
+| esej / prejav | есе / виступ | [ˈɛsɛj] | Є-СЕЙ | slow-07.mp3 |
+| argument/protiargument | аргумент/контраргумент | [ˈprɔcɪ̯arɡumɛnt] | ПРО-ті-ар-ґу-мєнт | slow-08.mp3 |
+| overiť zdroj | перевірити джерело | [ˈzdrɔj] | ЗДРОЙ | slow-09.mp3 |
+| plynulosť | плинність | [ˈplinulɔsc] | ПЛИ-ну-лость | slow-10.mp3 |
+| sebahodnotenie | самооцінка | [ˈsɛbaɦɔdnɔtɛɲɪɛ] | СЄ-ба-год-но-тє-нє | slow-11.mp3 |
+| medzera | прогалина | [ˈmɛdzɛra] | МЄ-дзє-ра | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: mapa celého B2 (5 pilierov)
 | Pilier | Ядро | Лекції |

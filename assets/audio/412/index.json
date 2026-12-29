@@ -1,12 +1,52 @@
 {
  "slow": [
   {
-   "text": "Vyjednávanie. Ponuka. Protiponuka. Podmienky. Zľava. Ústupok.",
+   "text": "vyjednávanie",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Navrhnúť. Súhlasiť s. Trvať na. Dohodnúť sa. Win-win. Zmluva.",
+   "text": "ponuka",
    "file": "slow-02.mp3"
+  },
+  {
+   "text": "protiponuka",
+   "file": "slow-03.mp3"
+  },
+  {
+   "text": "podmienky",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "zľava",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "ústupok",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "navrhnúť",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "súhlasiť s",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "trvať na",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "dohodnúť sa",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "win-win",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "podpísať zmluvu",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

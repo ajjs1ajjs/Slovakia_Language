@@ -1,32 +1,52 @@
 {
  "slow": [
   {
-   "text": "Pondelok. Utorok. Streda. Štvrtok. Piatok. Sobota. Nedeľa.",
+   "text": "čas, hodina, minúta",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Dnes. Zajtra. Včera.",
+   "text": "pondelok, utorok, streda",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Koľko je hodín?",
+   "text": "štvrtok, piatok, sobota",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Je pol tretej.",
+   "text": "nedeľa, víkend",
    "file": "slow-04.mp3"
   },
   {
-   "text": "O desiatej.",
+   "text": "dnes, zajtra, včera",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Nie je sobota.",
+   "text": "ráno, večer, v noci",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Nemám čas.",
+   "text": "koľko je hodín?",
    "file": "slow-07.mp3"
+  },
+  {
+   "text": "o tretej, o pol ôsmej",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "nie, nie je",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "každý deň",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "mesiac, rok, týždeň",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "kedy?, o koľkej?",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

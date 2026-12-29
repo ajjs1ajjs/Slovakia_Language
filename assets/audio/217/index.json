@@ -1,51 +1,51 @@
 {
  "slow": [
   {
-   "text": "vlak.",
+   "text": "vlak",
    "file": "slow-01.mp3"
   },
   {
-   "text": "stanica. nástupište.",
+   "text": "stanica, nástupište",
    "file": "slow-02.mp3"
   },
   {
-   "text": "lístok. spiatočný.",
+   "text": "lístok, spiatočný",
    "file": "slow-03.mp3"
   },
   {
-   "text": "cestovný poriadok.",
+   "text": "cestovný poriadok",
    "file": "slow-04.mp3"
   },
   {
-   "text": "meškanie.",
+   "text": "meškanie",
    "file": "slow-05.mp3"
   },
   {
-   "text": "prestupovať.",
+   "text": "prestupovať",
    "file": "slow-06.mp3"
   },
   {
-   "text": "odchádza. prichádza.",
+   "text": "odchádza, prichádza",
    "file": "slow-07.mp3"
   },
   {
-   "text": "vozeň.",
+   "text": "vozeň",
    "file": "slow-08.mp3"
   },
   {
-   "text": "miesto. miestenka.",
+   "text": "miesto, miestenka",
    "file": "slow-09.mp3"
   },
   {
-   "text": "cestujúci.",
+   "text": "cestujúci",
    "file": "slow-10.mp3"
   },
   {
-   "text": "pokladňa.",
+   "text": "pokladňa",
    "file": "slow-11.mp3"
   },
   {
-   "text": "priamy. rýchlik.",
+   "text": "priamy, rýchlik",
    "file": "slow-12.mp3"
   }
  ],

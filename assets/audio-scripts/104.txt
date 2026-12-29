@@ -1,14 +1,18 @@
 LEKCIA 104 — Bývanie a nábytok / Аудіо-скрипт
 
 [SLOW]
-Byt. Dom.
-Izba. Kuchyňa. Kúpeľňa.
-Posteľ. Stôl. Stolička.
-Skriňa. Okno. Dvere.
-Bývam. Bývaš. Bývajú.
-Hľadám byt.
-Kde bývaš?
-Môj byt je malý.
+byt, dom
+izba, kuchyňa, kúpeľňa
+posteľ, stôl, stolička
+skriňa, okno, dvere
+bývať, hľadať
+prenájom, adresa
+kde?, tu, tam
+veľký, malý, svetlý
+poschodie, výťah
+kľúč, nájom
+môj byt je
+blízko, ďaleko
 
 [NORMAL]
 — Kde bývaš?

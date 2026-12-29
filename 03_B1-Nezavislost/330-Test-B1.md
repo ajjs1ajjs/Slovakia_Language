@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Перевірити рівень B1: 3 частини (gramatika, porozumenie, písanie) + ключі і шкала.
 
 ### 1. FOTO
-`assets/foto/330.jpg` — тестовий аркуш, годинник, ручка. Асоціація: іспит.
+`assets/foto/330.jpg` — аудиторія: люди пишуть іспит. Асоціація: іспит.
 
 ### 2. SLOVÍČKA (12) — opakovanie testové
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| test | тест | [tɛst] | тест | slow-01.mp3 |
-| úloha | завдання | [ˈuːloɦa] | у́лога | — |
-| správna odpoveď | правильна відповідь | [ˈspraːvnaː ˈodpovɛc] | спра́вна о́дповедь | slow-02.mp3 |
-| body | бали | [ˈboɟi] | бо́ді | — |
-| hodnotenie | оцінювання | [ˈɦodnocɛɲi̯ɛ] | го́дноценіє | — |
-| uspieť | скласти (успішно) | [ˈuspi̯ɛc] | у́спєць | slow-03.mp3 |
-| neuspieť | не скласти | [ˈnɛuspi̯ɛc] | не-у́спєць | slow-03.mp3 |
-| časový limit | ліміт часу | [ˈtʃasoviː ˈlimit] | ча́сові лі́міт | — |
-| prejsť | пройти | [ˈprɛjsc] | пре́йсьць | — |
-| skúšajúci | екзаменатор | [ˈskuːʃajuːtsi] | ску́шаюці | — |
-| certifikát | сертифікат | [ˈtsɛrtifikaːt] | це́ртіфікат | — |
-| gratulujeme | вітаємо (ви склали) | [ˈgratulujɛmɛ] | гра́тулуєме | slow-04.mp3 |
+| test | тест | [tɛst] | ТЕСТ | slow-01.mp3 |
+| úloha | завдання | [ˈuːloɦa] | У-ло-га | slow-02.mp3 |
+| správna odpoveď | правильна відповідь | [ˈspraːvnaː ˈodpovɛc] | СПРА-вна О-дпо-ведь | slow-03.mp3 |
+| body | бали | [ˈbɔdi] | БО-ді | slow-04.mp3 |
+| hodnotenie | оцінювання | [ˈɦodnocɛɲi̯ɛ] | ГО-дно-це-ні-є | slow-05.mp3 |
+| uspieť | скласти (успішно) | [ˈuspi̯ɛc] | У-спєць | slow-06.mp3 |
+| neuspieť | не скласти | [ˈnɛuspi̯ɛc] | не-У-спєць | slow-07.mp3 |
+| časový limit | ліміт часу | [ˈtʃasoviː ˈlimit] | ЧА-со-ві ЛІ-міт | slow-08.mp3 |
+| prejsť | пройти | [ˈprɛjsc] | ПРЕЙСЬЦЬ | slow-09.mp3 |
+| skúšajúci | екзаменатор | [ˈskuːʃajuːtsi] | СКУ-ша-ю-ці | slow-10.mp3 |
+| certifikát | сертифікат | [ˈtsɛrtifikaːt] | ЦЕ-рті-фі-кат | slow-11.mp3 |
+| gratulujeme | вітаємо (ви склали) | [ˈgratulujɛmɛ] | ГРА-ту-лу-є-ме | slow-12.mp3 |
 
 ### 3. GRAMATIKA: prehľad na test — CHECKLIST
 | Okruh (lekcie) | Musím vedieť |
@@ -41,7 +41,7 @@
 3. Učím sa, ___ som vedel. (a) lebo (b) aby (c) že
 4. Telefón je ___. (a) pokaziť (b) pokazený (c) kazím
 5. Myslím, ___ máš pravdu. (a) že (b) aby (c) keby
-6. Neprídem, ___ som chorý. (a) aby (b) lebo (c) keď (oprav: lebo)
+6. Neprídem, ___ som chorý. (a) aby (b) lebo (c) keď
 **Časť B — Porozumenie (2 body):** Prečítaj dialóg 328 (vety 1–4) a odpovedz: Kam chce ísť Peter? Prečo?
 **Časť C — Písanie (4 body):** Napíš 5 viet «Môj názor na šport» (použi: podľa mňa, lebo, aby, keby).
 

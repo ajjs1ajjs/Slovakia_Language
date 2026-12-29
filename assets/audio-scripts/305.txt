@@ -2,13 +2,18 @@ LEKCIA 305 — Prenájom bývania / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-prenájom. [пауза] prenájom.
-kaucia. [пауза] kaucia.
-nájomné. [пауза] nájomné.
-energie. [пауза] energie.
-zmluva. [пауза] zmluva.
-Koľko stojí nájomné?
-Byt je voľný od prvého.
+prenájom
+kaucia
+nájomné
+energie
+zariadený byt
+výpovedná lehota
+majiteľ
+zmluva
+obhliadka
+voľný od
+mesačne
+podpísať
 
 [NORMAL]
 — Volám ohľadom inzerátu na 2-izbový byt.

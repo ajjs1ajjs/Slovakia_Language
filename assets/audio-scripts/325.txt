@@ -2,11 +2,18 @@ LEKCIA 325 — Na pohovore B1 / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-pohovor. [пауза] pohovor.
-prax. [пауза] prax.
-vzdelanie. [пауза] vzdelanie.
-Mám 4-ročnú prax.
-Môžem nastúpiť od prvého.
+pohovor
+životopis
+prax
+vzdelanie
+silná stránka
+slabá stránka
+nástup
+platové očakávania
+pracovná doba
+home office
+uchádzač
+prijať, odmietnuť
 
 [NORMAL]
 — Vitajte na pohovore! Predstavte sa.

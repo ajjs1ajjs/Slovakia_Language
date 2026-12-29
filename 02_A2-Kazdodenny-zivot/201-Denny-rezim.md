@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** описати свій день: встаю, снідаю, йду на роботу, лягаю спати.
 
 ### 1. FOTO
-`assets/foto/201.jpg` — ранок: будильник, кава, людина біля вікна. Асоціація: `ráno vstávam o 6:30` = початок дня.
+`assets/foto/201.jpg` — наручний годинник і телефон, на екрані 8:20. Асоціація: `ráno vstávam` = початок дня.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)
@@ -16,10 +16,10 @@
 | pracovať | працювати | [ˈpratsɔvac] | ПРА-цо-ваць | slow-06.mp3 |
 | oddychovať | відпочивати | [ˈɔddixɔvac] | ОД-ді-хо-ваць | slow-07.mp3 |
 | skoro / neskoro | рано / пізно | [ˈskɔrɔ] / [ˈnɛskɔrɔ] | СКО-ро / НЕ-ско-ро | slow-08.mp3 |
-| vždy / často / nikdy | завжди / часто / ніколи | [ˈvʒdi] / [ˈtʃastɔ] / [ˈɲigdi] | ВЖ-ді / ЧА-сто / НІ-ґ-ді | slow-11.mp3 |
-| sprcha | душ | [ˈsprxa] | СПР-ха | slow-12.mp3 |
-| ísť spať | лягати спати | [ˈiːsc spac] | ІІ-сць спать | slow-13.mp3 |
-| cez týždeň / cez víkend | у будні / на вихідних | [tsɛz ˈtiːʒɟɛɲ] / [tsɛz ˈviːkɛnt] | цез ТІ-ждєнь / цез ВІ-кенд | slow-14.mp3 |
+| vždy / často / nikdy | завжди / часто / ніколи | [ˈvʒdi] / [ˈtʃastɔ] / [ˈɲigdi] | ВЖ-ді / ЧА-сто / НІ-ґ-ді | slow-09.mp3 |
+| sprcha | душ | [ˈsprxa] | СПР-ха | slow-10.mp3 |
+| ísť spať | лягати спати | [ˈiːsc spac] | ІІ-сць спать | slow-11.mp3 |
+| cez týždeň / cez víkend | у будні / на вихідних | [tsɛz ˈtiːʒɟɛɲ] / [tsɛz ˈviːkɛnt] | цез ТІ-ждєнь / цез ВІ-кенд | slow-12.mp3 |
 
 ### 3. GRAMATIKA: prítomný čas + frekvenčné príslovky
 Прислівники частоти стоять ПІСЛЯ дієслова або на 2-й позиції: `Vstávam skoro. Nikdy nemeškám.`

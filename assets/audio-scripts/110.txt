@@ -1,13 +1,18 @@
 LEKCIA 110 — Práca a profesie / Аудіо-скрипт
 
 [SLOW]
-Práca. Firma.
-Učiteľ. Lekár. Vodič.
-Kuchár. Predavač.
-Pracujem. Pracuješ. Pracujú.
-Robím. Robíš. Robia.
-Hľadám prácu.
-Kde pracuješ?
+práca, zamestnanie
+učiteľ, lekár, vodič
+kuchár, predavač, čašník
+pracovať, robiť
+pracujem ako
+firma, kancelária, továreň
+kolega, šéf
+plat, peniaze
+nezamestnaný
+hľadám prácu
+kde pracuješ?
+som, nie som
 
 [NORMAL]
 — Kde pracuješ?

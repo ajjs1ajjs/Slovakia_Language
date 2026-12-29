@@ -2,23 +2,23 @@
 **Úroveň:** A1 | **Cieľ:** замовити каву і десерт, попросити рахунок.
 
 ### 1. FOTO
-`assets/foto/116.jpg` — čašník подає kávu + zákusok, menu (jedálny lístok) на столі.
+`assets/foto/116.jpg` — офіціант несе тацю з чашками кави. Асоціація: `káva` = замовляємо в кав’ярні.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | kaviareň / čašník | кав'ярня / офіціант | [ˈkavɪarɛɲ] / [ˈt͡ʃaʃɲiːk] | КА-віа-рень / ЧАШ-нік | slow-01.mp3 |
 | káva / presso / kapučíno | кава / еспресо / капучино | [ˈkaːva] / [ˈprɛsɔ] / [ˈkaput͡ʃiːnɔ] | КАА-ва / ПРЕ-со / КА-пу-чІІ-но | slow-02.mp3 |
-| čaj / džús / minerálka | чай / сік / мінералка | [t͡ʃaj] / [d͡ʒuːs] / [ˈminɛraːlka] | чай / джУУс / МІ-не-раал-ка | — |
-| zákusok / torta / zmrzlina | тістечко / торт / морозиво | [ˈzaːkusɔk] / [ˈtɔrta] / [ˈzmr̩zlina] | ЗАА-ку-сок / ТОР-та / ЗМР-злі-на | slow-03.mp3 |
-| prosím si... / pre mňa... | прошу... / для мене... | [ˈprosiːm si] / [prɛ mɲa] | ПРО-сім сі / пре мня | — |
-| účet, prosím! | рахунок, будь ласка! | [ˈuːt͡ʃɛt ˈprosiːm] | УУ-чет ПРО-сім | slow-07.mp3 |
-| spolu / zvlášť | разом / окремо | [ˈspɔlu] / [ˈzvlaːʃc] | СПО-лу / ЗВЛАА-шть | slow-08.mp3 |
-| chutné / sladké | смачне / солодке | [ˈxutɲɛː] / [ˈslatkɛː] | ХУТ-нє / СЛАД-кє | — |
-| ešte jedno... | ще одне... | [ˈɛʃcɛ ˈjɛdnɔ] | ЕШ-тє ЄД-но | — |
-| nie, ďakujem | ні, дякую | [nɪɛ ˈɟakujɛm] | ніе ДЯ-ку-єм | — |
-| môžete doniesť? | можете принести? | [ˈmɔːʒɛtɛ ˈdɔɲiɛsc] | МОО-же-те ДО-ніесть? | — |
-| je obsadené? | зайнято? | [jɛ ˈɔpsaɟɛnɛː] | є ОП-са-дє-нє? | — |
+| čaj / džús / minerálka | чай / сік / мінералка | [t͡ʃaj] / [d͡ʒuːs] / [ˈminɛraːlka] | чай / джУУс / МІ-не-раал-ка | slow-03.mp3 |
+| zákusok / torta / zmrzlina | тістечко / торт / морозиво | [ˈzaːkusɔk] / [ˈtɔrta] / [ˈzmr̩zlina] | ЗАА-ку-сок / ТОР-та / ЗМР-злі-на | slow-04.mp3 |
+| prosím si... / pre mňa... | прошу... / для мене... | [ˈprosiːm si] / [prɛ mɲa] | ПРО-сім сі / пре мня | slow-05.mp3 |
+| účet, prosím! | рахунок, будь ласка! | [ˈuːt͡ʃɛt ˈprosiːm] | УУ-чет ПРО-сім | slow-06.mp3 |
+| spolu / zvlášť | разом / окремо | [ˈspɔlu] / [ˈzvlaːʃc] | СПО-лу / ЗВЛАА-шть | slow-07.mp3 |
+| chutné / sladké | смачне / солодке | [ˈxutɲɛː] / [ˈslatkɛː] | ХУТ-нє / СЛАД-кє | slow-08.mp3 |
+| ešte jedno... | ще одне... | [ˈɛʃcɛ ˈjɛdnɔ] | ЕШ-тє ЄД-но | slow-09.mp3 |
+| nie, ďakujem | ні, дякую | [nɪɛ ˈɟakujɛm] | ніе ДЯ-ку-єм | slow-10.mp3 |
+| môžete doniesť? | можете принести? | [ˈmɔːʒɛtɛ ˈdɔɲiɛsc] | МОО-же-те ДО-ніесть? | slow-11.mp3 |
+| je obsadené? | зайнято? | [jɛ ˈɔpsaɟɛnɛː] | є ОП-са-дє-нє? | slow-12.mp3 |
 
 ### 3. GRAMATIKA: **prosím si + akuzatív** (opakujeme)
 Prosím si kávu (ž.), čaj (m.), presso (n. — nemenné). Ešte jedno + neutrum: ešte jedno presso, ešte jeden čaj.

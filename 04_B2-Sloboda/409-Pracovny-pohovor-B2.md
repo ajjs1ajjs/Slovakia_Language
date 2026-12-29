@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** пройти співбесіду: представитись, говорити про сильні сторони, ставити питання.
 
 ### 1. FOTO
-`assets/foto/409.jpg` — співбесіда: кандидат тисне руку менеджеру через стіл, резюме на столі. Асоціація: `pohovor` = самопрезентація + діалог.
+`assets/foto/409.jpg` — ділова зустріч: рукостискання в колі колег. Асоціація: `pohovor` = самопрезентація + діалог.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | pohovor | співбесіда | [ˈpɔɦɔvɔr] | ПО-го-вор | slow-01.mp3 |
-| životopis / CV | резюме | [ˈʒivɔtɔpis] | ЖІ-во-то-піс | — |
-| silné stránky | сильні сторони | [ˈsilnɛː ˈstraːnki] | СІЛ-нєє страан-кі | slow-01.mp3 |
-| slabé stránky | слабкі сторони | [ˈslabɛː] | СЛА-бєє | slow-01.mp3 |
-| skúsenosti | досвід | [ˈskuːsɛnɔsci] | СКУУ-сє-нос-ті | slow-01.mp3 |
-| platové očakávania | зарплатні очікування | [ˈplatɔvɛː] | ПЛА-то-вєє | slow-02.mp3 |
-| nástup | вихід на роботу | [ˈnaːstup] | НАА-ступ | slow-02.mp3 |
-| pracovná náplň | посадові обов'язки | [ˈnaːplɲ] | НАА-плнь | slow-02.mp3 |
-| výpovedná lehota | строк відпрацювання | [ˈviːpɔvɛdnaː ˈlɛɦɔta] | ВІІ-по-вєд-наа лє-го-та | slow-03.mp3 |
-| uchádzač | кандидат | [ˈuɦaːdzaʧ] | У-гаа-дзач | slow-03.mp3 |
-| personalista | HR-менеджер | [ˈpɛrsɔnalista] | ПЄР-со-на-ліс-та | slow-03.mp3 |
-| spätná väzba | зворотний зв'язок | [ˈspætnaː ˈvæzba] | СПЕТ-наа вез-ба | slow-03.mp3 |
+| životopis / CV | резюме | [ˈʒivɔtɔpis] | ЖІ-во-то-піс | slow-02.mp3 |
+| silné stránky | сильні сторони | [ˈsilnɛː ˈstraːnki] | СІЛ-нєє страан-кі | slow-03.mp3 |
+| slabé stránky | слабкі сторони | [ˈslabɛː] | СЛА-бєє | slow-04.mp3 |
+| skúsenosti | досвід | [ˈskuːsɛnɔsci] | СКУУ-сє-нос-ті | slow-05.mp3 |
+| platové očakávania | зарплатні очікування | [ˈplatɔvɛː] | ПЛА-то-вєє | slow-06.mp3 |
+| nástup | вихід на роботу | [ˈnaːstup] | НАА-ступ | slow-07.mp3 |
+| pracovná náplň | посадові обов'язки | [ˈnaːplɲ] | НАА-плнь | slow-08.mp3 |
+| výpovedná lehota | строк відпрацювання | [ˈviːpɔvɛdnaː ˈlɛɦɔta] | ВІІ-по-вєд-наа лє-го-та | slow-09.mp3 |
+| uchádzač | кандидат | [ˈuxaːdzaʧ] | У-хаа-дзач | slow-10.mp3 |
+| personalista | HR-менеджер | [ˈpɛrsɔnalista] | ПЄР-со-на-ліс-та | slow-11.mp3 |
+| spätná väzba | зворотний зв'язок | [ˈspætnaː ˈvæzba] | СПЕТ-наа вез-ба | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: sebaprezentácia (perfektum + nominalizácia)
 Говоримо результатом: `Pracoval som ako... Viedol som tím... Mám skúsenosti s...` + іменники: `vedenie tímu, zvýšenie predaja`.
@@ -28,8 +28,8 @@
 | Výsledok – číslo | Zvýšil som predaj o 15 %. |
 | Motivácia – prečo vy | Chcem sa rozvíjať v... |
 1. Mám päťročné skúsenosti s vedením tímu. [ˈskuːsɛnɔsci] — Маю п'ятирічний досвід керівництва командою.
-2. Medzi moje silné stránky patrí komunikácia a zodpovednosť. [ˈzɔdpɔvɛdɲɔsɟ] — До моїх сильних сторін належать комунікація і відповідальність.
-3. Kedy môžem nastúpiť? Aká je pracovná náplň? [ˈnaːstupiɟ] — Коли можу вийти? Які обов'язки?
+2. Medzi moje silné stránky patrí komunikácia a zodpovednosť. [ˈzɔdpɔvɛdɲɔsc] — До моїх сильних сторін належать комунікація і відповідальність.
+3. Kedy môžem nastúpiť? Aká je pracovná náplň? [ˈnaːstupic] — Коли можу вийти? Які обов'язки?
 
 ### 4. DIALÓG (10 реплік): Pohovor na pozíciu asistentky
 1. — Dobrý deň, vitajte na pohovore. Predstavte sa, prosím. — Добрий день, вітаємо на співбесіді. Представтесь, будь ласка.

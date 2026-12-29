@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** перемикати регістр: tykanie/vykanie, e-mail колегам vs úradom.
 
 ### 1. FOTO
-`assets/foto/408.jpg` — дві половини: костюм + рукостискання vs друзі в кросівках з кавою. Асоціація: той самий зміст — інша форма.
+`assets/foto/408.jpg` — рукостискання над робочим столом. Асоціація: той самий зміст — інша форма.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | tykanie | тикання (на «ти») | [ˈtikaɲɪɛ] | ТІ-ка-нє | slow-01.mp3 |
-| vykanie | викання (на «ви») | [ˈvikaɲɪɛ] | ВІ-ка-нє | slow-01.mp3 |
-| vážený pán / vážená pani | шановний пане / пані | [ˈvaːʒɛniː] | ВАА-же-ніі | slow-01.mp3 |
-| s pozdravom | з повагою | [ˈpɔzdravɔm] | ПОЗ-дра-вом | slow-01.mp3 |
-| dovolím si | дозволю собі | [ˈdɔvɔliːm si] | ДО-во-ліім сі | slow-02.mp3 |
-| čauko / maj sa | привіт / бувай (розм.) | [ˈʧaukɔ] | ЧАУ-ко | slow-03.mp3 |
-| kamoš / kamoška | друг / подруга (розм.) | [ˈkamɔʃ] | КА-мош | slow-03.mp3 |
-| pohoda | норм, chill | [ˈpɔɦɔda] | ПО-го-да | slow-03.mp3 |
-| vybaviť | владнати, порішати | [ˈvibaviɟ] | ВІ-ба-віть | slow-03.mp3 |
-| žiadosť | заява, прохання (оф.) | [ˈʒɪ̯adɔsɟ] | ЖІА-дость | slow-02.mp3 |
-| obraciam sa na vás | звертаюся до вас | [ˈɔbratsɪ̯am] | ОБ-ра-ці-ам | slow-02.mp3 |
-| v prílohe | у вкладенні | [ˈpriːlɔɦɛ] | ПРІІ-ло-гє | slow-02.mp3 |
+| vykanie | викання (на «ви») | [ˈvikaɲɪɛ] | ВІ-ка-нє | slow-02.mp3 |
+| vážený pán / vážená pani | шановний пане / пані | [ˈvaːʒɛniː] | ВАА-же-ніі | slow-03.mp3 |
+| s pozdravom | з повагою | [ˈpɔzdravɔm] | ПОЗ-дра-вом | slow-04.mp3 |
+| dovolím si | дозволю собі | [ˈdɔvɔliːm si] | ДО-во-ліім сі | slow-05.mp3 |
+| čauko / maj sa | привіт / бувай (розм.) | [ˈʧaukɔ] | ЧАУ-ко | slow-06.mp3 |
+| kamoš / kamoška | друг / подруга (розм.) | [ˈkamɔʃ] | КА-мош | slow-07.mp3 |
+| pohoda | норм, chill | [ˈpɔɦɔda] | ПО-го-да | slow-08.mp3 |
+| vybaviť | владнати, порішати | [ˈvibavic] | ВІ-ба-віть | slow-09.mp3 |
+| žiadosť | заява, прохання (оф.) | [ˈʒɪ̯adɔsc] | ЖІА-дость | slow-10.mp3 |
+| obraciam sa na vás | звертаюся до вас | [ˈɔbratsɪ̯am] | ОБ-ра-ці-ам | slow-11.mp3 |
+| v prílohe | у вкладенні | [ˈpriːlɔɦɛ] | ПРІІ-ло-гє | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: zdvorilé konštrukcie (kondicionál + prosím)
 Формально = kondicionál + пасивна ввічливість: `Chcel by som vás požiadať... Mohli by ste... Bol by som rád...`

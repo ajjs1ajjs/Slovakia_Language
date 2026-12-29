@@ -2,24 +2,24 @@
 **Úroveň:** A2 | **Cieľ:** правильно вживати модальні дієслова + smieť.
 
 ### 1. FOTO
-`assets/foto/222.jpg` — світлофор: червоне/зелене. Асоціація: `musím` = мушу, `môžem` = можу.
+`assets/foto/222.jpg` — нічний світлофор на вулиці. Асоціація: `musím` = стоп, `môžem` = їдь.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | musieť | мусити | [ˈmusɪɛc] | МУ-сіець | slow-01.mp3 |
-| môcť | могти | [ˈmu̯ɔːct] | МУО-цть | slow-03.mp3 |
-| chcieť | хотіти | [ˈxtsɪɛc] | ХЦІЕЦЬ | slow-05.mp3 |
-| smieť (smie sa / nesmie sa) | мати дозвіл / заборонено | [smɪɛc] | СМІЕЦЬ | slow-07.mp3 |
-| vedieť | знати / вміти | [ˈvɛɟɪɛc] | ВЕ-діець | slow-08.mp3 |
-| mať (povinnosť) | мати (обов'язок) | [mac] | маць | slow-09.mp3 |
-| zákaz | заборона | [ˈzaːkas] | ЗАА-кас | slow-10.mp3 |
-| povolené / zakázané | дозволено / заборонено | [ˈpɔvɔlɛnɛː] / [ˈzakaːzanɛː] | ПО-во-ле-не / ЗА-каа-за-не | slow-11.mp3 |
-| ihneď | негайно | [ˈiɦnɛc] | І-гнець | slow-12.mp3 |
-| prestať | перестати | [ˈprɛstac] | ПРЕ-стаць | slow-13.mp3 |
-| začať | почати | [ˈzatʃac] | ЗА-чаць | slow-14.mp3 |
-| skúsiť | спробувати | [ˈskuːsic] | СКУУ-сіць | slow-15.mp3 |
+| môcť | могти | [ˈmu̯ɔːct] | МУО-цть | slow-02.mp3 |
+| chcieť | хотіти | [ˈxtsɪɛc] | ХЦІЕЦЬ | slow-03.mp3 |
+| smieť (smie sa / nesmie sa) | мати дозвіл / заборонено | [smɪɛc] | СМІЕЦЬ | slow-04.mp3 |
+| vedieť | знати / вміти | [ˈvɛɟɪɛc] | ВЕ-діець | slow-05.mp3 |
+| mať (povinnosť) | мати (обов'язок) | [mac] | МАЦЬ | slow-06.mp3 |
+| zákaz | заборона | [ˈzaːkas] | ЗАА-кас | slow-07.mp3 |
+| povolené / zakázané | дозволено / заборонено | [ˈpɔvɔlɛnɛː] / [ˈzakaːzanɛː] | ПО-во-ле-не / ЗА-каа-за-не | slow-08.mp3 |
+| ihneď | негайно | [ˈiɦnɛc] | І-гнець | slow-09.mp3 |
+| prestať | перестати | [ˈprɛstac] | ПРЕ-стаць | slow-10.mp3 |
+| začať | почати | [ˈzatʃac] | ЗА-чаць | slow-11.mp3 |
+| skúsiť | спробувати | [ˈskuːsic] | СКУУ-сіць | slow-12.mp3 |
 
 ### 3. GRAMATIKA: modálne slovesá — časovanie + infinitív
 | Osoba | musieť | môcť | chcieť |

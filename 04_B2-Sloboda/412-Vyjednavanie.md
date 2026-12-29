@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** вести переговори: пропонувати, торгуватись, погоджувати умови.
 
 ### 1. FOTO
-`assets/foto/412.jpg` — двоє тиснуть руки над контрактом на столі переговорної. Асоціація: `dohoda` = обидві сторони виграють.
+`assets/foto/412.jpg` — двоє людей у костюмах тиснуть руки. Асоціація: `dohoda` = обидві сторони виграють.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | vyjednávanie | переговори | [ˈvijɛdnaːvaɲɪɛ] | ВІ-єд-наа-ва-нє | slow-01.mp3 |
-| ponuka | пропозиція | [ˈpɔnuka] | ПО-ну-ка | slow-01.mp3 |
-| protiponuka | контрпропозиція | [ˈprɔcipɔnuka] | ПРО-ті-по-ну-ка | slow-01.mp3 |
-| podmienky | умови | [ˈpɔdmɪ̯ɛnki] | ПОД-мієн-кі | slow-01.mp3 |
-| zľava | знижка | [ˈzʎava] | ЗЛІА-ва | slow-01.mp3 |
-| ústupok | поступка | [ˈuːstupɔk] | УУ-сту-пок | slow-01.mp3 |
-| navrhnúť | запропонувати | [ˈnavrɦnuːɟ] | НА-врг-нууть | slow-02.mp3 |
-| súhlasiť s | погодитись на | [ˈsuːɦlasiɟ] | СУУ-гла-сіть | slow-02.mp3 |
-| trvať na | наполягати на | [ˈtr̩vaɟ] | ТР-вадь | slow-02.mp3 |
-| dohodnúť sa | домовитись | [ˈdɔɦɔdnuːɟ sa] | ДО-год-нууть са | slow-02.mp3 |
-| win-win | виграш-виграш | [ˈvin ˈvin] | ВІН-він | slow-02.mp3 |
-| podpísať zmluvu | підписати договір | [ˈpɔdpiːsaɟ ˈzmluvu] | ПОД-піі-садь змлу-ву | — |
+| ponuka | пропозиція | [ˈpɔnuka] | ПО-ну-ка | slow-02.mp3 |
+| protiponuka | контрпропозиція | [ˈprɔcipɔnuka] | ПРО-ті-по-ну-ка | slow-03.mp3 |
+| podmienky | умови | [ˈpɔdmɪ̯ɛnki] | ПОД-мієн-кі | slow-04.mp3 |
+| zľava | знижка | [ˈzʎava] | ЗЛІА-ва | slow-05.mp3 |
+| ústupok | поступка | [ˈuːstupɔk] | УУ-сту-пок | slow-06.mp3 |
+| navrhnúť | запропонувати | [ˈnavrɦnuːc] | НА-врг-нууть | slow-07.mp3 |
+| súhlasiť s | погодитись на | [ˈsuːɦlasic] | СУУ-гла-сіть | slow-08.mp3 |
+| trvať na | наполягати на | [ˈtr̩vac] | ТР-вадь | slow-09.mp3 |
+| dohodnúť sa | домовитись | [ˈdɔɦɔdnuːc sa] | ДО-год-нууть са | slow-10.mp3 |
+| win-win | виграш-виграш | [ˈvin ˈvin] | ВІН-він | slow-11.mp3 |
+| podpísať zmluvu | підписати договір | [ˈpɔdpiːsac ˈzmluvu] | ПОД-піі-садь змлу-ву | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: podmienkové vety (ak – tak; keby – by)
 | Реальна умова | Нереальна/ввічлива |

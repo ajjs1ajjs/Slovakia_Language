@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** говорити o vede: výskum, objav, experiment; описати graf a trend.
 
 ### 1. FOTO
-`assets/foto/425.jpg` — лабораторія: мікроскоп, пробірки, вчений у білому халаті. Асоціація: `výskum` = otázka + dôkaz.
+`assets/foto/425.jpg` — електронний мікроскоп у музеї. Асоціація: `výskum` = otázka + dôkaz.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | veda / vedec | наука / вчений | [ˈvɛda] | ВЄ-да | slow-01.mp3 |
-| výskum | дослідження | [ˈviːskum] | ВІІС-кум | slow-01.mp3 |
-| objav | відкриття | [ˈɔbjav] | ОБ-яв | slow-01.mp3 |
-| experiment / pokus | експеримент | [ˈɛkspɛrimɛnt] | ЄКС-пє-рі-мєнт | slow-01.mp3 |
-| hypotéza | гіпотеза | [ˈɦipɔtɛːza] | ГІ-по-тєє-за | slow-02.mp3 |
-| dôkaz | доказ | [ˈdɔːkas] | ДОО-каз | slow-02.mp3 |
-| vzorka | вибірка/зразок | [ˈvzɔrka] | ВЗОР-ка | slow-02.mp3 |
-| graf / trend | графік / тренд | [ˈgraf] / [ˈtrɛnt] | ҐРАФ / ТРЕНД | slow-02.mp3 |
-| výrazne / mierne | виразно / помірно | [ˈviːraznɛ] | ВІІ-раз-нє | slow-03.mp3 |
-| stúpať / klesať | зростати / спадати | [ˈstuːpaɟ] | СТУУ-падь | slow-03.mp3 |
-| zistenie | висновок дослідження | [ˈzistɛɲɪɛ] | ЗІС-тє-нє | slow-03.mp3 |
-| publikovať | публікувати | [ˈpublikɔvaɟ] | ПУБ-лі-ко-вадь | slow-03.mp3 |
+| výskum | дослідження | [ˈviːskum] | ВІІС-кум | slow-02.mp3 |
+| objav | відкриття | [ˈɔbjav] | ОБ-яв | slow-03.mp3 |
+| experiment / pokus | експеримент | [ˈɛkspɛrimɛnt] | ЄКС-пє-рі-мєнт | slow-04.mp3 |
+| hypotéza | гіпотеза | [ˈɦipɔtɛːza] | ГІ-по-тєє-за | slow-05.mp3 |
+| dôkaz | доказ | [ˈdɔːkas] | ДОО-каз | slow-06.mp3 |
+| vzorka | вибірка/зразок | [ˈvzɔrka] | ВЗОР-ка | slow-07.mp3 |
+| graf / trend | графік / тренд | [ˈgraf] / [ˈtrɛnt] | ҐРАФ / ТРЕНД | slow-08.mp3 |
+| výrazne / mierne | виразно / помірно | [ˈviːraznɛ] | ВІІ-раз-нє | slow-09.mp3 |
+| stúpať / klesať | зростати / спадати | [ˈstuːpac] | СТУУ-падь | slow-10.mp3 |
+| zistenie | висновок дослідження | [ˈzistɛɲɪɛ] | ЗІС-тє-нє | slow-11.mp3 |
+| publikovať | публікувати | [ˈpublikɔvac] | ПУБ-лі-ко-вадь | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: opis grafu (slovesá trendu + príslovky)
 | Тренд | Príslovka | Приклад |

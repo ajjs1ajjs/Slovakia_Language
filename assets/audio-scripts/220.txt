@@ -2,18 +2,18 @@ LEKCIA 220 — Zdvorilá sťažnosť / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-sťažnosť. [пауза] sťažnosť.
-reklamácia. [пауза] reklamácia.
-prepáčte. ospravedlňujem sa.
-problém. [пауза] problém.
-pokazený. [пауза] pokazený.
-vrátiť tovar. [пауза] vrátiť tovar.
-vymeniť. [пауза] vymeniť.
-vrátiť peniaze. [пауза] vrátiť peniaze.
-bohužiaľ. [пауза] bohužiaľ.
-hneď. okamžite.
-riešenie. [пауза] riešenie.
-spokojný. [пауза] spokojný.
+sťažnosť
+reklamácia
+prepáčte, ospravedlňujem sa
+problém
+pokazený
+vrátiť
+vymeniť
+vrátiť peniaze
+bohužiaľ
+hneď, okamžite
+riešenie
+spokojný
 
 [NORMAL]
 — Dobrý deň, mám problém s týmto telefónom.

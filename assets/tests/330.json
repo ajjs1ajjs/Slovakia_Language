@@ -1,0 +1,65 @@
+{
+ "note": "Автоматично перевіряється частина A (6 балів). Частини B і C звірте з ключем нижче.",
+ "questions": [
+  {
+   "n": 1,
+   "q": "Keby som mal čas, ___ s tebou.",
+   "options": [
+    "išiel by som",
+    "choď!",
+    "idem"
+   ],
+   "answer": "išiel by som"
+  },
+  {
+   "n": 2,
+   "q": "___ mi, prosím!",
+   "options": [
+    "Povedz",
+    "Povedal",
+    "Povieš včera"
+   ],
+   "answer": "Povedz"
+  },
+  {
+   "n": 3,
+   "q": "Učím sa, ___ som vedel.",
+   "options": [
+    "lebo",
+    "aby",
+    "že"
+   ],
+   "answer": "aby"
+  },
+  {
+   "n": 4,
+   "q": "Telefón je ___.",
+   "options": [
+    "pokaziť",
+    "pokazený",
+    "kazím"
+   ],
+   "answer": "pokazený"
+  },
+  {
+   "n": 5,
+   "q": "Myslím, ___ máš pravdu.",
+   "options": [
+    "že",
+    "aby",
+    "keby"
+   ],
+   "answer": "že"
+  },
+  {
+   "n": 6,
+   "q": "Neprídem, ___ som chorý.",
+   "options": [
+    "aby",
+    "lebo",
+    "keď"
+   ],
+   "answer": "lebo"
+  }
+ ]
+}

@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** говорити про kultúrny šok, zvyky Slovákov vs Ukrajincov; бути tolerantným.
 
 ### 1. FOTO
-`assets/foto/422.jpg` — два столи: словацькі halušky vs український борщ, прапорці SK/UA. Асоціація: `rozdiel` = bohatstvo, nie problém.
+`assets/foto/422.jpg` — святковий стіл із багатьма стравами. Асоціація: `rozdiel` = bohatstvo na spoločnom stole.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | zvyk | звичай | [ˈzvik] | ЗВІК | slow-01.mp3 |
-| kultúrny šok | культурний шок | [ˈkultuːrni ˈʃɔk] | КУЛ-туур-ні ШОК | slow-01.mp3 |
-| tolerancia | толерантність | [ˈtɔlɛrantsɪja] | ТО-лє-ран-ці-я | slow-01.mp3 |
-| predsudok | упередження | [ˈprɛtsudɔk] | ПРЄД-су-док | slow-01.mp3 |
-| pohostinnosť | гостинність | [ˈpɔɦɔstinnɔsɟ] | ПО-гос-тін-ность | slow-01.mp3 |
-| dochvíľnosť | пунктуальність | [ˈdɔxviːʎnɔsɟ] | ДО-хвііл-ность | slow-02.mp3 |
-| small talk | світська бесіда | [ˈsmɔːl tɔːlk] | СМОЛ толк | slow-02.mp3 |
-| privítať | привітати, зустріти | [ˈpriviːtaɟ] | ПРІ-віі-тадь | slow-02.mp3 |
-| napiť sa / pripiť si | випити / цокнутись | [ˈpripic si] | ПРІ-піть сі | — |
-| Všetko najlepšie! | Всього найкращого! | [ˈnajlɛpʃɪ̯ɛ] | НАЙ-лєп-шє | slow-03.mp3 |
-| Na zdravie! | Будьмо! (за здоров'я) | [ˈzdravɪ̯ɛ] | ЗДРА-вє | slow-03.mp3 |
-| prispôsobiť sa | пристосуватися | [ˈprispɔːsɔbiɟ sa] | ПРІ-споо-со-біть са | slow-03.mp3 |
+| kultúrny šok | культурний шок | [ˈkultuːrni ˈʃɔk] | КУЛ-туур-ні ШОК | slow-02.mp3 |
+| tolerancia | толерантність | [ˈtɔlɛrantsɪja] | ТО-лє-ран-ці-я | slow-03.mp3 |
+| predsudok | упередження | [ˈprɛtsudɔk] | ПРЄД-су-док | slow-04.mp3 |
+| pohostinnosť | гостинність | [ˈpɔɦɔstinnɔsc] | ПО-гос-тін-ность | slow-05.mp3 |
+| dochvíľnosť | пунктуальність | [ˈdɔxviːʎnɔsc] | ДО-хвііл-ность | slow-06.mp3 |
+| small talk | світська бесіда | [ˈsmɔːl tɔːlk] | СМОЛ толк | slow-07.mp3 |
+| privítať | привітати, зустріти | [ˈpriviːtac] | ПРІ-віі-тадь | slow-08.mp3 |
+| napiť sa / pripiť si | випити / цокнутись | [ˈpripic si] | ПРІ-піть сі | slow-09.mp3 |
+| Všetko najlepšie! | Всього найкращого! | [ˈnajlɛpʃɪ̯ɛ] | НАЙ-лєп-шє | slow-10.mp3 |
+| Na zdravie! | Будьмо! (за здоров'я) | [ˈzdravɪ̯ɛ] | ЗДРА-вє | slow-11.mp3 |
+| prispôsobiť sa | пристосуватися | [ˈprispɔːsɔbic sa] | ПРІ-споо-со-біть са | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: porovnávanie kultúr (ako – tak; oproti; kým)
 | Шаблон | Приклад |

@@ -2,10 +2,18 @@ LEKCIA 420 — Vzdelávanie / Аудіо-скрипт
 Інструкція: пам'ятай — jednotka = найкраща оцінка!
 
 [SLOW]
-Škôlka. Základná škola. Stredná škola. Gymnázium. Maturita.
-Učebný odbor. Známka. Prepadnúť. Doučovanie.
-Celoživotné vzdelávanie. Kurz. Školenie.
-Riaditeľ. Učiteľ. Vysvedčenie.
+škôlka
+základná škola
+stredná škola, gymnázium
+maturita
+učebný odbor
+známka
+prepadnúť
+doučovanie
+celoživotné vzdelávanie
+kurz, školenie
+riaditeľ, učiteľ
+vysvedčenie
 
 [NORMAL]
 — Syn končí základnú školu. Gymnázium alebo odborná?

@@ -2,18 +2,18 @@ LEKCIA 205 — U lekára / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-lekár. lekárka.
-bolí ma hlava. [пауза] bolí ma hlava.
-horúčka. kašeľ.
-nádcha. chrípka.
-recept. lieky.
-objednať sa. [пауза] objednať sa.
-čakáreň. [пауза] čakáreň.
-vyšetrenie. [пауза] vyšetrenie.
-pohotovosť. [пауза] pohotovosť.
-poisťovňa. [пауза] poisťovňa.
-bolesť. [пауза] bolesť.
-uzdraviť sa. [пауза] uzdraviť sa.
+lekár, lekárka
+bolí ma
+horúčka, kašeľ
+nádcha, chrípka
+recept, lieky
+objednať sa
+čakáreň
+vyšetrenie
+pohotovosť
+poisťovňa
+bolesť
+uzdraviť sa
 
 [NORMAL]
 — Dobrý deň, čo vás bolí?

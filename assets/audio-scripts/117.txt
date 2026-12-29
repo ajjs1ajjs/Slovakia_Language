@@ -1,16 +1,18 @@
 LEKCIA 117 — Zoznámenie rozšírené / Аудіо-скрипт
 
 [SLOW]
-Volám sa Olena.
-Teší ma.
-Odkiaľ si?
-Som z Ukrajiny.
-Bývam v Bratislave.
-Hovorím po slovensky.
-Trochu. Dobre.
-Koľko máš rokov?
-Mám tridsať rokov.
-Dáme si kávu?
+volám sa, teší ma
+odkiaľ si, ste?
+som z Ukrajiny
+bývam v
+hovorím po
+slovensky, ukrajinsky
+trochu, dobre, zle
+koľko máš rokov?
+mám tridsať rokov
+rodina, práca
+rád, rada
+dáme si kávu?
 
 [NORMAL]
 — Ahoj! Volám sa Olena. A ty?

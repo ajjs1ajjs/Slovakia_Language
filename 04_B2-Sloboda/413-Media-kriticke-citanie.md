@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** розпізнавати маніпуляції: заголовки-клікбейти, емоційна лексика, відсутність джерел.
 
 ### 1. FOTO
-`assets/foto/413.jpg` — людина з лупою над газетою, навколо іконки соцмереж. Асоціація: `over si fakty` = лупа.
+`assets/foto/413.jpg` — людина читає газету, що закриває обличчя. Асоціація: `over si fakty` = не ховайся за одним джерелом.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | médium / médiá | ЗМІ | [ˈmɛːdɪjum] | МЄЕ-ді-юм | slow-01.mp3 |
-| titulok | заголовок | [ˈtitulɔk] | ТІ-ту-лок | slow-01.mp3 |
-| clickbait | клікбейт | [ˈklikbɛjt] | КЛІК-бейт | slow-01.mp3 |
-| manipulácia | маніпуляція | [ˈmanipulaːtsɪja] | МА-ні-пу-лаа-ці-я | slow-01.mp3 |
-| hoax | фейк | [ˈɦɔaks] | ГО-акс | slow-01.mp3 |
-| overiť fakty | перевірити факти | [ˈɔvɛric ˈfakti] | О-ве-ріть ФАК-ті | slow-02.mp3 |
-| dôveryhodný | надійний | [ˈdɔːvɛriɦɔdniː] | ДОО-ве-рі-год-ніі | slow-02.mp3 |
-| zaujatý | упереджений | [ˈzaʊ̯jatiː] | ЗАУ-я-тії | slow-02.mp3 |
-| emócie vs fakty | емоції vs факти | [ˈɛmɔːtsɪ̯ɛ] | Є-МОО-ці-є | — |
-| komentár vs správa | коментар vs новина | [ˈkɔmɛntaːr] | КО-мєн-таар | — |
-| šíriť | поширювати | [ˈʃiːric] | ШІІ-ріть | slow-03.mp3 |
-| vyvrátiť | спростувати | [ˈvivraːcic] | ВІВ-раа-тіть | slow-03.mp3 |
+| titulok | заголовок | [ˈtitulɔk] | ТІ-ту-лок | slow-02.mp3 |
+| clickbait | клікбейт | [ˈklikbɛjt] | КЛІК-бейт | slow-03.mp3 |
+| manipulácia | маніпуляція | [ˈmanipulaːtsɪja] | МА-ні-пу-лаа-ці-я | slow-04.mp3 |
+| hoax | фейк | [ˈɦɔaks] | ГО-акс | slow-05.mp3 |
+| overiť fakty | перевірити факти | [ˈɔvɛric ˈfakti] | О-ве-ріть ФАК-ті | slow-06.mp3 |
+| dôveryhodný | надійний | [ˈdɔːvɛriɦɔdniː] | ДОО-ве-рі-год-ніі | slow-07.mp3 |
+| zaujatý | упереджений | [ˈzaʊ̯jatiː] | ЗАУ-я-тії | slow-08.mp3 |
+| emócie vs fakty | емоції vs факти | [ˈɛmɔːtsɪ̯ɛ] | Є-МОО-ці-є | slow-09.mp3 |
+| komentár vs správa | коментар vs новина | [ˈkɔmɛntaːr] | КО-мєн-таар | slow-10.mp3 |
+| šíriť | поширювати | [ˈʃiːric] | ШІІ-ріть | slow-11.mp3 |
+| vyvrátiť | спростувати | [ˈvivraːcic] | ВІВ-раа-тіть | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: pasívum a neosobné frázy + hodnotiace prídavné mená
 Маніпуляція ховається в прикметниках: `škandalózny, neuveriteľný, šokujúci` без фактів. Нейтрально: `podľa polície, bolo oznámené`.

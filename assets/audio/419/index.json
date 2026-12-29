@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Prevencia. Liečba. Očkovanie. Imunita. Stres. Vyhorenie.",
+   "text": "prevencia",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Spánok. Strava. Pohyb. Diagnóza. Vedľajšie účinky.",
+   "text": "liečba",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Pohotovosť. Práceneschopnosť.",
+   "text": "očkovanie",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "imunita",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "stres, vyhorenie",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "spánok",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "strava",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "pohyb",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "diagnóza",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "vedľajšie účinky",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "pohotovosť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "práceneschopnosť",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

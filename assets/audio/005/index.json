@@ -1,95 +1,95 @@
 {
  "slow": [
   {
-   "text": "nula.",
+   "text": "nula",
    "file": "slow-01.mp3"
   },
   {
-   "text": "jeden.",
+   "text": "jeden, jedna, jedno",
    "file": "slow-02.mp3"
   },
   {
-   "text": "dva. dve.",
+   "text": "dva, dve",
    "file": "slow-03.mp3"
   },
   {
-   "text": "tri.",
+   "text": "tri",
    "file": "slow-04.mp3"
   },
   {
-   "text": "štyri.",
+   "text": "štyri",
    "file": "slow-05.mp3"
   },
   {
-   "text": "päť.",
+   "text": "päť",
    "file": "slow-06.mp3"
   },
   {
-   "text": "šesť.",
+   "text": "šesť",
    "file": "slow-07.mp3"
   },
   {
-   "text": "sedem.",
+   "text": "sedem",
    "file": "slow-08.mp3"
   },
   {
-   "text": "osem.",
+   "text": "osem",
    "file": "slow-09.mp3"
   },
   {
-   "text": "deväť.",
+   "text": "deväť",
    "file": "slow-10.mp3"
   },
   {
-   "text": "desať.",
+   "text": "desať",
    "file": "slow-11.mp3"
   },
   {
-   "text": "jedenásť.",
+   "text": "jedenásť",
    "file": "slow-12.mp3"
   },
   {
-   "text": "dvanásť.",
+   "text": "dvanásť",
    "file": "slow-13.mp3"
   },
   {
-   "text": "trinásť.",
+   "text": "trinásť",
    "file": "slow-14.mp3"
   },
   {
-   "text": "štrnásť.",
+   "text": "štrnásť",
    "file": "slow-15.mp3"
   },
   {
-   "text": "pätnásť.",
+   "text": "pätnásť",
    "file": "slow-16.mp3"
   },
   {
-   "text": "šestnásť.",
+   "text": "šestnásť",
    "file": "slow-17.mp3"
   },
   {
-   "text": "sedemnásť.",
+   "text": "sedemnásť",
    "file": "slow-18.mp3"
   },
   {
-   "text": "osemnásť.",
+   "text": "osemnásť",
    "file": "slow-19.mp3"
   },
   {
-   "text": "devätnásť.",
+   "text": "devätnásť",
    "file": "slow-20.mp3"
   },
   {
-   "text": "dvadsať.",
+   "text": "dvadsať",
    "file": "slow-21.mp3"
   },
   {
-   "text": "Počítame spolu: nula, jeden, dva, tri, štyri, päť, šesť, sedem, osem, deväť, desať.",
+   "text": "Moje meno je",
    "file": "slow-22.mp3"
   },
   {
-   "text": "Moje meno je Olena. Hláskujem: O-L-E-N-A.",
+   "text": "Hláskujem: O-L-E-N-A",
    "file": "slow-23.mp3"
   },
   {
@@ -97,7 +97,7 @@
    "file": "slow-24.mp3"
   },
   {
-   "text": "Päť eur. Sedem eur. Dvanásť eur.",
+   "text": "Telefónne číslo",
    "file": "slow-25.mp3"
   }
  ],

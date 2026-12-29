@@ -1,14 +1,18 @@
 LEKCIA 114 — V obchode / Аудіо-скрипт
 
 [SLOW]
-Predavač. Zákazník.
-Veľkosť. Farba.
-Môžem si vyskúšať?
-Kabínka. Zrkadlo.
-Je mi malé.
-Beriem si ho.
-Koľko stojí?
-Platím kartou.
+predavač, zákazník
+veľkosť, farba
+môžem si vyskúšať?
+kabínka, zrkadlo
+je mi malé, veľké
+koľko stojí?, zľava
+beriem, neberiem
+taška, bloček, pokladňa
+platiť kartou, hotovosť
+otvorené do
+iná farba, iná veľkosť
+máte ?, nemáte ?
 
 [NORMAL]
 — Dobrý deň! Hľadám sveter.

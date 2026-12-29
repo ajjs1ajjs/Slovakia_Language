@@ -2,11 +2,18 @@ LEKCIA 323 — Dovolenka: plánovanie / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-dovolenka. [пауза] dovolenka.
-zájazd. [пауза] zájazd.
-rezervácia. [пауза] rezervácia.
-V lete pôjdeme k moru.
-Zarezervujem hotel s polpenziou.
+dovolenka
+zájazd
+rezervácia
+polpenzia, plná penzia
+more, hory
+cestovná kancelária
+poistenie na cesty
+odlet, prílet
+ubytovanie s raňajkami
+stornať
+voľné miesto
+sezóna
 
 [NORMAL]
 — Kde strávime dovolenku toto leto?

@@ -1,28 +1,52 @@
 {
  "slow": [
   {
-   "text": "predmet.",
+   "text": "predmet",
    "file": "slow-01.mp3"
   },
   {
-   "text": "príloha.",
+   "text": "príloha",
    "file": "slow-02.mp3"
   },
   {
-   "text": "vážená pani.",
+   "text": "vážený pán, vážená pani",
    "file": "slow-03.mp3"
   },
   {
-   "text": "s pozdravom.",
+   "text": "s pozdravom",
    "file": "slow-04.mp3"
   },
   {
-   "text": "V prílohe posielam návrh.",
+   "text": "prosím o potvrdenie",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Prosím o odpoveď do piatka.",
+   "text": "v prílohe posielam",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "urgentné",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "odpoveď",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "preposlať",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "kópia",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "dohodnúť si stretnutie",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "teším sa na spoluprácu",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

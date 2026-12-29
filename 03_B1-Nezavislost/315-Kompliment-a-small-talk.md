@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Почати і підтримати small talk, зробити комплімент природно.
 
 ### 1. FOTO
-`assets/foto/315.jpg` — двоє колег з кавою біля вікна, усмішки. Асоціація: невимушена розмова.
+`assets/foto/315.jpg` — руки бариста подають чашку капучино. Асоціація: коротка розмова за кавою.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| kompliment | комплімент | [ˈkomplimɛnt] | ко́мплімент | slow-01.mp3 |
-| pochvala | похвала | [ˈpoxvala] | по́хвала | — |
-| pristane ti to | тобі личить | [ˈpristanɛ ci to] | прі́стане ці то | — |
-| výborne vyzeráš | чудово виглядаєш | [ˈviːbɔrnɛ ˈvizɛraːʃ] | ві́борне ві́зераш | slow-05.mp3 |
-| mimochodom | до речі | [ˈmimɔxodom] | мі́моходом | slow-02.mp3 |
-| ako sa máš? | як справи? | [ˈako sa maːʃ] | а́ко са маш | — |
-| čo nového? | що нового? | [tʃo ˈnovɛːɦo] | чо но́вего | dialog-03.mp3 |
-| to ma teší | це мене тішить | [to ma ˈtɛʃiː] | то ма те́ші | — |
-| naozaj? | справді? | [ˈnaozaj] | на́озай | slow-03.mp3 |
-| to je milé | це мило | [to jɛ ˈmilɛː] | то є мі́ле | dialog-02.mp3 |
-| zdvorilosť | ввічливість | [ˈzdvorilosc] | здво́рілость | — |
-| úsmev | усмішка | [ˈuːsmɛf] | у́смев | — |
+| kompliment | комплімент | [ˈkomplimɛnt] | КО-мплі-мент | slow-01.mp3 |
+| pochvala | похвала | [ˈpoxvala] | ПО-хва-ла | slow-02.mp3 |
+| pristane ti to | тобі личить | [ˈpristanɛ ci to] | ПРІ-ста-не ці то | slow-03.mp3 |
+| výborne vyzeráš | чудово виглядаєш | [ˈviːbɔrnɛ ˈvizɛraːʃ] | ВІ-бо-рне ВІ-зе-раш | slow-04.mp3 |
+| mimochodom | до речі | [ˈmimɔxodom] | МІ-мо-хо-дом | slow-05.mp3 |
+| ako sa máš? | як справи? | [ˈako sa maːʃ] | А-ко са маш | slow-06.mp3 |
+| čo nového? | що нового? | [tʃo ˈnovɛːɦo] | чо НО-ве-го | slow-07.mp3 |
+| to ma teší | це мене тішить | [to ma ˈtɛʃiː] | то ма ТЕ-ші | slow-08.mp3 |
+| naozaj? | справді? | [ˈnaozaj] | НА-о-зай | slow-09.mp3 |
+| to je milé | це мило | [to jɛ ˈmilɛː] | то є МІ-ле | slow-10.mp3 |
+| zdvorilosť | ввічливість | [ˈzdvorilosc] | ЗДВО-рі-лость | slow-11.mp3 |
+| úsmev | усмішка | [ˈuːsmɛf] | У-смев | slow-12.mp3 |
 
 ### 3. GRAMATIKA: datív + «pristať / svedčať» (komu to pristane)
 Правило: **pristať komu** (datív) — личити комусь.

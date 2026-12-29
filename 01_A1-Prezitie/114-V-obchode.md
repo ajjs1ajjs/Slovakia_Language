@@ -2,7 +2,7 @@
 **Úroveň:** A1 | **Cieľ:** купити одяг/продукти, спитати розмір, заплатити.
 
 ### 1. FOTO
-`assets/foto/114.jpg` — predavač подає tričko, покупець міряє, pokladňa.
+`assets/foto/114.jpg` — чорно-біле фото: інтер’єр старого магазину одягу. Асоціація: `obchod` = вішаки, полиці, примірка.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
@@ -12,13 +12,13 @@
 | môžem si vyskúšať? | можна приміряти? | [ˈmɔːʒɛm si ˈvisttierː] | МОО-жем сі ВИ-скуу-шать? | slow-03.mp3 |
 | kabínka / zrkadlo | примірочна / дзеркало | [ˈkabiːŋka] / [ˈzr̩kadlɔ] | КА-біін-ка / ЗР-кад-ло | slow-04.mp3 |
 | je mi malé / veľké | мені мале / велике | [jɛ mi ˈmalɛː] / [jɛ mi ˈvɛʎkɛː] | є мі МА-лє / є мі ВЄ-ль-кє | slow-05.mp3 |
-| koľko stojí? / zľava | скільки коштує? / знижка | [ˈkɔʎkɔ ˈstɔjiː] / [ˈzʎava] | КО-ль-ко СТО-ї? / ЗЛЯ-ва | slow-07.mp3 |
-| beriem / neberiem | беру / не беру | [ˈbɛrɪɛm] / [ˈnɛbɛrɪɛm] | БЕ-ріем / НЕ-бе-ріем | — |
-| taška / bloček / pokladňa | пакет / чек / каса | [ˈtaʃka] / [ˈblɔt͡ʃɛk] / [ˈpɔkladɲa] | ТАШ-ка / БЛО-чек / ПО-клад-ня | — |
-| platiť kartou / hotovosť | платити карткою / готівка | [ˈplacic ˈkartɔu̯] / [ˈɦɔtɔvɔsc] | ПЛА-тіць КАР-тоу / ГО-то-вость | — |
-| otvorené do... | відчинено до... | [ˈɔtvɔrɛnɛː dɔ] | ОТ-во-ре-нє до | — |
-| iná farba / iná veľkosť | інший колір / розмір | [ˈinaː ˈfarba] | І-наа ФАР-ба | — |
-| máte...? / nemáte...? | маєте...? | [ˈmaːtɛ] / [ˈnɛmaːtɛ] | МАА-те / НЕ-маа-те | — |
+| koľko stojí? / zľava | скільки коштує? / знижка | [ˈkɔʎkɔ ˈstɔjiː] / [ˈzʎava] | КО-ль-ко СТО-ї? / ЗЛЯ-ва | slow-06.mp3 |
+| beriem / neberiem | беру / не беру | [ˈbɛrɪɛm] / [ˈnɛbɛrɪɛm] | БЕ-ріем / НЕ-бе-ріем | slow-07.mp3 |
+| taška / bloček / pokladňa | пакет / чек / каса | [ˈtaʃka] / [ˈblɔt͡ʃɛk] / [ˈpɔkladɲa] | ТАШ-ка / БЛО-чек / ПО-клад-ня | slow-08.mp3 |
+| platiť kartou / hotovosť | платити карткою / готівка | [ˈplacic ˈkartɔu̯] / [ˈɦɔtɔvɔsc] | ПЛА-тіць КАР-тоу / ГО-то-вость | slow-09.mp3 |
+| otvorené do... | відчинено до... | [ˈɔtvɔrɛnɛː dɔ] | ОТ-во-ре-нє до | slow-10.mp3 |
+| iná farba / iná veľkosť | інший колір / розмір | [ˈinaː ˈfarba] | І-наа ФАР-ба | slow-11.mp3 |
+| máte...? / nemáte...? | маєте...? | [ˈmaːtɛ] / [ˈnɛmaːtɛ] | МАА-те / НЕ-маа-те | slow-12.mp3 |
 
 ### 3. GRAMATIKA: **akuzatív — čo si prosím?**
 Mám/Prosím + akuzatív: tričko → tričko, tašku (ž.), sveter (m.). Beriem si + akuzatív: Beriem si tričko.

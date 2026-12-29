@@ -2,18 +2,18 @@ LEKCIA 202 — Voľný čas a hobby / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-voľný čas. [пауза] voľný čas.
-hobby. záľuba.
-čítať. [пауза] čítať.
-športovať. [пауза] športovať.
-bicykel. [пауза] bicykel.
-prechádzka. [пауза] prechádzka.
-kino. divadlo.
-stretnúť sa. [пауза] stretnúť sa.
-baviť sa. [пауза] baviť sa.
-hudba. [пауза] hudba.
-variť. [пауза] variť.
-cez víkend. [пауза] cez víkend.
+voľný čas
+hobby, záľuba
+čítať
+športovať
+bicykel
+prechádzka
+kino, divadlo
+stretnúť sa
+baviť sa
+hudba
+variť
+cez víkend
 
 [NORMAL]
 — Čo robíš cez víkend?

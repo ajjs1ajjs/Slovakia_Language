@@ -1,24 +1,52 @@
 {
  "slow": [
   {
-   "text": "kompliment.",
+   "text": "kompliment",
    "file": "slow-01.mp3"
   },
   {
-   "text": "mimochodom.",
+   "text": "pochvala",
    "file": "slow-02.mp3"
   },
   {
-   "text": "naozaj?",
+   "text": "pristane ti to",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Tá farba ti pristane.",
+   "text": "výborne vyzeráš",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Výborne vyzeráš!",
+   "text": "mimochodom",
    "file": "slow-05.mp3"
+  },
+  {
+   "text": "ako sa máš?",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "čo nového?",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "to ma teší",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "naozaj?",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "to je milé",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "zdvorilosť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "úsmev",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

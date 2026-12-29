@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** виголосити 2-хвилинний prejav: oslovenie–myšlienka–príbeh–výzva.
 
 ### 1. FOTO
-`assets/foto/427.jpg` — спікер на сцені з мікрофоном, таймер 2:00 на екрані. Асоціація: `prejav` = 120 sekúnd pozornosti.
+`assets/foto/427.jpg` — учасники свята в костюмах метеликів позують на пресконференції. Асоціація: `prejav` = не бійся бути помітним.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | prejav | виступ, промова | [ˈprɛjav] | ПРЄ-яв | slow-01.mp3 |
-| oslovenie | звернення | [ˈɔslɔvɛɲɪɛ] | ОС-ло-вє-нє | slow-01.mp3 |
-| myšlienka | думка, ідея | [ˈmiʃlɪ̯ɛnka] | МІШ-лєн-ка | slow-01.mp3 |
-| príbeh | історія | [ˈpriːbɛɦ] | ПРІІ-бег | slow-01.mp3 |
-| výzva | заклик | [ˈviːzva] | ВІІЗ-ва | slow-01.mp3 |
-| vážené dámy a páni | шановні пані та панове | [ˈvaːʒɛnɛː ˈdaːmi] | ВАА-же-нєє ДАА-мі | slow-02.mp3 |
-| dovoľte mi | дозвольте мені | [ˈdɔvɔʎtɛ mi] | ДО-вол-тє мі | slow-02.mp3 |
-| predstavte si | уявіть собі | [ˈprɛtstaftɛ si] | ПРЄД-став-тє сі | slow-02.mp3 |
-| tréma | хвилювання сцени | [ˈtrɛːma] | ТРЄЄ-ма | slow-03.mp3 |
-| očný kontakt | зоровий контакт | [ˈɔʧniː ˈkɔntakt] | ОЧ-нії КОН-такт | slow-03.mp3 |
-| spomaliť / zrýchliť | сповільнити / прискорити | [ˈspɔmaliɟ] | СПО-ма-літь | slow-03.mp3 |
-| potlesk | оплески | [ˈpɔtlɛsk] | ПО-тлєск | slow-03.mp3 |
+| oslovenie | звернення | [ˈɔslɔvɛɲɪɛ] | ОС-ло-вє-нє | slow-02.mp3 |
+| myšlienka | думка, ідея | [ˈmiʃlɪ̯ɛnka] | МІШ-лєн-ка | slow-03.mp3 |
+| príbeh | історія | [ˈpriːbɛɦ] | ПРІІ-бег | slow-04.mp3 |
+| výzva | заклик | [ˈviːzva] | ВІІЗ-ва | slow-05.mp3 |
+| vážené dámy a páni | шановні пані та панове | [ˈvaːʒɛnɛː ˈdaːmi] | ВАА-же-нєє ДАА-мі | slow-06.mp3 |
+| dovoľte mi | дозвольте мені | [ˈdɔvɔʎtɛ mi] | ДО-вол-тє мі | slow-07.mp3 |
+| predstavte si | уявіть собі | [ˈprɛtstaftɛ si] | ПРЄД-став-тє сі | slow-08.mp3 |
+| tréma | хвилювання сцени | [ˈtrɛːma] | ТРЄЄ-ма | slow-09.mp3 |
+| očný kontakt | зоровий контакт | [ˈɔʧniː ˈkɔntakt] | ОЧ-нії КОН-такт | slow-10.mp3 |
+| spomaliť / zrýchliť | сповільнити / прискорити | [ˈspɔmalic] / [ˈzriːxlic] | СПО-ма-літь | slow-11.mp3 |
+| potlesk | оплески | [ˈpɔtlɛsk] | ПО-тлєск | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: rečnícke prostriedky (oslovenie + rečnícka otázka + imperatív)
 | Засіб | Приклад |

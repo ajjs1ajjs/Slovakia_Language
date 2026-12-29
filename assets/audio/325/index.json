@@ -1,24 +1,52 @@
 {
  "slow": [
   {
-   "text": "pohovor.",
+   "text": "pohovor",
    "file": "slow-01.mp3"
   },
   {
-   "text": "prax.",
+   "text": "životopis",
    "file": "slow-02.mp3"
   },
   {
-   "text": "vzdelanie.",
+   "text": "prax",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Mám 4-ročnú prax.",
+   "text": "vzdelanie",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Môžem nastúpiť od prvého.",
+   "text": "silná stránka",
    "file": "slow-05.mp3"
+  },
+  {
+   "text": "slabá stránka",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "nástup",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "platové očakávania",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "pracovná doba",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "home office",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "uchádzač",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "prijať, odmietnuť",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

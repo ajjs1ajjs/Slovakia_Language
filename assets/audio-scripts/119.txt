@@ -1,14 +1,18 @@
 LEKCIA 119 — Opakovanie A1 / Аудіо-скрипт
 
 [SLOW]
-Som. Si. Je. Sme. Ste. Sú.
-Mám. Máš. Má.
-Bývam. Cestujem. Pracujem.
-Môj. Moja. Tvoj. Tvoja.
-Prosím si kávu.
-Nie je ďaleko.
-Nemám čas.
-Páči sa mi mesto.
+byť: som, si, je
+mať: mám, máš, má
+bývať, cestovať, pracovať
+môj, tvoj, moja, tvoja
+kde?, kam?, koľko?
+nie, nie je, nemám
+prosím si, ďakujem
+chcem, môžem
+jeden, dva, päť, desať
+dnes, zajtra, včera
+páči sa mi, mám rád
+dovidenia, teší ma
 
 [NORMAL]
 — Ahoj! Kde bývaš?

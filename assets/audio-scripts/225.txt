@@ -2,18 +2,18 @@ LEKCIA 225 — Test A2 / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-vybrať si odpoveď. [пауза] vybrať si odpoveď.
-doplniť. [пауза] doplniť.
-preložiť. [пауза] preložiť.
-správna odpoveď. [пауза] správna odpoveď.
-bod. [пауза] bod.
-úspešný. [пауза] úspešný.
-minulý čas. [пауза] minulý čas.
-budúci čas. [пауза] budúci čas.
-pád. [пауза] pád.
-stupňovanie. [пауза] stupňovanie.
-zvratné sloveso. [пауза] zvratné sloveso.
-gratulujem! [пауза] gratulujem!
+vybrať si
+doplniť
+preložiť
+správna odpoveď
+bod
+úspešný
+minulý čas
+budúci čas
+pád
+stupňovanie
+zvratné sloveso
+gratulujem!
 
 [NORMAL - діалог для розуміння]
 — Aký bol test?

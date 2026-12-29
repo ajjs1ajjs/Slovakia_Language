@@ -2,18 +2,18 @@ LEKCIA 216 — Nákup oblečenia / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-oblečenie. [пауза] oblečenie.
-košeľa. tričko.
-nohavice. [пауза] nohavice.
-šaty. [пауза] šaty.
-topánky. tenisky.
-veľkosť. [пауза] veľkosť.
-skúšobná kabínka. [пауза] skúšobná kabínka.
-vyskúšať si. [пауза] vyskúšať si.
-sedí mi. je mi malé.
-výpredaj. zľava.
-bavlna. [пауза] bavlna.
-pokladňa. [пауза] pokladňa.
+oblečenie
+košeľa, tričko
+nohavice
+šaty
+topánky, tenisky
+veľkosť
+skúšobná kabínka
+vyskúšať si
+sedí mi, je mi malé
+výpredaj, zľava
+bavlna
+pokladňa
 
 [NORMAL]
 — Dobrý deň, hľadám košeľu.

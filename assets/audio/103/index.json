@@ -1,40 +1,52 @@
 {
  "slow": [
   {
-   "text": "Obchod. Pokladňa.",
+   "text": "obchod, pokladňa",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Cena. Zľava.",
+   "text": "cena, zľava",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Euro. Cent.",
+   "text": "euro, cent",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Mlieko. Syr. Maslo.",
+   "text": "mlieko, syr, maslo",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Jablko. Zemiaky.",
+   "text": "jablko, zemiaky",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Lacný. Drahý.",
+   "text": "lacný, drahý",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Koľko stojí?",
+   "text": "koľko?, koľko stojí?",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Jeden. Dva. Tri. Päť. Desať. Dvadsať. Sto.",
+   "text": "kilo, liter, kus",
    "file": "slow-08.mp3"
   },
   {
-   "text": "Platím kartou.",
+   "text": "taška, bloček",
    "file": "slow-09.mp3"
+  },
+  {
+   "text": "otvorené, zatvorené",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "platiť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "prosím, ďakujem",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

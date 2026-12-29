@@ -1,36 +1,52 @@
 {
  "slow": [
   {
-   "text": "Byt. Dom.",
+   "text": "byt, dom",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Izba. Kuchyňa. Kúpeľňa.",
+   "text": "izba, kuchyňa, kúpeľňa",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Posteľ. Stôl. Stolička.",
+   "text": "posteľ, stôl, stolička",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Skriňa. Okno. Dvere.",
+   "text": "skriňa, okno, dvere",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Bývam. Bývaš. Bývajú.",
+   "text": "bývať, hľadať",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Hľadám byt.",
+   "text": "prenájom, adresa",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Kde bývaš?",
+   "text": "kde?, tu, tam",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Môj byt je malý.",
+   "text": "veľký, malý, svetlý",
    "file": "slow-08.mp3"
+  },
+  {
+   "text": "poschodie, výťah",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "kľúč, nájom",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "môj byt je",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "blízko, ďaleko",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

@@ -2,8 +2,18 @@ LEKCIA 402 — Prezentácie v práci / Аудіо-скрипт (TTS або ди�
 Інструкція: записати ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-Prezentácia. Úvod. Jadro. Záver. Snímka. Graf.
-Prejsť k. Zhrnúť. Otázky a odpovede. Publikum. Plynulo. Presvedčivo.
+prezentácia
+úvod
+jadro
+záver
+snímka, slajd
+graf
+prejsť k
+zhrnúť
+otázky a odpovede
+publikum
+plynulo
+presvedčivo
 
 [NORMAL - úvod prezentácie]
 Dobrý deň, volám sa Olena Kovalenko a dnes vám predstavím výsledky nášho projektu.

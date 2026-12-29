@@ -2,12 +2,18 @@ LEKCIA 319 — Knihy a čítanie / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-román. [пауза] román.
-autor. [пауза] autor.
-kapitola. [пауза] kapitola.
-napínavý. [пауза] napínavý.
-Čítam knihu, ktorá je napínavá.
-Odporúčam ti ju.
+román
+detektívka
+autor, autorka
+hlavná postava
+dej
+kapitola
+knižnica
+požičať si
+vrátiť
+napínavý
+dočítať
+odporúčanie
 
 [NORMAL]
 — Čo práve čítaš?

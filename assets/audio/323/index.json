@@ -1,24 +1,52 @@
 {
  "slow": [
   {
-   "text": "dovolenka.",
+   "text": "dovolenka",
    "file": "slow-01.mp3"
   },
   {
-   "text": "zájazd.",
+   "text": "zájazd",
    "file": "slow-02.mp3"
   },
   {
-   "text": "rezervácia.",
+   "text": "rezervácia",
    "file": "slow-03.mp3"
   },
   {
-   "text": "V lete pôjdeme k moru.",
+   "text": "polpenzia, plná penzia",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Zarezervujem hotel s polpenziou.",
+   "text": "more, hory",
    "file": "slow-05.mp3"
+  },
+  {
+   "text": "cestovná kancelária",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "poistenie na cesty",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "odlet, prílet",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "ubytovanie s raňajkami",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "stornať",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "voľné miesto",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "sezóna",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

@@ -2,10 +2,18 @@ LEKCIA 326 — Telefonát: formálny / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-odkaz. [пауза] odkaz.
-vydržte chvíľu. [пауза] vydržte chvíľu.
-Linka je obsadená.
-Mohli by ste ma spojiť?
+volať
+spojiť
+linka je obsadená
+vydržte chvíľu
+odkaz
+dovolať sa
+číslo klapky
+ozvem sa
+nepočuť sa dobre
+zopakovať
+počkajte na linke
+spätné volanie
 
 [NORMAL]
 — Tu Olena Kovalenko. Mohla by som hovoriť s pánom Novákom?

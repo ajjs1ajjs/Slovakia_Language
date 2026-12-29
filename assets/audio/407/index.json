@@ -1,20 +1,52 @@
 {
  "slow": [
   {
-   "text": "Mať dlhé prsty. Mať oči všade. Pustiť si hubu na špacír.",
+   "text": "mať dlhé prsty",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Držať jazyk za zubami. Mať srdce na jazyku. Brať na ľahkú váhu.",
+   "text": "mať oči všade",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Hodiť za hlavu. Mať v malíčku. Stáť nohami na zemi.",
+   "text": "pustiť si hubu na špacír",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Sedieť na dvoch stoličkách. Otvoriť oči. Z ruky do ruky.",
+   "text": "držať jazyk za zubami",
    "file": "slow-04.mp3"
+  },
+  {
+   "text": "mať srdce na jazyku",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "brať niečo na ľahkú váhu",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "hodiť niečo za hlavu",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "mať niečo v malíčku",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "stáť nohami na zemi",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "sedieť na dvoch stoličkách",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "otvoriť niekomu oči",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "ísť z ruky do ruky",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

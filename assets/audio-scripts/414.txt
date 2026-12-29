@@ -2,9 +2,18 @@ LEKCIA 414 — Kultúra a umenie / Аудіо-скрипт
 Інструкція: емоційна оцінка — тон вище на прикметниках.
 
 [SLOW]
-Výstava. Predstavenie. Umelec. Umelkyňa. Dielo. Dojem.
-Pôsobivý. Divadlo. Koncert. Vstupenka. Recenzia.
-Nadchnúť. Sklamať.
+výstava
+predstavenie
+umelec, umelkyňa
+dielo
+dojem
+pôsobivý
+divadlo
+koncert
+vstupenka
+recenzia
+nadchnúť
+sklamať
 
 [NORMAL]
 — Tak čo, aký si mala dojem?

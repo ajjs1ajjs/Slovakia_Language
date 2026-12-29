@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** відправити лист/посилку, заповнити адресу, відстежити.
 
 ### 1. FOTO
-`assets/foto/208.jpg` — поштомат для видачі посилок. Асоціація: `balík` = коробка + адреса.
+`assets/foto/208.jpg` — поштомат для видачі посилок. Асоціація: `balík` = коробка + код.
 Джерело: Wikimedia Commons, CC BY-SA 4.0 (Philafrenzy) — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)
@@ -19,7 +19,7 @@
 | dobierka | післяплата | [ˈdɔbɪɛrka] | ДО-біер-ка | slow-09.mp3 |
 | podacie číslo | трек-номер | [ˈpɔdatsɪɛ ˈtʃiːslɔ] | ПО-да-ціе ЧІІ-с-ло | slow-10.mp3 |
 | doručiť | доставити | [ˈdɔrutʃic] | ДО-ру-чіць | slow-11.mp3 |
-| PSČ (smerové číslo) | поштовий індекс | [pɛ ɛs tʃɛ] | пе ес че | slow-12.mp3 |
+| PSČ (smerové číslo) | поштовий індекс | [pɛ ɛs tʃɛ] | ПЕ ЕС ЧЕ | slow-12.mp3 |
 
 ### 3. GRAMATIKA: inštrumentál úvod — s kým? s čím? (s + 7. pád)
 | Nominatív | Inštrumentál (s...) |

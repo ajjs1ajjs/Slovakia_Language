@@ -1,44 +1,52 @@
 {
  "slow": [
   {
-   "text": "Rodina.",
+   "text": "rodina",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Mama. Otec.",
+   "text": "mama, otec",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Brat. Sestra.",
+   "text": "brat, sestra",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Manžel. Manželka.",
+   "text": "manžel, manželka",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Syn. Dcéra.",
+   "text": "syn, dcéra",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Dieťa. Deti.",
+   "text": "dieťa, deti",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Starý otec. Stará mama.",
+   "text": "starý otec, stará mama",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Môj. Moja.",
+   "text": "môj, moja",
    "file": "slow-08.mp3"
   },
   {
-   "text": "To je môj brat.",
+   "text": "to je",
    "file": "slow-09.mp3"
   },
   {
-   "text": "Ona je moja sestra.",
+   "text": "veľký, malý",
    "file": "slow-10.mp3"
+  },
+  {
+   "text": "máme, nemáme",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "spolu",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

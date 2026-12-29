@@ -1,28 +1,52 @@
 {
  "slow": [
   {
-   "text": "sťažnosť.",
+   "text": "sťažnosť",
    "file": "slow-01.mp3"
   },
   {
-   "text": "reklamácia.",
+   "text": "reklamácia",
    "file": "slow-02.mp3"
   },
   {
-   "text": "pokazený.",
+   "text": "pokazený",
    "file": "slow-03.mp3"
   },
   {
-   "text": "záruka.",
+   "text": "záruka",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Žiadam výmenu.",
+   "text": "bloček, pokladničný doklad",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Tu je doklad.",
+   "text": "vrátenie peňazí",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "výmena",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "chyba",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "nespokojný",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "žiadať",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "ospravedlnenie",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "lehota na vybavenie",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

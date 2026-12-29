@@ -2,7 +2,7 @@
 **Úroveň:** A1 | **Cieľ:** презентувати своє місто: що де є, що люблю/не люблю.
 
 ### 1. FOTO
-`assets/foto/118.jpg` — панорама Братислави: hrad, Dunaj, Staré Mesto.
+`assets/foto/118.jpg` — Братиславський град над Дунаєм. Асоціація: `moje mesto` = hrad + Dunaj.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
@@ -10,15 +10,15 @@
 | moje mesto / dedina | моє місто / село | [ˈmɔjɛ ˈmɛstɔ] / [ˈɟɛɟina] | МО-є МЕ-сто / ДЄ-дзі-на | slow-01.mp3 |
 | hrad / rieka / most | замок / річка / міст | [ɦrat] / [ˈrɪɛka] / [mɔst] | град / РІЕ-ка / мост | slow-02.mp3 |
 | park / divadlo / múzeum | парк / театр / музей | [park] / [ˈɟivadlɔ] / [ˈmuːzɛum] | парк / ДЗІ-вад-ло / МУУ-зе-ум | slow-03.mp3 |
-| páči sa mi / nepáči | мені подобається / не подобається | [ˈpaːt͡ʃi sa mi] / [ˈnɛpaːt͡ʃi] | ПАА-чі са мі / НЕ-паа-чі | — |
-| mám rád / nemám rád | люблю / не люблю | [maːm raːt] / [ˈnɛmaːm raːt] | маам раад / НЕ-маам раад | — |
-| krásny / starý / nový | гарний / старий / новий | [ˈkraːsniː] / [ˈstariː] / [ˈnɔviː] | КРАА-сні / СТА-рі / НО-ві | — |
-| je tu... / nie je tu... | тут є... / тут немає... | [jɛ tu] / [ˈɲɪɛ jɛ tu] | є ту / НІЕ є ту | — |
-| blízko centra | близько центру | [ˈbliːskɔ ˈt͡sɛntra] | БЛІІ-ско ЦЕ-нтра | dialog-06.mp3 |
-| ľudia / život | люди / життя | [ˈʎuɟɪa] / [ˈʒivɔt] | ЛЮ-дзя / ЖІ-вот | — |
-| tichý / hlučný | тихий / галасливий | [ˈtixiː] / [ˈɦlut͡ʃniː] | ТІ-хі / ГЛУЧ-ні | — |
-| bývam tu rok | живу тут рік | [ˈbiːvam tu rɔk] | БІІ-вам ту рок | — |
-| vitajte! | ласкаво просимо! | [ˈvitajtɛ] | ВІ-тай-те | slow-09.mp3 |
+| páči sa mi / nepáči | мені подобається / не подобається | [ˈpaːt͡ʃi sa mi] / [ˈnɛpaːt͡ʃi] | ПАА-чі са мі / НЕ-паа-чі | slow-04.mp3 |
+| mám rád / nemám rád | люблю / не люблю | [maːm raːt] / [ˈnɛmaːm raːt] | маам раад / НЕ-маам раад | slow-05.mp3 |
+| krásny / starý / nový | гарний / старий / новий | [ˈkraːsniː] / [ˈstariː] / [ˈnɔviː] | КРАА-сні / СТА-рі / НО-ві | slow-06.mp3 |
+| je tu... / nie je tu... | тут є... / тут немає... | [jɛ tu] / [ˈɲɪɛ jɛ tu] | є ту / НІЕ є ту | slow-07.mp3 |
+| blízko centra | близько центру | [ˈbliːskɔ ˈt͡sɛntra] | БЛІІ-ско ЦЕ-нтра | slow-08.mp3 |
+| ľudia / život | люди / життя | [ˈʎuɟɪa] / [ˈʒivɔt] | ЛЮ-дзя / ЖІ-вот | slow-09.mp3 |
+| tichý / hlučný | тихий / галасливий | [ˈtixiː] / [ˈɦlut͡ʃniː] | ТІ-хі / ГЛУЧ-ні | slow-10.mp3 |
+| bývam tu rok | живу тут рік | [ˈbiːvam tu rɔk] | БІІ-вам ту рок | slow-11.mp3 |
+| vitajte! | ласкаво просимо! | [ˈvitajtɛ] | ВІ-тай-те | slow-12.mp3 |
 
 ### 3. GRAMATIKA: **páči sa mi + mám rád** (rozdiel)
 Páči sa mi mesto. (подобається — враження). Mám rád kávu. (люблю — звичка). Negácia: Nepáči sa mi. Nemám rád.

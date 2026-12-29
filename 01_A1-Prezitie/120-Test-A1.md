@@ -2,7 +2,7 @@
 **Úroveň:** A1 | **Cieľ:** перевірити 500 слів і граматику A1 (20 питань). Pass ≥ 60%.
 
 ### 1. FOTO
-`assets/foto/120.jpg` — тестовий лист + pero + hodinky, «TEST».
+`assets/foto/120.jpg` — рука з олівцем заповнює тестовий бланк. Асоціація: `test` = спокійно, питання за питанням.
 
 ### 2. SLOVÍČKA — čo musíš vedieť (12 kontrolných)
 | SK | UA | IPA | Укр. транскрипція | Audio |
@@ -10,15 +10,15 @@
 | rodina / jedlo / mesto | родина / їжа / місто | [ˈrɔɟɪna] / [ˈjɛdlɔ] / [ˈmɛstɔ] | РО-ді-на / ЄД-ло / МЕ-сто | — |
 | koľko stojí? | скільки коштує? | [ˈkɔʎkɔ ˈstɔjiː] | КО-ль-ко СТО-ї? | — |
 | prosím si / ďakujem | прошу / дякую | [ˈprosiːm si] / [ˈɟakujɛm] | ПРО-сім сі / ДЯ-ку-єм | — |
-| kde? / kam? / kedy? | де? / куди? / коли? | [gɟɛ] / [kam] / [ˈkɛdi] | ґдє / кам / КЕ-ді | — |
+| kde? / kam? / kedy? | де? / куди? / коли? | [gdɛ] / [kam] / [ˈkɛdi] | ґдє / кам / КЕ-ді | — |
 | som / mám / bývam | я є / маю / живу | [sɔm] / [maːm] / [ˈbiːvam] | сом / маам / БІІ-вам | — |
-| môj / tvoj | мій / твій | [mu̯ɔːj] / [tvɔj] | муой / твой | — |
+| môj / tvoj | мій / твій | [mu̯ɔːj] / [tvɔj] | МУОЙ / ТВОЙ | — |
 | nie / nie je / nemám | ні / немає / не маю | [nɪɛ] / [ˈɲɪɛ jɛ] / [ˈnɛmaːm] | ніе / НІЕ є / НЕ-маам | — |
 | jeden–desať | один–десять | — | — | — |
 | dnes / zajtra | сьогодні / завтра | [dnɛs] / [ˈzajtra] | днес / ЗАЙ-тра | — |
 | chcem / môžem | хочу / можу | [xt͡sɛm] / [ˈmu̯oʒɛm] | хцем / МУО-жем | — |
 | bolí ma... | болить мене... | [ˈbɔliː ma] | БО-лі ма | — |
-| dovidenia! | до побачення! | [dɔˈviɟɛɲa] | ДО-ві-дє-ня | — |
+| dovidenia! | до побачення! | [ˈdɔviɟɛɲa] | ДО-ві-дє-ня | — |
 
 ### 3. GRAMATIKA: čo testujeme
 Byť, mať, -ať/-ovať/-iť, môj/tvoj, Nom→Acc (kávu, polievku), číslovky 0–100, negácia nie/nie je/nemám/neviem, kde/kam, prosím si, chcem/môžem.
@@ -27,7 +27,7 @@ Byť, mať, -ať/-ovať/-iť, môj/tvoj, Nom→Acc (kávu, polievku), číslovky
 Prečítaj a odpovedz: — Prosím, kde je stanica? — Rovno a doprava. / — Prosím si kávu. — Nech sa páči. (Слухай і реагуй — усно.)
 
 ### 5. VÝSLOVNOSŤ — inštrukcia
-Без аудіо: прочитай вголос 5 слів з довготами (ďakujem, koľko, môj, dobré, prosím). Наголос на 1-й склад.
+Без аудіо: прочитай вголос 5 слів з довгими голосними та ô (dobrý, káva, mám, bývam, môj). Наголос на 1-й склад.
 
 ### 6. CVIČENIA — TEST (20 otázok, každá 1 bod)
 1. Ja ___ z Ukrajiny. (som / si / je)
@@ -43,11 +43,11 @@ Prečítaj a odpovedz: — Prosím, kde je stanica? — Rovno a doprava. / — P
 11. Prosím si ___ (kávu / káva / kávy)
 12. Prosím si ___ (polievku / polievka / polievky)
 13. Napíš číslom: dvadsať + päť = ___
-14. Koľko stojí syr? — ___ eur osem. (kilo / kilo stojí / spolu)
+14. Koľko stojí syr? — ___ osem eur. (kilo / kilo stojí / spolu)
 15. Je ďaleko? — ___, nie je ďaleko. (Áno / Nie / Nemám)
 16. Máš čas? — ___, nemám čas. (Nie / Áno, nie / Nie je)
 17. Kam ideš? — Idem ___ poštu. (na / v / do)
-18. Kde si? — Som ___ banke. (v / na / do) — pozor: správne «v banke»
+18. Kde si? — Som ___ banke. (v / na / do)
 19. Chcem ___ izbu. (objednať / objedná / objednáme)
 20. Páči ___ Bratislava? (sa ti / sa mi / si ti)
 

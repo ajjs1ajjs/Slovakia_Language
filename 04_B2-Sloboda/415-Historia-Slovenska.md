@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** назвати ключові віхи історії Словаччини і говорити про минуле (минулі часи).
 
 ### 1. FOTO
-`assets/foto/415.jpg` — Братиславський град над Дунаєм на заході сонця. Асоціація: `dejiny` = шари часу в одному місці.
+`assets/foto/415.jpg` — пам’ятник Словацькому національному повстанню в Банській Бистриці. Асоціація: `dejiny` = шари часу в одному місці.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | dejiny | історія (наука) | [ˈdɛjini] | ДЕ-ї-ні | slow-01.mp3 |
-| Veľká Morava | Велика Моравія | [ˈvɛʎkaː ˈmɔrava] | ВЄЛІ-каа МО-ра-ва | slow-01.mp3 |
-| kráľovstvo | королівство | [ˈkraːʎɔfstvɔ] | КРАА-льов-ство | slow-01.mp3 |
-| vzniknúť | виникнути | [ˈvzniknuːɟ] | ВЗНІК-нууть | slow-01.mp3 |
-| samostatnosť | незалежність | [ˈsamɔstatnɔsɟ] | СА-мо-стат-ность | slow-01.mp3 |
-| Československo | Чехословаччина | [ˈʧɛskɔslɔvɛnskɔ] | ЧЕС-ко-сло-вєн-ско | slow-02.mp3 |
-| rozdelenie | поділ (1993) | [ˈrɔzdɛlɛɲɪɛ] | РОЗ-дє-лє-нє | slow-02.mp3 |
-| EÚ a euro | ЄС і євро (2004/2009) | [ˈɛː uː] | ЄЕ-УУ | — |
-| povstanie (SNP) | повстання (1944) | [ˈpɔfstaɲɪɛ] | ПОВ-ста-нє | — |
-| pamiatka | пам'ятка | [ˈpamɪ̯atka] | ПА-мят-ка | slow-02.mp3 |
-| vládnuť | правити | [ˈvlaːdnuːɟ] | ВЛААД-нууть | slow-03.mp3 |
-| patriť k | належати до | [ˈpatriɟ k] | ПА-тріть к | slow-03.mp3 |
+| Veľká Morava | Велика Моравія | [ˈvɛʎkaː ˈmɔrava] | ВЄЛІ-каа МО-ра-ва | slow-02.mp3 |
+| kráľovstvo | королівство | [ˈkraːʎɔfstvɔ] | КРАА-льов-ство | slow-03.mp3 |
+| vzniknúť | виникнути | [ˈvzniknuːc] | ВЗНІК-нууть | slow-04.mp3 |
+| samostatnosť | незалежність | [ˈsamɔstatnɔsc] | СА-мо-стат-ность | slow-05.mp3 |
+| Československo | Чехословаччина | [ˈʧɛskɔslɔvɛnskɔ] | ЧЕС-ко-сло-вєн-ско | slow-06.mp3 |
+| rozdelenie | поділ (1993) | [ˈrɔzdɛlɛɲɪɛ] | РОЗ-дє-лє-нє | slow-07.mp3 |
+| EÚ a euro | ЄС і євро (2004/2009) | [ˈɛː uː] | ЄЕ-УУ | slow-08.mp3 |
+| povstanie (SNP) | повстання (1944) | [ˈpɔfstaɲɪɛ] | ПОВ-ста-нє | slow-09.mp3 |
+| pamiatka | пам'ятка | [ˈpamɪ̯atka] | ПА-мят-ка | slow-10.mp3 |
+| vládnuť | правити | [ˈvlaːdnuːc] | ВЛААД-нууть | slow-11.mp3 |
+| patriť k | належати до | [ˈpatric k] | ПА-тріть к | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: rozprávanie o minulosti (préteritum + dátumy)
 Дати: `v roku 1993, 1. januára 1993, v 9. storočí`. Прийменник `v` + Loc; порядок: čas – miesto – dej.

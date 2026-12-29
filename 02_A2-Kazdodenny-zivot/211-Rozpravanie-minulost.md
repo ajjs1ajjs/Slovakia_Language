@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** утворювати минулий час: bol som, robil som, išiel som.
 
 ### 1. FOTO
-`assets/foto/211.jpg` — старий фотоальбом, спогади. Асоціація: `včera` = вже було.
+`assets/foto/211.jpg` — старий чорно-білий знімок із альбому: рівнина зі щоглою. Асоціація: `včera` = вже минуле.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)
@@ -10,12 +10,12 @@
 |---|---|---|---|---|
 | včera / predvčerom | вчора / позавчора | [ˈftʃɛra] / [ˈprɛdftʃɛrɔm] | ФЧЕ-ра / ПРЕД-фче-ром | slow-01.mp3 |
 | minulý (týždeň) | минулий (тиждень) | [ˈminuliː ˈtiːʒɟɛɲ] | МІ-ну-лі ТІ-ждєнь | slow-02.mp3 |
-| byť — bol som | бути — я був | [bɔl sɔm] | бол сом | slow-03.mp3 |
+| byť — bol som | бути — я був | [bɔl sɔm] | БОЛ СОМ | slow-03.mp3 |
 | robiť — robil som | робити — я робив | [ˈrɔbil sɔm] | РО-біл сом | slow-04.mp3 |
 | ísť — išiel som | йти — я йшов | [ˈiʃɪɛl sɔm] | І-шіел сом | slow-05.mp3 |
 | vidieť — videl som | бачити — я бачив | [ˈviɟɛl sɔm] | ВІ-дєл сом | slow-06.mp3 |
 | jesť — jedol som | їсти — я їв | [ˈjɛdɔl sɔm] | Є-дол сом | slow-07.mp3 |
-| spať — spal som | спати — я спав | [spal sɔm] | спал сом | slow-08.mp3 |
+| spať — spal som | спати — я спав | [spal sɔm] | СПАЛ СОМ | slow-08.mp3 |
 | hovoriť — hovoril som | говорити — я говорив | [ˈɦɔvɔril sɔm] | ГО-во-ріл сом | slow-09.mp3 |
 | potom / najprv | потім / спочатку | [ˈpɔtɔm] / [ˈnajpr̥f] | ПО-том / НАЙ-прф | slow-10.mp3 |
 | zrazu | раптом | [ˈzrazu] | ЗРА-зу | slow-11.mp3 |

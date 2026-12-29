@@ -1,14 +1,18 @@
 LEKCIA 109 — Telo a lekár / Аудіо-скрипт
 
 [SLOW]
-Telo. Hlava. Ruka. Noha.
-Bolí ma hlava.
-Bolí ma zub.
-Lekár. Nemocnica. Liek.
-Mám teplotu.
-Som chorý.
-Potrebujem lekára.
-Pomôžte!
+telo, hlava, ruka
+noha, oko, zub
+bolí ma
+lekár, nemocnica, liek
+teplota, chrípka, bolesť
+som chorý, som zdravý
+pomôcť, pomôžte!
+mám, nemám
+kde vás bolí?
+potrebujem lekára
+sanitka, pohotovosť
+oddych, spať
 
 [NORMAL]
 — Dobrý deň! Čo vás bolí?

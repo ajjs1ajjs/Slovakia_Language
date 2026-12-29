@@ -1,24 +1,52 @@
 {
  "slow": [
   {
-   "text": "zastávka.",
+   "text": "MHD",
    "file": "slow-01.mp3"
   },
   {
-   "text": "prestup.",
+   "text": "zastávka",
    "file": "slow-02.mp3"
   },
   {
-   "text": "lístok.",
+   "text": "prestup",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Kde je zastávka?",
+   "text": "cestovný lístok",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Označte si lístok!",
+   "text": "označiť si lístok",
    "file": "slow-05.mp3"
+  },
+  {
+   "text": "pokuta",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "meškanie",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "výluka",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "linka",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "smer",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "nástupište",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "premávka",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

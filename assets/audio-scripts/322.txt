@@ -2,11 +2,18 @@ LEKCIA 322 — Doprava v meste / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-zastávka. [пауза] zastávka.
-prestup. [пауза] prestup.
-lístok. [пауза] lístok.
-Kde je zastávka?
-Označte si lístok!
+MHD
+zastávka
+prestup
+cestovný lístok
+označiť si lístok
+pokuta
+meškanie
+výluka
+linka
+smer
+nástupište
+premávka
 
 [NORMAL]
 — Ako sa dostanem na hrad?

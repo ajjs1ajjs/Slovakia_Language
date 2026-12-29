@@ -1,44 +1,52 @@
 {
  "slow": [
   {
-   "text": "Volám sa Olena.",
+   "text": "volám sa, teší ma",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Teší ma.",
+   "text": "odkiaľ si, ste?",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Odkiaľ si?",
+   "text": "som z Ukrajiny",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Som z Ukrajiny.",
+   "text": "bývam v",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Bývam v Bratislave.",
+   "text": "hovorím po",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Hovorím po slovensky.",
+   "text": "slovensky, ukrajinsky",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Trochu. Dobre.",
+   "text": "trochu, dobre, zle",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Koľko máš rokov?",
+   "text": "koľko máš rokov?",
    "file": "slow-08.mp3"
   },
   {
-   "text": "Mám tridsať rokov.",
+   "text": "mám tridsať rokov",
    "file": "slow-09.mp3"
   },
   {
-   "text": "Dáme si kávu?",
+   "text": "rodina, práca",
    "file": "slow-10.mp3"
+  },
+  {
+   "text": "rád, rada",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "dáme si kávu?",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

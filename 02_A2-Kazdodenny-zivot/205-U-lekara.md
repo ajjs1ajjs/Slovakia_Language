@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** записатись до лікаря, описати симптоми, зрозуміти рецепт.
 
 ### 1. FOTO
-`assets/foto/205.jpg` — лікар з пацієнтом, стетоскоп. Асоціація: `bolí ma` = показати де болить.
+`assets/foto/205.jpg` — військова медикиня слухає стетоскопом хлопчика. Асоціація: `bolí ma` = показати, де болить.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)
@@ -42,7 +42,7 @@ Lokál: `u lekár-a, v nemocnic-i, v lekárn-i`. Питання: Kde? V čom?
 4. — Áno, 38. Mám aj kašeľ. [ˈaːnɔ ˈtr̥tsac ɔsɛm maːm aj ˈkaʃɛʎ] — Так, 38. І кашель.
 5. — Otvorte si ústa, prosím. [ˈɔtvɔrtɛ si ˈuːsta ˈprɔsiːm] — Відкрийте рот, будь ласка.
 6. — Je to chrípka. Napíšem vám recept. [jɛ tɔ ˈxriːpka ˈnapiːʃɛm vaːm ˈrɛtsɛpt] — Це грип. Випишу вам рецепт.
-7. — Kde kúpim lieky? [gɟɛ ˈkuːpim ˈlɪɛki] — Де куплю ліки?
+7. — Kde kúpim lieky? [gdɛ ˈkuːpim ˈlɪɛki] — Де куплю ліки?
 8. — V lekárni oproti. Oddychujte a pite čaj. [f ˈlɛkaːrɲi ˈɔprɔti ˈɔddixujtɛ a ˈpitɛ tʃaj] — В аптеці навпроти. Відпочивайте і пийте чай.
 
 ### 5. VÝSLOVNOSŤ

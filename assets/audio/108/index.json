@@ -1,32 +1,52 @@
 {
  "slow": [
   {
-   "text": "Počasie. Slnko. Dážď.",
+   "text": "počasie, slnko, dážď",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Teplo. Zima. Veterno.",
+   "text": "teplo, zima, veterno",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Kabát. Bunda. Sveter.",
+   "text": "kabát, bunda, sveter",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Je slnečno. Prší.",
+   "text": "tričko, nohavice, sukňa",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Nie je teplo.",
+   "text": "topánky, čižmy",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Mám bundu.",
+   "text": "je slnečno, prší",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Aké je počasie?",
+   "text": "nie je teplo",
    "file": "slow-07.mp3"
+  },
+  {
+   "text": "mám na sebe",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "farba: biely, čierny, modrý",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "veľkosť, číslo",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "dáždnik, šál, čiapka",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "aké je počasie?",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

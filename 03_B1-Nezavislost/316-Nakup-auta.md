@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Обговорити купівлю авто: характеристики, торг, тест-драйв.
 
 ### 1. FOTO
-`assets/foto/316.jpg` — автосалон, покупець оглядає машину з продавцем. Асоціація: купівля авто.
+`assets/foto/316.jpg` — три автомобілі перед автосалоном. Асоціація: купівля авто.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| ojazdené auto | вживане авто | [ˈojazdɛnɛː ˈauto] | о́яздене а́уто | dialog-01.mp3 |
-| najazdené kilometre | пробіг | [ˈnajazdɛnɛː ˈkilomɛtrɛ] | на́яздене кіло́метре | — |
-| spotreba | витрата (палива) | [ˈspotrɛba] | спо́треба | slow-01.mp3 |
-| technická kontrola (STK) | техогляд | [ˈtɛxnitskaː ˈkontrola] | те́хніцка ко́нтрола | — |
-| poistenie | страхування | [ˈpojistɛɲi̯ɛ] | по́їстеніє | slow-02.mp3 |
-| skúšobná jazda | тест-драйв | [ˈskuːʃobnaː ˈjazda] | ску́шобна я́зда | slow-03.mp3 |
-| zľava | знижка | [ˈzʎava] | зля́ва | slow-04.mp3 |
-| splátka | платіж (в розстрочку) | [ˈsplaːtka] | спла́тка | — |
-| kufor | багажник | [ˈkufor] | ку́фор | — |
-| klimatizácia | кондиціонер | [ˈklimatizaːtsi̯a] | кліматіза́ція | — |
-| manuál / automat | механіка / автомат | [ˈmanuaːl] | ма́нуал | — |
-| majiteľ (prvý) | (перший) власник | [ˈmajitɛʎ] | ма́йітель | — |
+| ojazdené auto | вживане авто | [ˈojazdɛnɛː ˈauto] | О-я-зде-не А-у-то | slow-01.mp3 |
+| najazdené kilometre | пробіг | [ˈnajazdɛnɛː ˈkilomɛtrɛ] | НА-я-зде-не кі-ЛО-ме-тре | slow-02.mp3 |
+| spotreba | витрата (палива) | [ˈspotrɛba] | СПО-тре-ба | slow-03.mp3 |
+| technická kontrola (STK) | техогляд | [ˈtɛxnitskaː ˈkontrola] | ТЕ-хні-цка КО-нтро-ла | slow-04.mp3 |
+| poistenie | страхування | [ˈpojistɛɲi̯ɛ] | ПО-ї-сте-ні-є | slow-05.mp3 |
+| skúšobná jazda | тест-драйв | [ˈskuːʃobnaː ˈjazda] | СКУ-шо-бна Я-зда | slow-06.mp3 |
+| zľava | знижка | [ˈzʎava] | ЗЛЯ-ва | slow-07.mp3 |
+| splátka | платіж (в розстрочку) | [ˈsplaːtka] | СПЛА-тка | slow-08.mp3 |
+| kufor | багажник | [ˈkufor] | КУ-фор | slow-09.mp3 |
+| klimatizácia | кондиціонер | [ˈklimatizaːtsi̯a] | клі-ма-ті-ЗА-ці-я | slow-10.mp3 |
+| manuál / automat | механіка / автомат | [ˈmanuaːl] | МА-ну-ал | slow-11.mp3 |
+| majiteľ (prvý) | (перший) власник | [ˈmajitɛʎ] | МА-йі-тель | slow-12.mp3 |
 
 ### 3. GRAMATIKA: porovnávanie — «lacnejší ako / taký ako» (B1 opakovanie)
 Правило: **komparatív + ako**; **taký + príd. meno + ako**.

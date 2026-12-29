@@ -1,40 +1,52 @@
 {
  "slow": [
   {
-   "text": "Telefón. Číslo.",
+   "text": "telefón, mobil",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Volať. Zavolať.",
+   "text": "číslo, číslo telefónu",
    "file": "slow-02.mp3"
   },
   {
-   "text": "E-mail. Správa.",
+   "text": "volať, zavolať",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Napísať. Poslať.",
+   "text": "e-mail, správa",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Moje číslo je...",
+   "text": "napísať, poslať",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Tvoje číslo je...",
+   "text": "haló, prosím?",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Zopakujte, prosím.",
+   "text": "moje číslo je",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Nerozumiem.",
+   "text": "zopakujte, prosím",
    "file": "slow-08.mp3"
   },
   {
-   "text": "Zavolám zajtra.",
+   "text": "nerozumiem, počujem",
    "file": "slow-09.mp3"
+  },
+  {
+   "text": "tvoj, tvoja, tvoje",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "neskôr, teraz",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "zavolám zajtra",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** відкрити рахунок, зняти гроші, зрозуміти комісію.
 
 ### 1. FOTO
-`assets/foto/207.jpg` — банкомат і банківська картка. Асоціація: `účet` = гроші під контролем.
+`assets/foto/207.jpg` — пачки банкнот євро. Асоціація: `peniaze` = рахунок під контролем.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)
@@ -12,14 +12,14 @@
 | účet | рахунок | [ˈuːtʃɛt] | УУ-чет | slow-02.mp3 |
 | peniaze / hotovosť | гроші / готівка | [ˈpɛɲazɛ] / [ˈɦɔtɔvɔsc] | ПЕ-ня-зе / ГО-то-восць | slow-03.mp3 |
 | karta | картка | [ˈkarta] | КАР-та | slow-04.mp3 |
-| PIN-kód | ПІН-код | [pin kɔːt] | пін коот | slow-05.mp3 |
+| PIN-kód | ПІН-код | [pin kɔːt] | ПІН КООТ | slow-05.mp3 |
 | vybrať / vložiť | зняти / внести | [ˈvibrac] / [ˈvlɔʒic] | ВІ-браць / ВЛО-жіць | slow-06.mp3 |
 | prevod / platba | переказ / платіж | [ˈprɛvɔt] / [ˈplatba] | ПРЕ-вот / ПЛАТ-ба | slow-07.mp3 |
 | poplatok | комісія | [ˈpɔplatɔk] | ПО-пла-ток | slow-08.mp3 |
 | otvoriť účet | відкрити рахунок | [ˈɔtvɔric ˈuːtʃɛt] | ОТ-во-ріць УУ-чет | slow-09.mp3 |
 | kurz / euro | курс / євро | [kurs] / [ˈɛurɔ] | курз / Е-у-ро | slow-10.mp3 |
 | pokladňa | каса | [ˈpɔkladɲa] | ПО-клад-ня | slow-11.mp3 |
-| dlh | борг | [dl̥ɦ] | длг (складове л) | slow-12.mp3 |
+| dlh | борг | [dl̥ɦ] | ДЛГ (СКЛАДОВЕ Л) | slow-12.mp3 |
 
 ### 3. GRAMATIKA: čísla + genitív (koľko?) — 2 eurá, 5 eur
 | Koľko? | Tvar |

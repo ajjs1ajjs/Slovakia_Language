@@ -1,36 +1,52 @@
 {
  "slow": [
   {
-   "text": "Hotel. Recepcia. Izba.",
+   "text": "hotel, recepcia, izba",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Rezervácia. Objednať.",
+   "text": "rezervácia, objednať",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Na dve noci.",
+   "text": "jednolôžková, dvojlôžková",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Raňajky v cene.",
+   "text": "noc, na dve noci",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Chcem izbu.",
+   "text": "raňajky, v cene",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Môžem platiť kartou?",
+   "text": "kľúč, karta, poschodie",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Voľný. Obsadený.",
+   "text": "chcem, chceme",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Koľko stojí noc?",
+   "text": "môcť, môžem?",
    "file": "slow-08.mp3"
+  },
+  {
+   "text": "voľný, obsadený",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "pas, doklad",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "koľko stojí noc?",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "odchod, príchod",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

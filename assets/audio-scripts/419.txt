@@ -2,9 +2,18 @@ LEKCIA 419 — Zdravie-debata / Аудіо-скрипт
 Інструкція: порада лікаря — спокійний низький тон.
 
 [SLOW]
-Prevencia. Liečba. Očkovanie. Imunita. Stres. Vyhorenie.
-Spánok. Strava. Pohyb. Diagnóza. Vedľajšie účinky.
-Pohotovosť. Práceneschopnosť.
+prevencia
+liečba
+očkovanie
+imunita
+stres, vyhorenie
+spánok
+strava
+pohyb
+diagnóza
+vedľajšie účinky
+pohotovosť
+práceneschopnosť
 
 [NORMAL]
 — Som za očkovanie, chráni slabších.

@@ -2,18 +2,18 @@ LEKCIA 210 — Príroda a výlety / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-príroda. [пауза] príroda.
-hora. les.
-jazero. rieka.
-výlet. túra.
-mapa. [пауза] mapa.
-stan. spacák.
-počasie. [пауза] počasie.
-slnečno. prší.
-Tatry. [пауза] Tatry.
-hrad. jaskyňa.
-fotografovať. [пауза] fotografovať.
-opekať. [пауза] opekať.
+príroda
+hora, les
+jazero, rieka
+výlet, túra
+mapa
+stan, spacák
+počasie
+slnečno, prší
+Tatry
+hrad, jaskyňa
+fotografovať
+opekať
 
 [NORMAL]
 — Ideme v sobotu na výlet?

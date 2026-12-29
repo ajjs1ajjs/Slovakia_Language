@@ -2,13 +2,18 @@ LEKCIA 301 — Názory: myslím si, že... / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-názor. [пауза] názor.
-súhlasiť. [пауза] súhlasiť.
-nesúhlasím. [пауза] nesúhlasím.
-podľa mňa. [пауза] podľa mňa.
-úprimne. [пауза] úprimne.
-Myslím si, že máš pravdu.
-Dúfam, že prídeš včas.
+názor
+myslieť si
+súhlasiť
+nesúhlasiť
+podľa mňa
+presvedčenie
+pravda
+omyl
+argument
+diskusia
+presvedčiť
+úprimne
 
 [NORMAL]
 — Myslíš si, že nový film stojí za to?

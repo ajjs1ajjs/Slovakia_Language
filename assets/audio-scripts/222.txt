@@ -2,18 +2,18 @@ LEKCIA 222 — Musieť, môcť, chcieť / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-musieť. [пауза] musieť. musím. musíš. musí.
-môcť. [пауза] môcť. môžem. môžeš. môže.
-chcieť. [пауза] chcieť. chcem. chceš. chce.
-smieť. nesmie sa.
-vedieť. [пауза] vedieť.
-mať povinnosť. [пауза] mať povinnosť.
-zákaz. [пауза] zákaz.
-povolené. zakázané.
-ihneď. [пауза] ihneď.
-prestať. [пауза] prestať.
-začať. [пауза] začať.
-skúsiť. [пауза] skúsiť.
+musieť
+môcť
+chcieť
+smieť
+vedieť
+mať
+zákaz
+povolené, zakázané
+ihneď
+prestať
+začať
+skúsiť
 
 [NORMAL]
 — Musím zajtra na úrad?

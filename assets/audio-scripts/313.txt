@@ -2,12 +2,18 @@ LEKCIA 313 — Vedľajšie vety: že/keď/lebo/aby / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-že. [пауза] že.
-keď. [пауза] keď.
-lebo. [пауза] lebo.
-aby. [пауза] aby.
-Myslím, že máš pravdu.
-Učím sa, aby som vedel.
+že
+keď
+lebo
+aby
+preto
+hoci
+kým
+odkedy
+príčina
+účel
+podmienka
+následok
 
 [NORMAL]
 — Prečo si neprišiel?

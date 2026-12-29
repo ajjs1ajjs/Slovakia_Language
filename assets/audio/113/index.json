@@ -1,36 +1,52 @@
 {
  "slow": [
   {
-   "text": "Prepáčte. Prosím vás.",
+   "text": "prepáčte, pozor!",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Neviem. Viem.",
+   "text": "prosím vás",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Pomôžete mi?",
+   "text": "neviem, viem",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Hľadám Hlavnú ulicu.",
+   "text": "pomôžete mi?",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Rovno. Doprava. Doľava.",
+   "text": "hľadám, idem",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Koľko je hodín?",
+   "text": "rovno, doprava, doľava",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Nie je začo.",
+   "text": "koľko je hodín?",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Dovidenia!",
+   "text": "nie je začo",
    "file": "slow-08.mp3"
+  },
+  {
+   "text": "tu, tam, vedľa",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "ulica, roh",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "ďaleko, blízko",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "dovidenia!",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

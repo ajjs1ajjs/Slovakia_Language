@@ -1,51 +1,51 @@
 {
  "slow": [
   {
-   "text": "pošta.",
+   "text": "pošta",
    "file": "slow-01.mp3"
   },
   {
-   "text": "balík.",
+   "text": "balík",
    "file": "slow-02.mp3"
   },
   {
-   "text": "list. pohľadnica.",
+   "text": "list, pohľadnica",
    "file": "slow-03.mp3"
   },
   {
-   "text": "známka.",
+   "text": "známka",
    "file": "slow-04.mp3"
   },
   {
-   "text": "adresa. odosielateľ.",
+   "text": "adresa, odosielateľ",
    "file": "slow-05.mp3"
   },
   {
-   "text": "príjemca.",
+   "text": "príjemca",
    "file": "slow-06.mp3"
   },
   {
-   "text": "poslať.",
+   "text": "poslať",
    "file": "slow-07.mp3"
   },
   {
-   "text": "doporučene.",
+   "text": "doporučene",
    "file": "slow-08.mp3"
   },
   {
-   "text": "dobierka.",
+   "text": "dobierka",
    "file": "slow-09.mp3"
   },
   {
-   "text": "podacie číslo.",
+   "text": "podacie číslo",
    "file": "slow-10.mp3"
   },
   {
-   "text": "doručiť.",
+   "text": "doručiť",
    "file": "slow-11.mp3"
   },
   {
-   "text": "PSČ.",
+   "text": "PSČ",
    "file": "slow-12.mp3"
   }
  ],

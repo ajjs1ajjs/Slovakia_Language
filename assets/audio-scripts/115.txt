@@ -1,13 +1,18 @@
 LEKCIA 115 — Na stanici / Аудіо-скрипт
 
 [SLOW]
-Stanica. Nástupište.
-Vlak. Odchod. Príchod.
-Lístok. Spiatočný.
-Kedy odchádza vlak?
-Priamy. S prestupom.
-Cestujem do Košíc.
-Vlak je na čas.
+stanica, nástupište
+vlak, meškanie
+odchod, príchod
+lístok, spiatočný
+kedy odchádza?
+odkiaľ, kam
+prestup, priamy
+kufor, batoh
+cestujem do
+koľko stojí?
+na čas, mešká
+informácie
 
 [NORMAL]
 — Prosím, kedy odchádza vlak do Košíc?

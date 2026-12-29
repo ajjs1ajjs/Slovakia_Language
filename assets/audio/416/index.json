@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Región. Kraj. Nárečie. Dialekt. Západ. Stred. Východ.",
+   "text": "región, kraj",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Spisovne. Bryndzové halušky. Salaš. Tatry. Liptov. Šariš.",
+   "text": "nárečie, dialekt",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Záhorie. Rozumieť. Prízvuk.",
+   "text": "západ, stred, východ",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "spisovne",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "po bratislavsky",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "po východniarsky",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "bryndzové halušky",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "salaš",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "Tatry, Liptov, Šariš",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "Záhorie",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "rozumieť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "prízvuk",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

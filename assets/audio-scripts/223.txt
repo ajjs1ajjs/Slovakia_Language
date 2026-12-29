@@ -2,18 +2,18 @@ LEKCIA 223 — Zvratné slovesá sa/si / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-umývať sa. [пауза] umývať sa.
-obliekať sa. [пауза] obliekať sa.
-tešiť sa. [пауза] tešiť sa.
-smiať sa. [пауза] smiať sa.
-báť sa. [пауза] báť sa.
-myslieť si. [пауза] myslieť si.
-sadnúť si. [пауза] sadnúť si.
-dať si. [пауза] dať si.
-kúpiť si. [пауза] kúpiť si.
-oddýchnuť si. [пауза] oddýchnuť si.
-pozrieť sa. [пауза] pozrieť sa.
-volať sa. [пауза] volať sa.
+umývať sa
+obliekať sa
+tešiť sa
+smiať sa
+báť sa
+myslieť si
+sadnúť si
+dať si
+kúpiť si
+oddýchnuť si
+pozrieť sa
+volať sa
 
 [NORMAL]
 — Kedy sa umývaš?

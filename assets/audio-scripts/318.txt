@@ -2,12 +2,18 @@ LEKCIA 318 — Šport / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-zápas. [пауза] zápas.
-gól. [пауза] gól.
-výhra. [пауза] výhra.
-fanúšik. [пауза] fanúšik.
-Vyhrali sme 2:1!
-Fandím nášmu tímu.
+zápas
+polčas
+gól
+remíza
+výhra, prehra
+fanúšik
+tréning
+súťaž
+rozhodca
+fandiť
+vyhrať, prehrať
+kondícia
 
 [NORMAL]
 — Bol si včera na zápase?

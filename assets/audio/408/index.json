@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Tykanie. Vykanie. Vážený pán. Vážená pani. S pozdravom.",
+   "text": "tykanie",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Dovolím si. Žiadosť. Obraciam sa na vás. V prílohe.",
+   "text": "vykanie",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Čauko! Maj sa! Kamoš. Kamoška. Pohoda. Vybaviť.",
+   "text": "vážený pán, vážená pani",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "s pozdravom",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "dovolím si",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "čauko, maj sa",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "kamoš, kamoška",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "pohoda",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "vybaviť",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "žiadosť",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "obraciam sa na vás",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "v prílohe",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Спланувати відпустку: бронювання, дати, побажання.
 
 ### 1. FOTO
-`assets/foto/323.jpg` — пляж і гори, валіза з мапою. Асоціація: планування відпустки.
+`assets/foto/323.jpg` — відкрита валіза зі списком речей, картою та фотоапаратом. Асоціація: планування відпустки.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| dovolenka | відпустка | [ˈdovolɛnka] | до́волєнка | slow-01.mp3 |
-| zájazd | тур, путівка | [ˈzaːjast] | за́язд | slow-02.mp3 |
-| rezervácia | бронювання | [ˈrɛzɛrvaːtsi̯a] | ре́зервація | slow-03.mp3 |
-| polpenzia / plná penzia | напівпансіон / повний пансіон | [ˈpolpɛnzi̯a] | по́лпензія | — |
-| more / hory | море / гори | [ˈmorɛ] | мо́ре | — |
-| cestovná kancelária | турагенція | [ˈtsɛstovnaː ˈkantsɛlaːri̯a] | це́стовна ка́нцелярія | — |
-| poistenie na cesty | страхування для подорожей | [ˈpojistɛɲi̯ɛ] | по́їстеніє | — |
-| odlet / prílet | виліт / приліт | [ˈodlɛt] | о́длет | — |
-| ubytovanie s raňajkami | проживання зі сніданком | [ˈraɲajkami] | ра́няйкамі | — |
-| stornať | скасувати | [ˈstornac] | сто́рнаць | — |
-| voľné miesto | вільне місце | [ˈvolnɛː ˈmi̯ɛsto] | во́льне міє́сто | — |
-| sezóna | сезон | [ˈsɛzoːna] | се́зона | — |
+| dovolenka | відпустка | [ˈdovolɛnka] | ДО-во-лє-нка | slow-01.mp3 |
+| zájazd | тур, путівка | [ˈzaːjast] | ЗА-язд | slow-02.mp3 |
+| rezervácia | бронювання | [ˈrɛzɛrvaːtsi̯a] | РЕ-зе-рва-ці-я | slow-03.mp3 |
+| polpenzia / plná penzia | напівпансіон / повний пансіон | [ˈpolpɛnzi̯a] | ПО-лпе-нзі-я | slow-04.mp3 |
+| more / hory | море / гори | [ˈmorɛ] | МО-ре | slow-05.mp3 |
+| cestovná kancelária | турагенція | [ˈtsɛstovnaː ˈkantsɛlaːri̯a] | ЦЕ-сто-вна КА-нце-ля-рі-я | slow-06.mp3 |
+| poistenie na cesty | страхування для подорожей | [ˈpojistɛɲi̯ɛ] | ПО-ї-сте-ні-є | slow-07.mp3 |
+| odlet / prílet | виліт / приліт | [ˈodlɛt] | О-длет | slow-08.mp3 |
+| ubytovanie s raňajkami | проживання зі сніданком | [ˈraɲajkami] | РА-ня-йка-мі | slow-09.mp3 |
+| stornať | скасувати | [ˈstornac] | СТО-рнаць | slow-10.mp3 |
+| voľné miesto | вільне місце | [ˈvolnɛː ˈmi̯ɛsto] | ВО-льне мі-Є-сто | slow-11.mp3 |
+| sezóna | сезон | [ˈsɛzoːna] | СЕ-зо-на | slow-12.mp3 |
 
 ### 3. GRAMATIKA: budúci čas «budem + infinitív» pre plány
 Правило: плани = **budem + nedokonavé** або **dokonavé sloveso** (pôjdem, zarezervujem).

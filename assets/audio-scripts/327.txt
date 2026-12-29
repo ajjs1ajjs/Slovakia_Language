@@ -2,11 +2,18 @@ LEKCIA 327 — Pozvánka: svadba / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-svadba. [пауза] svadba.
-ženích. [пауза] ženích.
-nevesta. [пауза] nevesta.
-Pozývame vás na svadbu.
-Tešíme sa na vás.
+svadba
+ženích, nevesta
+sobáš
+hostina
+svedok, svedkyňa
+obrúčky
+gratulácia
+potvrdiť účasť
+dress code
+dar
+tešíme sa na vás
+s úctou pozývame
 
 [NORMAL]
 S úctou si vás dovoľujeme pozvať na svadbu.

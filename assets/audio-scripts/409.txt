@@ -2,9 +2,18 @@ LEKCIA 409 — Pracovný pohovor B2 / Аудіо-скрипт
 Інструкція: впевнений середній темп; пауза після цифр.
 
 [SLOW]
-Pohovor. Životopis. Silné stránky. Slabé stránky. Skúsenosti.
-Platové očakávania. Nástup. Pracovná náplň.
-Výpovedná lehota. Uchádzač. Personalista. Spätná väzba.
+pohovor
+životopis, CV
+silné stránky
+slabé stránky
+skúsenosti
+platové očakávania
+nástup
+pracovná náplň
+výpovedná lehota
+uchádzač
+personalista
+spätná väzba
 
 [NORMAL]
 — Dobrý deň, vitajte na pohovore. Predstavte sa, prosím.

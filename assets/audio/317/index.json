@@ -1,28 +1,52 @@
 {
  "slow": [
   {
-   "text": "predpoveď.",
+   "text": "predpoveď počasia",
    "file": "slow-01.mp3"
   },
   {
-   "text": "zamračené.",
+   "text": "zamračené",
    "file": "slow-02.mp3"
   },
   {
-   "text": "búrka.",
+   "text": "prehánky",
    "file": "slow-03.mp3"
   },
   {
-   "text": "vyčasí sa.",
+   "text": "búrka",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Vezmi si dáždnik.",
+   "text": "mrholenie",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Bude okolo 20 stupňov.",
+   "text": "oteplenie, ochladenie",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "vietor",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "hmla",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "sneženie",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "stupne Celzia",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "dáždnik",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "vyčasí sa",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

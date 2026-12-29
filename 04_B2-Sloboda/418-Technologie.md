@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** говорити про технології та AI: користь, ризики, майбутнє.
 
 ### 1. FOTO
-`assets/foto/418.jpg` — людина з ноутбуком і робот-рука поруч, екран з кодом. Асоціація: `technológie` = nástroj, не náhrada.
+`assets/foto/418.jpg` — урочисте вручення техніки на сцені. Асоціація: `technológie` = nástroj, ktorý pomáha ľuďom.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | umelá inteligencia | штучний інтелект | [ˈumɛlaː ˈintɛliɡɛntsɪja] | У-мє-лаа ін-тє-лі-ґєн-ці-я | slow-01.mp3 |
-| aplikácia | застосунок | [ˈaplikaːtsɪja] | А-плі-каа-ці-я | slow-01.mp3 |
-| dáta (pl) | дані | [ˈdaːta] | ДАА-та | — |
-| súkromie | приватність | [ˈsuːkrɔmɪ̯ɛ] | СУУ-кро-мє | slow-01.mp3 |
-| kyberbezpečnosť | кібербезпека | [ˈkibɛrbɛspɛʧnɔsɟ] | КІ-бєр-бєс-печ-ность | slow-02.mp3 |
-| heslo | пароль | [ˈɦɛslɔ] | ГЄС-ло | slow-02.mp3 |
-| zálohovať | робити бекап | [ˈzaːlɔɦɔvaɟ] | ЗАА-ло-го-вадь | slow-02.mp3 |
-| vývoj | розвиток | [ˈviːvɔj] | ВІІІ-вой | slow-02.mp3 |
-| nahradiť | замінити | [ˈnaɦradiɟ] | НА-гра-діть | slow-03.mp3 |
-| závislosť (na mobile) | залежність | [ˈzaːvislɔsɟ] | ЗАА-віс-лость | — |
-| inovácia | інновація | [ˈinɔvaːtsɪja] | І-но-ваа-ці-я | slow-03.mp3 |
-| budúcnosť | майбутнє | [ˈbuduːtsnɔsɟ] | БУ-дуудз-ность | slow-03.mp3 |
+| aplikácia | застосунок | [ˈaplikaːtsɪja] | А-плі-каа-ці-я | slow-02.mp3 |
+| dáta (pl) | дані | [ˈdaːta] | ДАА-та | slow-03.mp3 |
+| súkromie | приватність | [ˈsuːkrɔmɪ̯ɛ] | СУУ-кро-мє | slow-04.mp3 |
+| kyberbezpečnosť | кібербезпека | [ˈkibɛrbɛspɛʧnɔsc] | КІ-бєр-бєс-печ-ность | slow-05.mp3 |
+| heslo | пароль | [ˈɦɛslɔ] | ГЄС-ло | slow-06.mp3 |
+| zálohovať | робити бекап | [ˈzaːlɔɦɔvac] | ЗАА-ло-го-вадь | slow-07.mp3 |
+| vývoj | розвиток | [ˈviːvɔj] | ВІІІ-вой | slow-08.mp3 |
+| nahradiť | замінити | [ˈnaɦradic] | НА-гра-діть | slow-09.mp3 |
+| závislosť (na mobile) | залежність | [ˈzaːvislɔsc] | ЗАА-віс-лость | slow-10.mp3 |
+| inovácia | інновація | [ˈinɔvaːtsɪja] | І-но-ваа-ці-я | slow-11.mp3 |
+| budúcnosť | майбутнє | [ˈbuduːtsnɔsc] | БУ-дуудз-ность | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: budúci čas + predpovede (budem / -ť + príčestie)
 | Форма | Приклад |

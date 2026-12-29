@@ -1,12 +1,52 @@
 {
  "slow": [
   {
-   "text": "Správa. Udalosť. Zdroj. Overiť. Podľa zdroja. Nestranný.",
+   "text": "správa",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Došlo k. Účastníci. Škoda. Svedok. Tlačová správa. Zverejniť.",
+   "text": "udalosť",
    "file": "slow-02.mp3"
+  },
+  {
+   "text": "zdroj",
+   "file": "slow-03.mp3"
+  },
+  {
+   "text": "overiť",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "podľa zdroja",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "nestranný",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "došlo k",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "účastníci",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "škoda",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "svedok",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "tlačová správa",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "zverejniť",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

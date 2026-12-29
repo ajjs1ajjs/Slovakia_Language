@@ -1,0 +1,178 @@
+{
+ "note": "20 завдань. Відповіді пишіть з діакритикою.",
+ "questions": [
+  {
+   "n": 1,
+   "q": "Včera som ___ v škole.",
+   "options": [
+    "som",
+    "bol",
+    "budem"
+   ],
+   "answer": "bol"
+  },
+  {
+   "n": 2,
+   "q": "Ona ___ list zajtra (dokonavé).",
+   "options": [
+    "bude písať",
+    "napíše",
+    "písala"
+   ],
+   "answer": "napíše"
+  },
+  {
+   "n": 3,
+   "q": "Idem ___ bratom.",
+   "options": [
+    "do",
+    "s",
+    "k"
+   ],
+   "answer": "s"
+  },
+  {
+   "n": 4,
+   "q": "Píšem ___ (pero).",
+   "options": [
+    "perom",
+    "s perom",
+    "pero"
+   ],
+   "answer": "perom"
+  },
+  {
+   "n": 5,
+   "q": "Musím ___ .",
+   "options": [
+    "pracovať",
+    "pracoval",
+    "práca"
+   ],
+   "answer": "pracovať"
+  },
+  {
+   "n": 6,
+   "q": "Bratislava je ___ ako Žilina.",
+   "options": [
+    "väčší",
+    "väčšia",
+    "najväčšia"
+   ],
+   "answer": "väčšia"
+  },
+  {
+   "n": 7,
+   "q": "Umývam ___.",
+   "options": [
+    "si",
+    "sa",
+    "ma"
+   ],
+   "answer": "sa"
+  },
+  {
+   "n": 8,
+   "q": "Dám ___ kávu.",
+   "options": [
+    "sa",
+    "si",
+    "ma"
+   ],
+   "answer": "si"
+  },
+  {
+   "n": 9,
+   "q": "My sme ___ (byť) doma.",
+   "accept": [
+    "boli"
+   ]
+  },
+  {
+   "n": 10,
+   "q": "Ja (žena) som ___ (ísť) spať.",
+   "accept": [
+    "išla"
+   ]
+  },
+  {
+   "n": 11,
+   "q": "On ___ kamaráta. (stretnúť)",
+   "accept": [
+    "stretol"
+   ]
+  },
+  {
+   "n": 12,
+   "q": "Včera ___ tam. (ja, nebyť)",
+   "accept": [
+    "som nebol",
+    "som nebola"
+   ]
+  },
+  {
+   "n": 13,
+   "q": "dobrý → komparatív ___.",
+   "accept": [
+    "lepší"
+   ]
+  },
+  {
+   "n": 14,
+   "q": "Som ___ (na úrad / na úrade) teraz.",
+   "accept": [
+    "na úrade"
+   ]
+  },
+  {
+   "n": 15,
+   "q": "Я був у лікаря.",
+   "accept": [
+    "Bol som u lekára",
+    "Bola som u lekára"
+   ]
+  },
+  {
+   "n": 16,
+   "q": "Хочу відкрити рахунок.",
+   "accept": [
+    "Chcem si otvoriť účet",
+    "Chcem otvoriť účet"
+   ]
+  },
+  {
+   "n": 17,
+   "q": "Рахунок, будь ласка!",
+   "accept": [
+    "Účet, prosím",
+    "Prosím si účet",
+    "Prosím účet"
+   ]
+  },
+  {
+   "n": 18,
+   "q": "Приходь у суботу!",
+   "accept": [
+    "Príď v sobotu"
+   ]
+  },
+  {
+   "n": 19,
+   "q": "— Kedy vstávaš? — ___ (o 7:00).",
+   "accept": [
+    "Vstávam o siedmej",
+    "O siedmej",
+    "Vstávam o 7:00",
+    "O 7:00"
+   ]
+  },
+  {
+   "n": 20,
+   "q": "— Môžem platiť kartou? — ___ (áno).",
+   "accept": [
+    "Áno, môžete",
+    "Áno, samozrejme"
+   ]
+  }
+ ]
+}

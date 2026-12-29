@@ -1,0 +1,143 @@
+{
+ "note": "Читання (1–5, текст лекції 426) і граматика (6–15). Есе оцініть самостійно.",
+ "questions": [
+  {
+   "n": 1,
+   "q": "Hlavná myšlienka textu je:",
+   "options": [
+    "home office treba zakázať",
+    "všetci musia pracovať z domu",
+    "home office má budúcnosť v hybridnej forme"
+   ],
+   "answer": "home office má budúcnosť v hybridnej forme"
+  },
+  {
+   "n": 2,
+   "q": "Slovo «hybrid» znamená:",
+   "options": [
+    "práca len z domu",
+    "kombinácia práce v office a doma",
+    "práca cez víkend"
+   ],
+   "answer": "kombinácia práce v office a doma"
+  },
+  {
+   "n": 3,
+   "q": "Autor je presvedčený, že:",
+   "options": [
+    "firmy by mali ponúknuť flexibilitu",
+    "office je vždy lepší",
+    "produktivita doma klesá"
+   ],
+   "answer": "firmy by mali ponúknuť flexibilitu"
+  },
+  {
+   "n": 4,
+   "q": "Protiargument v texte je:",
+   "options": [
+    "cestovanie je drahé",
+    "mladí potrebujú kontakt a mentoring",
+    "doma je príliš ticho"
+   ],
+   "answer": "mladí potrebujú kontakt a mentoring"
+  },
+  {
+   "n": 5,
+   "q": "Záver textu tvrdí:",
+   "options": [
+    "hybrid je dočasný trend",
+    "flexibilita vyhráva",
+    "treba zrušiť office"
+   ],
+   "answer": "flexibilita vyhráva"
+  },
+  {
+   "n": 6,
+   "q": "Síce prší, ___ ideme.",
+   "options": [
+    "ale",
+    "lebo"
+   ],
+   "answer": "ale"
+  },
+  {
+   "n": 7,
+   "q": "Keby som mal čas, ___",
+   "options": [
+    "napísal by som",
+    "napíšem"
+   ],
+   "answer": "napísal by som"
+  },
+  {
+   "n": 8,
+   "q": "Uchádzam sa ___ pozíciu.",
+   "options": [
+    "o",
+    "na"
+   ],
+   "answer": "o"
+  },
+  {
+   "n": 9,
+   "q": "Mám plné zuby ___",
+   "options": [
+    "jeho klamstiev",
+    "jeho klamstvá"
+   ],
+   "answer": "jeho klamstiev"
+  },
+  {
+   "n": 10,
+   "q": "Došlo ___ nehode.",
+   "options": [
+    "k",
+    "na"
+   ],
+   "answer": "k"
+  },
+  {
+   "n": 11,
+   "q": "Ak dáte zľavu, ___",
+   "options": [
+    "podpíšem",
+    "podpísal by som"
+   ],
+   "answer": "podpíšem"
+  },
+  {
+   "n": 12,
+   "q": "V roku ___ vznikla SR.",
+   "accept": [
+    "1993"
+   ]
+  },
+  {
+   "n": 13,
+   "q": "Drž mi ___!",
+   "options": [
+    "palce",
+    "palec"
+   ],
+   "answer": "palce"
+  },
+  {
+   "n": 14,
+   "q": "Teším sa ___ stretnutie.",
+   "options": [
+    "na",
+    "za"
+   ],
+   "answer": "na"
+  },
+  {
+   "n": 15,
+   "q": "Mali by ste ___ 8 hodín.",
+   "options": [
+    "spať",
+    "spíte"
+   ],
+   "answer": "spať"
+  }
+ ]
+}

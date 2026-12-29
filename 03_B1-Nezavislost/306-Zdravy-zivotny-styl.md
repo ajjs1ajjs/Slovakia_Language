@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Говорити про здорові звички, спорт і харчування, давати поради.
 
 ### 1. FOTO
-`assets/foto/306.jpg` — ранкова пробіжка в парку, пляшка води і фрукти. Асоціація: здоровий спосіб життя.
+`assets/foto/306.jpg` — бігуни в парку на тлі міських веж. Асоціація: здоровий спосіб життя.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| životný štýl | спосіб життя | [ˈʒivotniː ʃtiːl] | жи́вотні штіль | — |
-| strava | харчування | [ˈstrava] | стра́ва | slow-01.mp3 |
-| pohyb | рух | [ˈpoɦip] | по́гіб | slow-02.mp3 |
-| spánok | сон | [ˈspaːnok] | спа́нок | slow-03.mp3 |
-| zlozvyk | шкідлива звичка | [ˈzlozvik] | зло́звік | — |
-| prestať fajčiť | кинути курити | [ˈprɛstac ˈfajʧic] | пре́стаць фа́йчіць | — |
-| pravidelne | регулярно | [ˈpraviɟɛlnɛ] | пра́відєлне | slow-04.mp3 |
-| vyvážený | збалансований | [ˈvivaːʒɛniː] | ві-ва́жені | — |
-| stres | стрес | [strɛs] | стрес | — |
-| oddych | відпочинок | [ˈodix] | о́ддіх | slow-05.mp3 |
-| cvičiť | тренуватися | [ˈtsvitʃic] | цві́чіць | — |
-| cítiť sa fit | почуватися у формі | [ˈtsiːcic sa fit] | ці́тіць са фіт | — |
+| životný štýl | спосіб життя | [ˈʒivotniː ʃtiːl] | ЖИ-во-тні штіль | slow-01.mp3 |
+| strava | харчування | [ˈstrava] | СТРА-ва | slow-02.mp3 |
+| pohyb | рух | [ˈpoɦip] | ПО-гіб | slow-03.mp3 |
+| spánok | сон | [ˈspaːnok] | СПА-нок | slow-04.mp3 |
+| zlozvyk | шкідлива звичка | [ˈzlozvik] | ЗЛО-звік | slow-05.mp3 |
+| prestať fajčiť | кинути курити | [ˈprɛstac ˈfajʧic] | ПРЕ-стаць ФА-йчіць | slow-06.mp3 |
+| pravidelne | регулярно | [ˈpraviɟɛlnɛ] | ПРА-ві-дє-лне | slow-07.mp3 |
+| vyvážený | збалансований | [ˈvivaːʒɛniː] | ві-ВА-же-ні | slow-08.mp3 |
+| stres | стрес | [strɛs] | СТРЕС | slow-09.mp3 |
+| oddych | відпочинок | [ˈodix] | О-ддіх | slow-10.mp3 |
+| cvičiť | тренуватися | [ˈtsvitʃic] | ЦВІ-чіць | slow-11.mp3 |
+| cítiť sa fit | почуватися у формі | [ˈtsiːcic sa fit] | ЦІ-тіць са фіт | slow-12.mp3 |
 
 ### 3. GRAMATIKA: «mal by / mala by» — порада
 Правило: **mal by + infinitív** = тобі варто (порада). За родом: mal/mala/malo by.

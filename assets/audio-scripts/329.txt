@@ -2,11 +2,18 @@ LEKCIA 329 — Esej: môj názor / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між частинами есе.
 
 [SLOW]
-úvod. [пауза] úvod.
-jadro. [пауза] jadro.
-záver. [пауза] záver.
-Podľa môjho názoru.
-Zhrnuté a podčiarknuté.
+úvod
+jadro
+záver
+argument pre, proti
+podľa môjho názoru
+na jednej strane
+na druhej strane
+som presvedčený, á
+zhrnuté a podčiarknuté
+príkladom je
+nevýhoda, výhoda
+počet slov
 
 [NORMAL - vzorová esej, čítaná pomaly po vetách]
 V dnešnej dobe veľa ľudí diskutuje o živote v meste a na dedine.

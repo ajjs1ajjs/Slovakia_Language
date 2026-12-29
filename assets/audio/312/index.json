@@ -9,20 +9,44 @@
    "file": "slow-02.mp3"
   },
   {
-   "text": "povedz!",
+   "text": "povedz!, povedzte!",
    "file": "slow-03.mp3"
   },
   {
-   "text": "urob!",
+   "text": "urob!, urobte!",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Poď sem a sadni si!",
+   "text": "nehovor!",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Neboj sa, skús to ešte raz!",
+   "text": "počkaj!",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "sadni si!",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "pomôž!",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "daj pozor!",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "neboj sa!",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "nechaj tak!",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "skús!",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

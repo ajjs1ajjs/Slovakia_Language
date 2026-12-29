@@ -1,28 +1,52 @@
 {
  "slow": [
   {
-   "text": "keby.",
+   "text": "keby",
    "file": "slow-01.mp3"
   },
   {
-   "text": "chcel by som.",
+   "text": "chcel by som",
    "file": "slow-02.mp3"
   },
   {
-   "text": "išiel by som.",
+   "text": "išiel by som",
    "file": "slow-03.mp3"
   },
   {
-   "text": "mohli by ste.",
+   "text": "bol by som",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Keby som mal čas, išiel by som s tebou.",
+   "text": "dala by som",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Mohli by ste mi pomôcť?",
+   "text": "mohli by ste",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "rád by som",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "podmienka",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "želanie",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "zdvorilá prosba",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "inak",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "ináč by",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

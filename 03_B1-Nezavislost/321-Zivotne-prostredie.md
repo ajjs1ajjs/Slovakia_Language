@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Говорити про екологію: сортування, економія, аргументи «за/проти».
 
 ### 1. FOTO
-`assets/foto/321.jpg` — сортування сміття, кольорові контейнери, ліс. Асоціація: екологія.
+`assets/foto/321.jpg` — кольорові контейнери для сортування сміття. Асоціація: екологія.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| prostredie | середовище | [ˈprostri̯ɛɟi̯ɛ] | про́стрєдіє | slow-01.mp3 |
-| triediť odpad | сортувати сміття | [ˈtri̯ɛɟic ˈotpat] | тріє́діць о́тпад | slow-02.mp3 |
-| recyklovať | переробляти | [ˈrɛtsiklovac] | ре́цікловаць | slow-03.mp3 |
-| znečistenie | забруднення | [ˈznɛtʃistɛɲi̯ɛ] | зне́чістеніє | — |
-| ovzdušie | повітря | [ˈovzduʃi̯ɛ] | о́вздушє | — |
-| šetriť vodou | економити воду | [ˈʃɛtric ˈvodou] | ше́тріць во́доу | — |
-| taška (plátenná) | (полотняна) торба | [ˈtaʃka] | та́шка | — |
-| jednorazový | одноразовий | [ˈjɛdnorazoviː] | є́дноразові | — |
-| uhlíková stopa | вуглецевий слід | [ˈuɦliːkovaː ˈstopa] | у́глікова сто́па | — |
-| chrániť prírodu | берегти природу | [ˈxraːnic ˈpriːrodu] | хра́ніць прі́роду | — |
-| globálne otepľovanie | глобальне потепління | [ˈglobaːlnɛ] | гло́балне | — |
-| dobrovoľník | волонтер | [ˈdobrovolɲiːk] | до́бровольнік | — |
+| prostredie | середовище | [ˈprostri̯ɛɟi̯ɛ] | ПРО-стрє-ді-є | slow-01.mp3 |
+| triediť odpad | сортувати сміття | [ˈtri̯ɛɟic ˈotpat] | трі-Є-діць О-тпад | slow-02.mp3 |
+| recyklovať | переробляти | [ˈrɛtsiklovac] | РЕ-ці-кло-ваць | slow-03.mp3 |
+| znečistenie | забруднення | [ˈznɛtʃistɛɲi̯ɛ] | ЗНЕ-чі-сте-ні-є | slow-04.mp3 |
+| ovzdušie | повітря | [ˈovzduʃi̯ɛ] | О-взду-шє | slow-05.mp3 |
+| šetriť vodou | економити воду | [ˈʃɛtric ˈvodou] | ШЕ-тріць ВО-до-у | slow-06.mp3 |
+| taška (plátenná) | (полотняна) торба | [ˈtaʃka] | ТА-шка | slow-07.mp3 |
+| jednorazový | одноразовий | [ˈjɛdnorazoviː] | Є-дно-ра-зо-ві | slow-08.mp3 |
+| uhlíková stopa | вуглецевий слід | [ˈuɦliːkovaː ˈstopa] | У-глі-ко-ва СТО-па | slow-09.mp3 |
+| chrániť prírodu | берегти природу | [ˈxraːnic ˈpriːrodu] | ХРА-ніць ПРІ-ро-ду | slow-10.mp3 |
+| globálne otepľovanie | глобальне потепління | [ˈglobaːlnɛ] | ГЛО-ба-лне | slow-11.mp3 |
+| dobrovoľník | волонтер | [ˈdobrovolɲiːk] | ДО-бро-во-льнік | slow-12.mp3 |
 
 ### 3. GRAMATIKA: «čím... tým...» — porovnávacie vety
 Правило: **čím + komparatív, tým + komparatív** (чим..., тим...).

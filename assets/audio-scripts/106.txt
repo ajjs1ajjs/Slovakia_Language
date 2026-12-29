@@ -1,13 +1,18 @@
 LEKCIA 106 — Doprava / Аудіо-скрипт
 
 [SLOW]
-Autobus. Električka. Vlak.
-Lístok. Stanica. Zastávka.
-Cestujem. Ideš. Ide.
-Príchod. Odchod.
-Prosím si lístok.
-Kedy ide električka?
-Na čas. Meškanie.
+autobus, električka, vlak
+auto, taxík, bicykel
+lístok, cestovný lístok
+stanica, zastávka
+cestovať, ísť
+idem, ideš, ide
+príchod, odchod
+koľko stojí lístok?
+meškanie, na čas
+vodič, cestujúci
+tam, späť, prestup
+prosím si lístok
 
 [NORMAL]
 — Prosím si lístok do centra.

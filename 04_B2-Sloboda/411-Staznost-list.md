@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** написати формальну скаргу: факти, вимога, строк, наслідки — ввічливо, але твердо.
 
 ### 1. FOTO
-`assets/foto/411.jpg` — зламаний товар у коробці + чек і ручка. Асоціація: `sťažnosť` = факти + вимога, не емоції.
+`assets/foto/411.jpg` — старий рукописний лист. Асоціація: `sťažnosť` = письмово, з фактами й вимогою.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| sťažnosť | скарга | [ˈscɪ̯aʒnɔsɟ] | СТЯЖ-ность | slow-01.mp3 |
-| reklamácia | рекламація (повернення) | [ˈrɛklamaːtsɪja] | РЄ-кла-маа-ці-я | slow-01.mp3 |
-| chyba / vada | помилка / дефект | [ˈɦɪba] / [ˈvada] | ГІ-ба / ВА-да | slow-01.mp3 |
-| požadovať | вимагати | [ˈpɔʒadɔvaɟ] | ПО-жа-до-вадь | slow-01.mp3 |
-| náhrada | компенсація, заміна | [ˈnaːɦrada] | НАА-гра-да | slow-01.mp3 |
-| vrátenie peňazí | повернення грошей | [ˈvraːcɛɲɪɛ] | ВРАА-це-нє | slow-02.mp3 |
-| lehota | строк | [ˈlɛɦɔta] | ЛЄ-го-та | slow-02.mp3 |
-| bezodkladne | невідкладно | [ˈbɛzɔdkladnɛ] | БЄ-зод-клад-нє | slow-02.mp3 |
-| týmto žiadam | цим вимагаю | [ˈʒɪ̯adam] | ЖІА-дам | slow-02.mp3 |
-| v opačnom prípade | у протилежному разі | [ˈɔpaʧnɔm ˈpriːpadɛ] | О-пач-ном пріі-па-дє | slow-03.mp3 |
-| príloha: doklad | вкладення: чек | [ˈdɔklad] | ДО-клад | slow-03.mp3 |
-| vybavenie | розгляд, вирішення | [ˈvibavɛɲɪɛ] | ВІ-ба-вє-нє | slow-03.mp3 |
+| sťažnosť | скарга | [ˈscɪ̯aʒnɔsc] | СТЯЖ-ность | slow-01.mp3 |
+| reklamácia | рекламація (повернення) | [ˈrɛklamaːtsɪja] | РЄ-кла-маа-ці-я | slow-02.mp3 |
+| chyba / vada | помилка / дефект | [ˈxiba] / [ˈvada] | ХІ-ба / ВА-да | slow-03.mp3 |
+| požadovať | вимагати | [ˈpɔʒadɔvac] | ПО-жа-до-вадь | slow-04.mp3 |
+| náhrada | компенсація, заміна | [ˈnaːɦrada] | НАА-гра-да | slow-05.mp3 |
+| vrátenie peňazí | повернення грошей | [ˈvraːcɛɲɪɛ] | ВРАА-це-нє | slow-06.mp3 |
+| lehota | строк | [ˈlɛɦɔta] | ЛЄ-го-та | slow-07.mp3 |
+| bezodkladne | невідкладно | [ˈbɛzɔdkladnɛ] | БЄ-зод-клад-нє | slow-08.mp3 |
+| týmto žiadam | цим вимагаю | [ˈʒɪ̯adam] | ЖІА-дам | slow-09.mp3 |
+| v opačnom prípade | у протилежному разі | [ˈɔpaʧnɔm ˈpriːpadɛ] | О-пач-ном пріі-па-дє | slow-10.mp3 |
+| príloha: doklad | вкладення: чек | [ˈdɔklad] | ДО-клад | slow-11.mp3 |
+| vybavenie | розгляд, вирішення | [ˈvibavɛɲɪɛ] | ВІ-ба-вє-нє | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: stupňovanie požiadavky (3 рівні тиску)
 | Рівень | Конструкція | Приклад |
@@ -26,7 +26,7 @@
 | 1. Прохання | Žiadam vás o... | Žiadam o výmenu tovaru. |
 | 2. Вимога | Trvám na... / Požadujem... | Požadujem vrátenie peňazí. |
 | 3. Наслідок | V opačnom prípade... | ...obrátim sa na SOI. |
-1. Týmto podávam sťažnosť na chybný vysávač zakúpený dňa 12. 5. [ˈscaʒnɔsɟ] — Цим подаю скаргу на несправний пилосос, куплений 12.05.
+1. Týmto podávam sťažnosť na chybný vysávač zakúpený dňa 12. 5. [ˈscaʒnɔsc] — Цим подаю скаргу на несправний пилосос, куплений 12.05.
 2. Požadujem bezodkladné vrátenie peňazí v lehote 14 dní. [ˈpɔʒadujɛm] — Вимагаю невідкладного повернення грошей у строк 14 днів.
 3. V opačnom prípade sa obrátim na Slovenskú obchodnú inšpekciu. [ˈiːnʃpɛktsɪju] — Інакше звернуся до Словацької торгової інспекції.
 

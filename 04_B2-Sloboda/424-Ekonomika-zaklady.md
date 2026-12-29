@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** розуміти base pojmy: mzda, dane, inflácia, hypotéka; читати výplatnú pásku.
 
 ### 1. FOTO
-`assets/foto/424.jpg` — калькулятор, євро-монети і графік зростання на столі. Асоціація: `peniaze` = čísla, čo treba čítať.
+`assets/foto/424.jpg` — банкноти по 10 євро та монети. Асоціація: `peniaze` = čísla, čo treba čítať.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | mzda (hrubá/čistá) | зарплата (брутто/нетто) | [ˈmzda] | МЗДА | slow-01.mp3 |
-| výplatná páska | розрахунковий лист | [ˈviːplatnaː ˈpaːska] | ВІІ-плат-наа ПААС-ка | slow-01.mp3 |
-| daň / odvody | податок / внески | [ˈdaɲ] | ДАНЬ | slow-01.mp3 |
-| inflácia | інфляція | [ˈinflaːtsɪja] | ІН-флаа-ці-я | slow-02.mp3 |
-| hypotéka | іпотека | [ˈɦipɔtɛːka] | ГІ-по-тєє-ка | slow-02.mp3 |
-| úrok | відсоток | [ˈuːrɔk] | УУ-рок | slow-02.mp3 |
-| účet / sporenie | рахунок / заощадження | [ˈuːʧɛt] | УУ-чет | slow-02.mp3 |
-| rozpočet | бюджет | [ˈrɔspɔʧɛt] | РОС-по-чет | slow-02.mp3 |
-| zdražieť / zlacnieť | подорожчати / подешевшати | [ˈzdraʒɪ̯ɛɟ] | ЗДРА-жєдь | slow-03.mp3 |
-| minimálna mzda | мінімалка | [ˈminimaːlnaː] | МІ-ні-маал-наа | slow-03.mp3 |
-| brigáda / TPP | підробіток / повна зайнятість | [ˈbriɡaːda] | БРІ-ґаа-да | — |
-| dôchodok | пенсія | [ˈdɔːɦɔdɔk] | ДОО-го-док | slow-03.mp3 |
+| výplatná páska | розрахунковий лист | [ˈviːplatnaː ˈpaːska] | ВІІ-плат-наа ПААС-ка | slow-02.mp3 |
+| daň / odvody | податок / внески | [ˈdaɲ] | ДАНЬ | slow-03.mp3 |
+| inflácia | інфляція | [ˈinflaːtsɪja] | ІН-флаа-ці-я | slow-04.mp3 |
+| hypotéka | іпотека | [ˈɦipɔtɛːka] | ГІ-по-тєє-ка | slow-05.mp3 |
+| úrok | відсоток | [ˈuːrɔk] | УУ-рок | slow-06.mp3 |
+| účet / sporenie | рахунок / заощадження | [ˈuːʧɛt] | УУ-чет | slow-07.mp3 |
+| rozpočet | бюджет | [ˈrɔspɔʧɛt] | РОС-по-чет | slow-08.mp3 |
+| zdražieť / zlacnieť | подорожчати / подешевшати | [ˈzdraʒɪ̯ɛc] | ЗДРА-жєдь | slow-09.mp3 |
+| minimálna mzda | мінімалка | [ˈminimaːlnaː] | МІ-ні-маал-наа | slow-10.mp3 |
+| brigáda / TPP | підробіток / повна зайнятість | [ˈbriɡaːda] | БРІ-ґаа-да | slow-11.mp3 |
+| dôchodok | пенсія | [ˈdɔːxɔdɔk] | ДОО-хо-док | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: čísla a percentá v ekonomike
 | Конструкція | Приклад |

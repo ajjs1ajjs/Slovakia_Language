@@ -1,36 +1,52 @@
 {
  "slow": [
   {
-   "text": "Mesto. Ulica. Námestie.",
+   "text": "mesto, ulica, námestie",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Kde? Kam? Odkiaľ?",
+   "text": "kde?, kam?, odkiaľ?",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Vpravo. Vľavo. Rovno.",
+   "text": "vpravo, vľavo, rovno",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Banka. Pošta. Lekáreň.",
+   "text": "tu, tam, blízko",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Prosím, kde je banka?",
+   "text": "banka, pošta, lekáreň",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Je to ďaleko?",
+   "text": "zastávka, most, park",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Nie je ďaleko.",
+   "text": "je, nie je",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Idem rovno.",
+   "text": "prosím, kde je ?",
    "file": "slow-08.mp3"
+  },
+  {
+   "text": "mapa, centrum",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "ďaleko, blízko",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "ísť, idem",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "stratiť sa",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

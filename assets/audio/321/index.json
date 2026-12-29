@@ -1,24 +1,52 @@
 {
  "slow": [
   {
-   "text": "prostredie.",
+   "text": "prostredie",
    "file": "slow-01.mp3"
   },
   {
-   "text": "triediť odpad.",
+   "text": "triediť odpad",
    "file": "slow-02.mp3"
   },
   {
-   "text": "recyklovať.",
+   "text": "recyklovať",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Čím viac triedime, tým menej odpadu.",
+   "text": "znečistenie",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Chráňme prírodu!",
+   "text": "ovzdušie",
    "file": "slow-05.mp3"
+  },
+  {
+   "text": "šetriť vodou",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "taška",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "jednorazový",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "uhlíková stopa",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "chrániť prírodu",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "globálne otepľovanie",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "dobrovoľník",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

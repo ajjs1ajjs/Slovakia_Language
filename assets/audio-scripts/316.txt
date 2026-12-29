@@ -2,12 +2,18 @@ LEKCIA 316 — Nákup auta / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-spotreba. [пауза] spotreba.
-poistenie. [пауза] poistenie.
-skúšobná jazda. [пауза] skúšobná jazda.
-zľava. [пауза] zľava.
-Koľko má najazdené?
-Dáte zľavu?
+ojazdené auto
+najazdené kilometre
+spotreba
+technická kontrola
+poistenie
+skúšobná jazda
+zľava
+splátka
+kufor
+klimatizácia
+manuál, automat
+majiteľ
 
 [NORMAL]
 — Mám záujem o toto ojazdené auto.

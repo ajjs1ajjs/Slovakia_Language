@@ -2,10 +2,18 @@ LEKCIA 406 — Idiomy-1 / Аудіо-скрипт
 Інструкція: кожну ідіому — одним блоком, емфаза на образному слові.
 
 [SLOW]
-Byť v kaši. Mať muchy. Liezť na nervy. Mať maslo na hlave.
-Lámať si hlavu. Mať plné zuby. Hodiť uterák do ringu.
-Spať ako drevo. Šťastie v nešťastí. Trefa do čierneho.
-Držať palce. Stáť za to.
+byť v kaši
+mať muchy
+liezť na nervy
+mať maslo na hlave
+lámať si hlavu
+mať plné zuby
+hodiť uterák do ringu
+spať ako drevo
+mať šťastie v nešťastí
+trefa do čierneho
+držať palce
+stáť za to
 
 [NORMAL]
 — Som v kaši, nestihol som deadline.

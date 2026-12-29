@@ -2,10 +2,18 @@ LEKCIA 417 — Životné prostredie-debata / Аудіо-скрипт
 Інструкція: теза — пауза — dôkaz.
 
 [SLOW]
-Prostredie. Znečistenie. Triediť odpad. Recyklovať.
-Klimatická zmena. Obnoviteľný zdroj. Uhlíková stopa.
-Ochrana prírody. Národný park. Zakázať. Obmedziť.
-Dobrovoľník. Udržateľný.
+prostredie
+znečistenie
+triediť odpad
+recyklovať
+klimatická zmena
+obnoviteľný zdroj
+uhlíková stopa
+ochrana prírody
+národný park
+zakázať, obmedziť
+dobrovoľník
+udržateľný
 
 [NORMAL]
 — Navrhujem zakázať autá v centre mesta.

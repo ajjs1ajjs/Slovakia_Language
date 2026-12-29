@@ -2,15 +2,18 @@ LEKCIA 103 — Nakupovanie a ceny / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Числа диктувати чітко.
 
 [SLOW]
-Obchod. Pokladňa.
-Cena. Zľava.
-Euro. Cent.
-Mlieko. Syr. Maslo.
-Jablko. Zemiaky.
-Lacný. Drahý.
-Koľko stojí?
-Jeden. Dva. Tri. Päť. Desať. Dvadsať. Sto.
-Platím kartou.
+obchod, pokladňa
+cena, zľava
+euro, cent
+mlieko, syr, maslo
+jablko, zemiaky
+lacný, drahý
+koľko?, koľko stojí?
+kilo, liter, kus
+taška, bloček
+otvorené, zatvorené
+platiť
+prosím, ďakujem
 
 [NORMAL]
 — Dobrý deň! Koľko stojí syr?

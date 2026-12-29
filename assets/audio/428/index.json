@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Zhrnúť. Konektor. Navyše. Avšak. Preto. Zdvorilosť.",
+   "text": "zhrnúť",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Idióm. Register. Esej. Prejav. Argument. Protiargument.",
+   "text": "konektor",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Overiť zdroj. Plynulosť. Sebahodnotenie. Medzera.",
+   "text": "navyše, avšak, preto",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "zdvorilosť",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "idióm",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "register",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "esej, prejav",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "argument, protiargument",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "overiť zdroj",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "plynulosť",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "sebahodnotenie",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "medzera",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

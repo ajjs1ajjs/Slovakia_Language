@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Орієнтуватися в міському транспорті: квитки, пересадки, запізнення.
 
 ### 1. FOTO
-`assets/foto/322.jpg` — братиславський трамвай, зупинка з розкладом. Асоціація: міський транспорт.
+`assets/foto/322.jpg` — братиславський трамвай біля історичних будинків. Асоціація: міський транспорт.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| MHD (mestská hromadná doprava) | міський транспорт | [ɛm ɦaː ɟɛː] | ем-га-де | — |
-| zastávka | зупинка | [ˈzastaːvka] | за́ставка | slow-01.mp3 |
-| prestup | пересадка | [ˈprɛstup] | пре́ступ | slow-02.mp3 |
-| cestovný lístok | квиток | [ˈtsɛstovniː ˈliːstok] | це́стовні лі́сток | slow-03.mp3 |
-| označiť si lístok | прокомпостувати квиток | [ˈoznatʃic si] | о́значіць сі | slow-03.mp3 |
-| pokuta | штраф | [ˈpokuta] | по́кута | — |
-| meškanie | запізнення | [ˈmɛʃkaɲi̯ɛ] | ме́шканіє | — |
-| výluka | закриття (ремонт колії) | [ˈviːluka] | ві́лука | — |
-| linka | маршрут, лінія | [ˈlinka] | лі́нка | — |
-| smer | напрямок | [smɛr] | смер | dialog-02.mp3 |
-| nástupište | платформа | [ˈnaːstupiʃcɛ] | на́ступішце | — |
-| premávka | рух, трафік | [ˈprɛmaːvka] | пре́мавка | — |
+| MHD (mestská hromadná doprava) | міський транспорт | [ɛm ɦaː dɛː] | ЕМ-ГА-ДЕ | slow-01.mp3 |
+| zastávka | зупинка | [ˈzastaːvka] | ЗА-ста-вка | slow-02.mp3 |
+| prestup | пересадка | [ˈprɛstup] | ПРЕ-ступ | slow-03.mp3 |
+| cestovný lístok | квиток | [ˈtsɛstovniː ˈliːstok] | ЦЕ-сто-вні ЛІ-сток | slow-04.mp3 |
+| označiť si lístok | прокомпостувати квиток | [ˈoznatʃic si] | О-зна-чіць сі | slow-05.mp3 |
+| pokuta | штраф | [ˈpokuta] | ПО-ку-та | slow-06.mp3 |
+| meškanie | запізнення | [ˈmɛʃkaɲi̯ɛ] | МЕ-шка-ні-є | slow-07.mp3 |
+| výluka | закриття (ремонт колії) | [ˈviːluka] | ВІ-лу-ка | slow-08.mp3 |
+| linka | маршрут, лінія | [ˈlinka] | ЛІ-нка | slow-09.mp3 |
+| smer | напрямок | [smɛr] | СМЕР | slow-10.mp3 |
+| nástupište | платформа | [ˈnaːstupiʃcɛ] | НА-сту-пі-шце | slow-11.mp3 |
+| premávka | рух, трафік | [ˈprɛmaːvka] | ПРЕ-ма-вка | slow-12.mp3 |
 
 ### 3. GRAMATIKA: predložky «na / v / s / z» s dopravou
 Правило: **ísť na** zastávku, **čakať na** zastávke, **cestovať s** prestupom, **vystúpiť z** električky.

@@ -2,18 +2,18 @@ LEKCIA 203 — Škola a učenie / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-škola. [пауза] škola.
-učiť sa. naučiť sa.
-hodina. vyučovanie.
-predmet. [пауза] predmet.
-domáca úloha. [пауза] domáca úloha.
-skúška. test.
-učiteľ. žiak.
-slovenčina. [пауза] slovenčina.
-rozumieť. [пауза] rozumieť.
-zabudnúť. [пауза] zabudnúť.
-opakovať. [пауза] opakovať.
-známka. [пауза] známka.
+škola
+učiť sa, naučiť sa
+hodina, vyučovanie
+predmet
+domáca úloha
+skúška, test
+učiteľ, žiak
+slovenčina
+rozumieť
+zabudnúť
+opakovať
+známka
 
 [NORMAL]
 — Aký máš najradšej predmet?

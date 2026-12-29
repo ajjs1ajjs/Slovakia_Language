@@ -2,23 +2,23 @@
 **Úroveň:** A1 | **Cieľ:** зателефонувати, продиктувати номер, написати простий e-mail.
 
 ### 1. FOTO
-`assets/foto/111.jpg` — рука з telefónom, на екрані číslo + e-mail ikona.
+`assets/foto/111.jpg` — рука тримає смартфон. Асоціація: `telefón` + e-mail завжди під рукою.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| telefón / mobil | телефон / мобільний | [ˈtɛlɛfoːn] / [ˈmɔbil] | ТЕ-ле-фоон / МО-біл | — |
-| číslo / číslo telefónu | номер / номер телефону | [ˈt͡ʃiːslɔ] / [ˈt͡ʃiːslɔ ˈtɛlɛfoːnu] | ЧІІ-сло / ЧІІ-сло те-ле-фоо-ну | — |
-| volať / zavolať | дзвонити / зателефонувати | [ˈvɔlac] / [ˈzavɔlac] | ВО-лаць / ЗА-во-лаць | slow-02.mp3 |
-| e-mail / správa | імейл / повідомлення | [ˈiːmɛjl] / [ˈspraːva] | ІІ-мейл / СПРАА-ва | slow-03.mp3 |
-| napísať / poslať | написати / надіслати | [ˈnapiːsac] / [ˈpɔslac] | НА-піі-саць / ПО-слаць | slow-04.mp3 |
-| haló / prosím? | алло / слухаю? | [ˈɦalɔː] / [ˈprosiːm] | ГА-лоо / ПРО-сім | — |
-| moje číslo je... | мій номер... | [ˈmɔjɛ ˈt͡ʃiːslɔ jɛ] | МО-є ЧІІ-сло є | slow-05.mp3 |
-| zopakujte, prosím | повторіть, будь ласка | [ˈzɔpakujtɛ ˈprosiːm] | ЗО-па-куй-те ПРО-сім | slow-07.mp3 |
-| nerozumiem / počujem | не розумію / чую | [ˈnɛrɔzumɪɛm] / [ˈpɔt͡ʃujɛm] | НЕ-ро-зу-міем / ПО-чу-єм | slow-08.mp3 |
-| tvoj / tvoja / tvoje | твій / твоя / твоє | [tvɔj] / [ˈtvɔja] / [ˈtvɔjɛ] | твой / ТВО-я / ТВО-є | — |
-| neskôr / teraz | пізніше / зараз | [ˈnɛskɔːr] / [ˈtɛras] | НЕ-скоор / ТЕ-раз | — |
-| zavolám zajtra | зателефоную завтра | [ˈzavɔlaːm ˈzajtra] | ЗА-во-лаам ЗАЙ-тра | slow-09.mp3 |
+| telefón / mobil | телефон / мобільний | [ˈtɛlɛfoːn] / [ˈmɔbil] | ТЕ-ле-фоон / МО-біл | slow-01.mp3 |
+| číslo / číslo telefónu | номер / номер телефону | [ˈt͡ʃiːslɔ] / [ˈt͡ʃiːslɔ ˈtɛlɛfoːnu] | ЧІІ-сло / ЧІІ-сло те-ле-фоо-ну | slow-02.mp3 |
+| volať / zavolať | дзвонити / зателефонувати | [ˈvɔlac] / [ˈzavɔlac] | ВО-лаць / ЗА-во-лаць | slow-03.mp3 |
+| e-mail / správa | імейл / повідомлення | [ˈiːmɛjl] / [ˈspraːva] | ІІ-мейл / СПРАА-ва | slow-04.mp3 |
+| napísať / poslať | написати / надіслати | [ˈnapiːsac] / [ˈpɔslac] | НА-піі-саць / ПО-слаць | slow-05.mp3 |
+| haló / prosím? | алло / слухаю? | [ˈɦalɔː] / [ˈprosiːm] | ГА-лоо / ПРО-сім | slow-06.mp3 |
+| moje číslo je... | мій номер... | [ˈmɔjɛ ˈt͡ʃiːslɔ jɛ] | МО-є ЧІІ-сло є | slow-07.mp3 |
+| zopakujte, prosím | повторіть, будь ласка | [ˈzɔpakujtɛ ˈprosiːm] | ЗО-па-куй-те ПРО-сім | slow-08.mp3 |
+| nerozumiem / počujem | не розумію / чую | [ˈnɛrɔzumɪɛm] / [ˈpɔt͡ʃujɛm] | НЕ-ро-зу-міем / ПО-чу-єм | slow-09.mp3 |
+| tvoj / tvoja / tvoje | твій / твоя / твоє | [tvɔj] / [ˈtvɔja] / [ˈtvɔjɛ] | твой / ТВО-я / ТВО-є | slow-10.mp3 |
+| neskôr / teraz | пізніше / зараз | [ˈnɛskɔːr] / [ˈtɛras] | НЕ-скоор / ТЕ-раз | slow-11.mp3 |
+| zavolám zajtra | зателефоную завтра | [ˈzavɔlaːm ˈzajtra] | ЗА-во-лаам ЗАЙ-тра | slow-12.mp3 |
 
 ### 3. GRAMATIKA: **môj / tvoj** (privlastňovacie)
 | rod | môj | tvoj |

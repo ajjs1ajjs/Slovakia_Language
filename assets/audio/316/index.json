@@ -1,28 +1,52 @@
 {
  "slow": [
   {
-   "text": "spotreba.",
+   "text": "ojazdené auto",
    "file": "slow-01.mp3"
   },
   {
-   "text": "poistenie.",
+   "text": "najazdené kilometre",
    "file": "slow-02.mp3"
   },
   {
-   "text": "skúšobná jazda.",
+   "text": "spotreba",
    "file": "slow-03.mp3"
   },
   {
-   "text": "zľava.",
+   "text": "technická kontrola",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Koľko má najazdené?",
+   "text": "poistenie",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Dáte zľavu?",
+   "text": "skúšobná jazda",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "zľava",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "splátka",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "kufor",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "klimatizácia",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "manuál, automat",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "majiteľ",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

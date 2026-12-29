@@ -2,9 +2,18 @@ LEKCIA 411 — Sťažnosť-list / Аудіо-скрипт
 Інструкція: твердий рівний тон; пауза перед V opačnom prípade.
 
 [SLOW]
-Sťažnosť. Reklamácia. Chyba. Vada. Požadovať. Náhrada.
-Vrátenie peňazí. Lehota. Bezodkladne. Týmto žiadam.
-V opačnom prípade. Príloha: doklad. Vybavenie.
+sťažnosť
+reklamácia
+chyba, vada
+požadovať
+náhrada
+vrátenie peňazí
+lehota
+bezodkladne
+týmto žiadam
+v opačnom prípade
+príloha: doklad
+vybavenie
 
 [NORMAL - list]
 Vážený pán vedúci, týmto podávam sťažnosť na práčku značky XY.

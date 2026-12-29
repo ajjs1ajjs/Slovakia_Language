@@ -2,12 +2,18 @@ LEKCIA 303 — Práca: porady / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-porada. [пауза] porada.
-návrh. [пауза] návrh.
-zápisnica. [пауза] zápisnica.
-termín. [пауза] termín.
-Navrhujem odsunúť deadline.
-Môžem vás prerušiť?
+porada
+návrh
+zápisnica
+termín
+úloha
+zodpovednosť
+navrhnúť
+prerušiť
+súhlasiť s návrhom
+odsunúť
+vedenie
+efektívny
 
 [NORMAL]
 — Začnime poradu. Prvý bod je nový termín projektu.

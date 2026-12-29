@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Výstava. Predstavenie. Umelec. Umelkyňa. Dielo. Dojem.",
+   "text": "výstava",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Pôsobivý. Divadlo. Koncert. Vstupenka. Recenzia.",
+   "text": "predstavenie",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Nadchnúť. Sklamať.",
+   "text": "umelec, umelkyňa",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "dielo",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "dojem",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "pôsobivý",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "divadlo",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "koncert",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "vstupenka",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "recenzia",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "nadchnúť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "sklamať",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

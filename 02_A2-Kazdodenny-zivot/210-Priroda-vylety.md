@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** спланувати вилазку: Татри, озеро, погода, що взяти.
 
 ### 1. FOTO
-`assets/foto/210.jpg` — Високі Татри, озеро Штрбське плесо. Асоціація: `hory` = свобода.
+`assets/foto/210.jpg` — Штрбське плесо та Високі Татри. Асоціація: `hory` = свобода.
 Джерело: Wikimedia Commons, CC BY-SA 4.0 (Rafał Kozubek) — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)

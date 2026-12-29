@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Давати вказівки, інструкції і поради наказовим способом (choď!, povedzte!).
 
 ### 1. FOTO
-`assets/foto/312.jpg` — вчитель показує на дошку, дорожній знак «Poď!». Асоціація: команда/інструкція.
+`assets/foto/312.jpg` — ретро-ілюстрація: вчителька показує на дошку перед класом. Асоціація: команда/інструкція.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| choď! | іди! | [xoc] | ходь | slow-01.mp3 |
-| poď! | ходи сюди! / ходімо! | [poc] | подь | slow-02.mp3 |
-| povedz! / povedzte! | скажи! / скажіть! | [ˈpovɛts] | по́ведз | slow-03.mp3 |
-| urob! / urobte! | зроби! / зробіть! | [ˈurobi] | у́роб | slow-04.mp3 |
-| nehovor! | не кажи! | [ˈnɛɦovor] | не́говор | — |
-| počkaj! | зачекай! | [ˈpotʃkaj] | по́чкай | dialog-03.mp3 |
-| sadni si! | сядь! | [ˈsadɲi si] | са́дні сі | slow-05.mp3 |
-| pomôž! | допоможи! | [ˈpomoːʃ] | по́мож | dialog-01.mp3 |
-| daj pozor! | будь обережний! | [daj ˈpozor] | дай по́зор | dialog-02.mp3 |
-| neboj sa! | не бійся! | [ˈnɛboj sa] | не́бой са | slow-06.mp3 |
-| nechaj tak! | залиш так! | [ˈnɛxaj tak] | не́хай так | dialog-04.mp3 |
-| skús! | спробуй! | [skuːs] | скус | slow-06.mp3 |
+| choď! | іди! | [xoc] | ХОДЬ | slow-01.mp3 |
+| poď! | ходи сюди! / ходімо! | [poc] | ПОДЬ | slow-02.mp3 |
+| povedz! / povedzte! | скажи! / скажіть! | [ˈpovɛts] | ПО-ведз | slow-03.mp3 |
+| urob! / urobte! | зроби! / зробіть! | [ˈurobi] | У-роб | slow-04.mp3 |
+| nehovor! | не кажи! | [ˈnɛɦovor] | НЕ-го-вор | slow-05.mp3 |
+| počkaj! | зачекай! | [ˈpotʃkaj] | ПО-чкай | slow-06.mp3 |
+| sadni si! | сядь! | [ˈsadɲi si] | СА-дні сі | slow-07.mp3 |
+| pomôž! | допоможи! | [ˈpomoːʃ] | ПО-мож | slow-08.mp3 |
+| daj pozor! | будь обережний! | [daj ˈpozor] | дай ПО-зор | slow-09.mp3 |
+| neboj sa! | не бійся! | [ˈnɛboj sa] | НЕ-бой са | slow-10.mp3 |
+| nechaj tak! | залиш так! | [ˈnɛxaj tak] | НЕ-хай так | slow-11.mp3 |
+| skús! | спробуй! | [skuːs] | СКУС | slow-12.mp3 |
 
 ### 3. GRAMATIKA: imperatív — TABUĽKA
 Правило: 2. ос. одн.: основа + -i / нуль; 2. ос. множ.: + -te; zákaz: ne + imperatív.

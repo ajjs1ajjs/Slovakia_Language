@@ -2,9 +2,18 @@ LEKCIA 416 — Regióny a dialekty / Аудіо-скрипт
 Інструкція: трійки západ–spisovne–východ вимовляй разом.
 
 [SLOW]
-Región. Kraj. Nárečie. Dialekt. Západ. Stred. Východ.
-Spisovne. Bryndzové halušky. Salaš. Tatry. Liptov. Šariš.
-Záhorie. Rozumieť. Prízvuk.
+región, kraj
+nárečie, dialekt
+západ, stred, východ
+spisovne
+po bratislavsky
+po východniarsky
+bryndzové halušky
+salaš
+Tatry, Liptov, Šariš
+Záhorie
+rozumieť
+prízvuk
 
 [NORMAL - trojice]
 Nesu — nesiem — nesim.

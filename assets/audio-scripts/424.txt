@@ -2,9 +2,18 @@ LEKCIA 424 — Ekonomika-základy / Аудіо-скрипт
 Інструкція: цифри — королі: повільно, чітко, пауза після суми.
 
 [SLOW]
-Mzda. Hrubá. Čistá. Výplatná páska. Daň. Odvody.
-Inflácia. Hypotéka. Úrok. Účet. Sporenie. Rozpočet.
-Zdražieť. Zlacnieť. Minimálna mzda. Brigáda. Dôchodok.
+mzda
+výplatná páska
+daň, odvody
+inflácia
+hypotéka
+úrok
+účet, sporenie
+rozpočet
+zdražieť, zlacnieť
+minimálna mzda
+brigáda, TPP
+dôchodok
 
 [NORMAL]
 — Hrubá mzda je 1500 eur, čistá asi 1150 po odvodoch.

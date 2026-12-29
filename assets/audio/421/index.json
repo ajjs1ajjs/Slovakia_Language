@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Letenka. Spiatočná. Ubytovanie. Cestovné poistenie.",
+   "text": "letenka, spiatočná",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Pas. Vízum. Odlet. Prílet. Prestup. Zážitok.",
+   "text": "ubytovanie",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Pamiatky. Sprievodca. Meškanie. Zrušiť. Presunúť.",
+   "text": "cestovné poistenie",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "pas, vízum",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "odlet, prílet",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "prestup",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "zážitok",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "pamiatky",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "sprievodca",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "meškanie",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "zrušiť, presunúť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "all inclusive",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

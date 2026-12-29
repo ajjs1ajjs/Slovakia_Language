@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Esej. Úvod. Hlavná časť. Protiargument. Záver. Téma.",
+   "text": "esej",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Tvrdenie. Príkladom je. Na záver. Podľa štatistík.",
+   "text": "úvod",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Som presvedčený. Rozsah.",
+   "text": "hlavná časť",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "protiargument",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "záver",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "téma",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "tvrdenie",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "príkladom je",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "na záver",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "podľa štatistík",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "som presvedčený",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "rozsah",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

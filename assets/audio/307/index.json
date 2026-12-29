@@ -1,28 +1,52 @@
 {
  "slow": [
   {
-   "text": "správa.",
+   "text": "správa",
    "file": "slow-01.mp3"
   },
   {
-   "text": "zdroj.",
+   "text": "tlač",
    "file": "slow-02.mp3"
   },
   {
-   "text": "hoax.",
+   "text": "spravodajstvo",
    "file": "slow-03.mp3"
   },
   {
-   "text": "moderátor.",
+   "text": "titulka",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Over si zdroj.",
+   "text": "zdroj",
    "file": "slow-05.mp3"
   },
   {
-   "text": "V správach hovorili, že bude pršať.",
+   "text": "overiť informáciu",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "falošná správa",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "reklama",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "vysielať",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "moderátor",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "čítať medzi riadkami",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "verejná mienka",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

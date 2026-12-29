@@ -1,15 +1,18 @@
 LEKCIA 118 — Moje mesto / Аудіо-скрипт
 
 [SLOW]
-Moje mesto.
-Hrad. Rieka. Most.
-Park. Divadlo. Múzeum.
-Páči sa mi park.
-Mám rád moje mesto.
-Nemám rád hluk.
-Je tu hrad.
-Nie je tu metro.
-Vitajte!
+moje mesto, dedina
+hrad, rieka, most
+park, divadlo, múzeum
+páči sa mi, nepáči
+mám rád, nemám rád
+krásny, starý, nový
+je tu, nie je tu
+blízko centra
+ľudia, život
+tichý, hlučný
+bývam tu rok
+vitajte!
 
 [NORMAL]
 — Aké je tvoje mesto?

@@ -2,23 +2,23 @@
 **Úroveň:** A1 | **Cieľ:** забронювати номер, заселитися, спитати про сніданок.
 
 ### 1. FOTO
-`assets/foto/112.jpg` — recepcia hotela, kľúč od izby, posteľ.
+`assets/foto/112.jpg` — хол готелю з диванами та рецепційними меблями. Асоціація: `hotel` = zaselíme sa.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | hotel / recepcia / izba | готель / рецепція / номер | [ˈɦɔtɛl] / [ˈrɛt͡sɛpt͡sija] / [ˈizba] | ГО-тел / РЕ-цеп-ція / ІЗ-ба | slow-01.mp3 |
 | rezervácia / objednať | бронь / замовити | [ˈrɛzɛrvaːt͡sija] / [ˈɔbjɛdnac] | РЕ-зер-ваа-ція / ОБ-єд-наць | slow-02.mp3 |
-| jednolôžková / dvojlôžková | одномісний / двомісний | [ˈjɛdnɔlɔːʃkɔvaː] / [ˈdvɔjlɔːʃkɔvaː] | ЄД-но-лоож-ко-ваа / ДВОЙ-лоож-ко-ваа | — |
-| noc / na dve noci | ніч / на дві ночі | [nɔt͡s] / [na dvɛ ˈnɔt͡si] | ноц / на две НО-ці | slow-03.mp3 |
-| raňajky / v cene | сніданок / включено | [ˈraɲajki] / [f ˈt͡sɛnɛ] | РА-няй-кі / в ЦЕ-не | slow-04.mp3 |
-| kľúč / karta / poschodie | ключ / картка / поверх | [ˈkʎuːt͡ʃ] / [ˈkarta] / [ˈpɔsxɔɟɪɛ] | КЛЮЮЧ / КАР-та / ПО-схо-діе | — |
-| chcem / chceme | хочу / хочемо | [xt͡sɛm] / [ˈxt͡sɛmɛ] | хцем / ХЦЕ-ме | — |
-| môcť / môžem? | могти / чи можна? | [mɔːct͡s] / [ˈmɔːʒɛm] | мооцць / МОО-жем? | — |
-| voľný / obsadený | вільний / зайнятий | [ˈvɔʎniː] / [ˈɔpsaɟɛniː] | ВО-ль-ні / ОП-са-дє-ні | slow-07.mp3 |
-| pas / doklad | паспорт / документ | [pas] / [ˈdɔklat] | пас / ДО-клад | — |
-| koľko stojí noc? | скільки коштує ніч? | [ˈkɔʎkɔ ˈstɔjiː nɔt͡s] | КО-ль-ко СТО-ї ноц? | slow-08.mp3 |
-| odchod / príchod | виїзд / заїзд | [ˈɔtxɔt] / [ˈpriːxɔt] | О-тхот / ПРІІ-хот | — |
+| jednolôžková / dvojlôžková | одномісний / двомісний | [ˈjɛdnɔlɔːʃkɔvaː] / [ˈdvɔjlɔːʃkɔvaː] | ЄД-но-лоож-ко-ваа / ДВОЙ-лоож-ко-ваа | slow-03.mp3 |
+| noc / na dve noci | ніч / на дві ночі | [nɔt͡s] / [na dvɛ ˈnɔt͡si] | ноц / на две НО-ці | slow-04.mp3 |
+| raňajky / v cene | сніданок / включено | [ˈraɲajki] / [f ˈt͡sɛnɛ] | РА-няй-кі / в ЦЕ-не | slow-05.mp3 |
+| kľúč / karta / poschodie | ключ / картка / поверх | [ˈkʎuːt͡ʃ] / [ˈkarta] / [ˈpɔsxɔɟɪɛ] | КЛЮЮЧ / КАР-та / ПО-схо-діе | slow-06.mp3 |
+| chcem / chceme | хочу / хочемо | [xt͡sɛm] / [ˈxt͡sɛmɛ] | хцем / ХЦЕ-ме | slow-07.mp3 |
+| môcť / môžem? | могти / чи можна? | [mɔːct͡s] / [ˈmɔːʒɛm] | мооцць / МОО-жем? | slow-08.mp3 |
+| voľný / obsadený | вільний / зайнятий | [ˈvɔʎniː] / [ˈɔpsaɟɛniː] | ВО-ль-ні / ОП-са-дє-ні | slow-09.mp3 |
+| pas / doklad | паспорт / документ | [pas] / [ˈdɔklat] | пас / ДО-клад | slow-10.mp3 |
+| koľko stojí noc? | скільки коштує ніч? | [ˈkɔʎkɔ ˈstɔjiː nɔt͡s] | КО-ль-ко СТО-ї ноц? | slow-11.mp3 |
+| odchod / príchod | виїзд / заїзд | [ˈɔtxɔt] / [ˈpriːxɔt] | О-тхот / ПРІІ-хот | slow-12.mp3 |
 
 ### 3. GRAMATIKA: **chcieť + môcť** (základy)
 | osoba | chcieť | môcť |

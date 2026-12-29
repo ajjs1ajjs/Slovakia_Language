@@ -2,18 +2,18 @@ LEKCIA 212 — Minulý víkend / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-víkend. [пауза] víkend.
-oddychoval som. [пауза] oddychoval som.
-navštívil som. [пауза] navštívil som.
-stretol som. [пауза] stretol som.
-kúpil som. [пауза] kúpil som.
-varil som. [пауза] varil som.
-pozeral som. [пауза] pozeral som.
-hral som. [пауза] hral som.
-smial som sa. [пауза] smial som sa.
-nikde. nikto.
-spolu. [пауза] spolu.
-skvelý. [пауза] skvelý.
+víkend
+oddychovať — oddychoval som
+navštíviť — navštívil som
+stretnúť — stretol som
+kúpiť — kúpil som
+variť — varil som
+pozerať — pozeral som
+hrať — hral som
+smiať sa — smial som sa
+nikde, nikto
+spolu
+skvelý
 
 [NORMAL]
 — Aký bol tvoj víkend?

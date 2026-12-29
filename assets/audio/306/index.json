@@ -1,28 +1,52 @@
 {
  "slow": [
   {
-   "text": "strava.",
+   "text": "životný štýl",
    "file": "slow-01.mp3"
   },
   {
-   "text": "pohyb.",
+   "text": "strava",
    "file": "slow-02.mp3"
   },
   {
-   "text": "spánok.",
+   "text": "pohyb",
    "file": "slow-03.mp3"
   },
   {
-   "text": "pravidelne.",
+   "text": "spánok",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Mal by si viac oddychovať.",
+   "text": "zlozvyk",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Cítim sa fit.",
+   "text": "prestať fajčiť",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "pravidelne",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "vyvážený",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "stres",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "oddych",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "cvičiť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "cítiť sa fit",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

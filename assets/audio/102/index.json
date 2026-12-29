@@ -1,44 +1,52 @@
 {
  "slow": [
   {
-   "text": "Jedlo. Pitie.",
+   "text": "jedlo, pitie",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Chlieb. Voda.",
+   "text": "chlieb, voda",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Polievka. Mäso.",
+   "text": "polievka, mäso",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Káva. Čaj.",
+   "text": "káva, čaj",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Účet. Menu.",
+   "text": "účet, menu",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Mám. Nemám.",
+   "text": "reštaurácia, čašník",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Chcem. Nechcem.",
+   "text": "mám, nemám",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Prosím si kávu.",
+   "text": "chcem, nechcem",
    "file": "slow-08.mp3"
   },
   {
-   "text": "Prosím si polievku.",
+   "text": "prosím si",
    "file": "slow-09.mp3"
   },
   {
-   "text": "Koľko stojí?",
+   "text": "chutné, studené, teplé",
    "file": "slow-10.mp3"
+  },
+  {
+   "text": "raňajky, obed, večera",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "koľko stojí?",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

@@ -2,12 +2,18 @@ LEKCIA 308 — Kino a divadlo / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-predstavenie. [пауза] predstavenie.
-vstupenka. [пауза] vstupenka.
-titulky. [пауза] titulky.
-herec. [пауза] herec.
-Dva lístky, prosím.
-Odporúčam ti túto komédiu.
+predstavenie
+premietanie
+vstupenka
+rad, sedadlo
+dabing, titulky
+herec, herečka
+dej
+nudný, napínavý
+odporúčať
+vypredané
+prestávka
+tlieskať
 
 [NORMAL]
 — Máte ešte vstupenky na dnešné predstavenie?

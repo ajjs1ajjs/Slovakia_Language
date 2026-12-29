@@ -2,7 +2,7 @@
 **Úroveň:** A1 | **Cieľ:** спитати ціну, порахувати 0–100, купити базові продукти.
 
 ### 1. FOTO
-`assets/foto/103.jpg` — каса супермаркету, цінники в євро, кошик з продуктами.
+`assets/foto/103.jpg` — каси супермаркету з касирами. Асоціація: `pokladňa` = платимо в євро.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
@@ -14,11 +14,11 @@
 | jablko / zemiaky | яблуко / картопля | [ˈjablkɔ] / [ˈzɛmjaki] | Я-бл-ко / ЗЕ-мя-кі | slow-05.mp3 |
 | lacný / drahý | дешевий / дорогий | [ˈlat͡sniː] / [ˈdraɦiː] | ЛА-цні / ДРА-гі | slow-06.mp3 |
 | koľko? / koľko stojí? | скільки? / скільки коштує? | [ˈkɔʎkɔ] / [ˈkɔʎkɔ ˈstɔjiː] | КО-ль-ко / КО-ль-ко СТО-ї? | slow-07.mp3 |
-| kilo / liter / kus | кіло / літр / штука | [ˈkilɔ] / [ˈlitɛr] / [kus] | КІ-ло / ЛІ-тер / кус | — |
-| taška / bloček | пакет / чек | [ˈtaʃka] / [ˈblɔt͡ʃɛk] | ТАШ-ка / БЛО-чек | — |
-| otvorené / zatvorené | відчинено / зачинено | [ˈɔtvɔrɛnɛː] / [ˈzatvɔrɛnɛː] | ОТ-во-ре-нє / ЗА-тво-ре-нє | — |
-| platiť (kartou / hotovosť) | платити (карткою / готівкою) | [ˈplacic] | ПЛА-тіть | — |
-| prosím / ďakujem | будь ласка / дякую | [ˈprosiːm] / [ˈɟakujɛm] | ПРО-сім / ДЯ-ку-єм | — |
+| kilo / liter / kus | кіло / літр / штука | [ˈkilɔ] / [ˈlitɛr] / [kus] | КІ-ло / ЛІ-тер / кус | slow-08.mp3 |
+| taška / bloček | пакет / чек | [ˈtaʃka] / [ˈblɔt͡ʃɛk] | ТАШ-ка / БЛО-чек | slow-09.mp3 |
+| otvorené / zatvorené | відчинено / зачинено | [ˈɔtvɔrɛnɛː] / [ˈzatvɔrɛnɛː] | ОТ-во-ре-нє / ЗА-тво-ре-нє | slow-10.mp3 |
+| platiť (kartou / hotovosť) | платити (карткою / готівкою) | [ˈplacic] | ПЛА-тіть | slow-11.mp3 |
+| prosím / ďakujem | будь ласка / дякую | [ˈprosiːm] / [ˈɟakujɛm] | ПРО-сім / ДЯ-ку-єм | slow-12.mp3 |
 
 ### 3. GRAMATIKA: číslovky 0–100
 0 nula, 1 jeden/jedna/jedno, 2 dva/dve, 3 tri, 4 štyri, 5 päť, 6 šesť, 7 sedem, 8 osem, 9 deväť, 10 desať, 11 jedenásť, 12 dvanásť, 20 dvadsať, 30 tridsať, 50 päťdesiat, 100 sto.

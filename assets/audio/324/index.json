@@ -1,28 +1,52 @@
 {
  "slow": [
   {
-   "text": "účet.",
+   "text": "účet",
    "file": "slow-01.mp3"
   },
   {
-   "text": "úver.",
+   "text": "úver",
    "file": "slow-02.mp3"
   },
   {
-   "text": "úrok.",
+   "text": "úrok",
    "file": "slow-03.mp3"
   },
   {
-   "text": "splátka.",
+   "text": "splátka",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Aký je úrok?",
+   "text": "príjem",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Potrebujem potvrdenie o príjme.",
+   "text": "potvrdenie o príjme",
    "file": "slow-06.mp3"
+  },
+  {
+   "text": "požičať si",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "splácať",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "debetná, kreditná karta",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "trvalý príkaz",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "poplatok",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "schváliť",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

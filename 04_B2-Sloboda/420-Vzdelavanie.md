@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** говорити про školstvo: типи шкіл, skúšky, celoživotné vzdelávanie.
 
 ### 1. FOTO
-`assets/foto/420.jpg` — сучасна словацька школа: діти з планшетами + вчителька. Асоціація: `škola` = systém od škôlky po univerzitu.
+`assets/foto/420.jpg` — чорно-біле фото: діти читають книжки, лежачи на килимі в класі. Асоціація: `škola` = systém od škôlky po univerzitu.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | škôlka | садочок | [ˈʃkɔːlka] | ШКООЛ-ка | slow-01.mp3 |
-| základná škola | початкова школа | [ˈzaːkladnaː] | ЗАА-клад-наа | slow-01.mp3 |
-| stredná škola / gymnázium | середня школа / гімназія | [ˈɡimnaːzɪjum] | ҐІМ-наа-зі-юм | slow-01.mp3 |
-| maturita | ЗНО/матура | [ˈmaturita] | МА-ту-рі-та | slow-01.mp3 |
-| učebný odbor | профіль/спеціальність | [ˈuʧɛbniː ˈɔdbɔr] | У-чеб-нії ОД-бор | slow-02.mp3 |
-| známka | оцінка | [ˈznaːmka] | ЗНААМ-ка | slow-02.mp3 |
-| prepadnúť | провалитись / лишитися на 2-й рік | [ˈprɛpadnuːɟ] | ПРЄ-пад-нууть | slow-02.mp3 |
-| doučovanie | репетиторство | [ˈdɔuʧɔvaɲɪɛ] | ДОУ-чо-ва-нє | slow-02.mp3 |
-| celoživotné vzdelávanie | освіта впродовж життя | [ˈtsɛlɔʒivɔtnɛː ˈvzdɛlaːvaɲɪɛ] | ЦЕ-ло-жі-вот-нєє вздє-лаа-ва-нє | slow-03.mp3 |
-| kurz / školenie | курс / тренінг | [ˈʃkɔlɛɲɪɛ] | ШКО-лє-нє | slow-03.mp3 |
-| riaditeľ / učiteľ | директор / вчитель | [ˈrɪ̯aɟitɛʎ] | РІА-ді-тєль | slow-04.mp3 |
-| vysvedčenie | табель | [ˈvisvɛtʧɛɲɪɛ] | ВІС-вєд-че-нє | slow-04.mp3 |
+| základná škola | початкова школа | [ˈzaːkladnaː] | ЗАА-клад-наа | slow-02.mp3 |
+| stredná škola / gymnázium | середня школа / гімназія | [ˈɡimnaːzɪjum] | ҐІМ-наа-зі-юм | slow-03.mp3 |
+| maturita | ЗНО/матура | [ˈmaturita] | МА-ту-рі-та | slow-04.mp3 |
+| učebný odbor | профіль/спеціальність | [ˈuʧɛbniː ˈɔdbɔr] | У-чеб-нії ОД-бор | slow-05.mp3 |
+| známka | оцінка | [ˈznaːmka] | ЗНААМ-ка | slow-06.mp3 |
+| prepadnúť | провалитись / лишитися на 2-й рік | [ˈprɛpadnuːc] | ПРЄ-пад-нууть | slow-07.mp3 |
+| doučovanie | репетиторство | [ˈdɔuʧɔvaɲɪɛ] | ДОУ-чо-ва-нє | slow-08.mp3 |
+| celoživotné vzdelávanie | освіта впродовж життя | [ˈtsɛlɔʒivɔtnɛː ˈvzdɛlaːvaɲɪɛ] | ЦЕ-ло-жі-вот-нєє вздє-лаа-ва-нє | slow-09.mp3 |
+| kurz / školenie | курс / тренінг | [ˈʃkɔlɛɲɪɛ] | ШКО-лє-нє | slow-10.mp3 |
+| riaditeľ / učiteľ | директор / вчитель | [ˈrɪ̯aɟitɛʎ] | РІА-ді-тєль | slow-11.mp3 |
+| vysvedčenie | табель | [ˈvisvɛtʧɛɲɪɛ] | ВІС-вєд-че-нє | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: účelové vety (aby + kondicionál; na + Acc)
 | Конструкція | Приклад |

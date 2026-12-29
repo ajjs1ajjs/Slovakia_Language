@@ -2,9 +2,18 @@ LEKCIA 413 — Médiá-kritické čítanie / Аудіо-скрипт
 Інструкція: спокійний аналітичний тон.
 
 [SLOW]
-Médium. Médiá. Titulok. Clickbait. Manipulácia. Hoax.
-Overiť fakty. Dôveryhodný. Zaujatý. Emócie. Komentár. Správa.
-Šíriť. Vyvrátiť.
+médium, médiá
+titulok
+clickbait
+manipulácia
+hoax
+overiť fakty
+dôveryhodný
+zaujatý
+emócie vs fakty
+komentár vs správa
+šíriť
+vyvrátiť
 
 [NORMAL]
 Titulok sľubuje šok, ale v texte nie je žiadny zdroj.

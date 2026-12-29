@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Veda. Vedec. Výskum. Objav. Experiment. Pokus.",
+   "text": "veda, vedec",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Hypotéza. Dôkaz. Vzorka. Graf. Trend.",
+   "text": "výskum",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Výrazne. Mierne. Stúpať. Klesať. Zistenie. Publikovať.",
+   "text": "objav",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "experiment, pokus",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "hypotéza",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "dôkaz",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "vzorka",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "graf, trend",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "výrazne, mierne",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "stúpať, klesať",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "zistenie",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "publikovať",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

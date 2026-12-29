@@ -1,36 +1,52 @@
 {
  "slow": [
   {
-   "text": "Som. Si. Je. Sme. Ste. Sú.",
+   "text": "byť: som, si, je",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Mám. Máš. Má.",
+   "text": "mať: mám, máš, má",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Bývam. Cestujem. Pracujem.",
+   "text": "bývať, cestovať, pracovať",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Môj. Moja. Tvoj. Tvoja.",
+   "text": "môj, tvoj, moja, tvoja",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Prosím si kávu.",
+   "text": "kde?, kam?, koľko?",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Nie je ďaleko.",
+   "text": "nie, nie je, nemám",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Nemám čas.",
+   "text": "prosím si, ďakujem",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Páči sa mi mesto.",
+   "text": "chcem, môžem",
    "file": "slow-08.mp3"
+  },
+  {
+   "text": "jeden, dva, päť, desať",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "dnes, zajtra, včera",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "páči sa mi, mám rád",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "dovidenia, teší ma",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

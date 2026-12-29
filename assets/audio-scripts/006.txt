@@ -3,18 +3,18 @@ Voice: ženský (Olena) + mužský/ženský (Jana), 44.1kHz MP3. Pauza 2 s v [SL
 Súbory: 006-01.mp3 ... 006-12.mp3 + 006-dialog.mp3
 
 [SLOW - pomaly, každá fráza 2x]
-volám sa Olena. [pauza] volám sa Olena.
-teší ma. [pauza] teší ma.
-som z Ukrajiny. [pauza] som z Ukrajiny.
-bývam v Bratislave. [pauza] bývam v Bratislave.
-hovorím po slovensky. [pauza] hovorím po slovensky.
-hovorím trochu. [pauza] hovorím trochu.
-rozumiem, nerozumiem.
-odkiaľ ste? odkiaľ si?
-kde bývate? [pauza] kde bývate?
-manžel, manželka.
-deti, rodina.
-pracujem, študujem.
+volám sa
+teší ma
+som z Ukrajiny
+bývam v Bratislave
+hovorím po slovensky
+hovorím trochu
+rozumiem, nerozumiem
+odkiaľ ste?, odkiaľ si?
+kde bývate?
+manžel, manželka
+deti, rodina
+pracujem, študujem
 
 [NORMAL - prirodzené tempo, dialóg Zoznámenie na kurze]
 — Ahoj! Volám sa Jana. A ty?

@@ -2,12 +2,18 @@ LEKCIA 310 — Rodinná oslava / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-oslava. [пауза] oslava.
-gratulovať. [пауза] gratulovať.
-prípitok. [пауза] prípitok.
-torta. [пауза] torta.
-Prajem ti všetko najlepšie!
-Na zdravie!
+oslava
+narodeniny
+gratulovať
+priať
+prípitok
+torta
+sviečka
+pozvánka
+hostiteľ
+usadiť sa
+obslúžiť
+veselo
 
 [NORMAL]
 — Pozývame vás na oslavu v sobotu!

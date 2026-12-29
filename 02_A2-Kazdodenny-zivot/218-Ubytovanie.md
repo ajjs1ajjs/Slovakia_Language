@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** забронювати готель/квартиру, заселитись, повідомити про проблему.
 
 ### 1. FOTO
-`assets/foto/218.jpg` — готельний номер, ліжко. Асоціація: `izba` = ключ + комфорт.
+`assets/foto/218.jpg` — палацова кімната з позолоченим столиком. Асоціація: `ubytovanie` = кімната з характером.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)
@@ -18,7 +18,7 @@
 | prenájom / nájom | оренда / найм | [ˈprɛnaːjɔm] / [ˈnaːjɔm] | ПРЕ-наа-йом / НАА-йом | slow-08.mp3 |
 | majiteľ | власник | [ˈmajitɛʎ] | МА-ї-тель | slow-09.mp3 |
 | kúrenie / teplá voda | опалення / гаряча вода | [ˈkuːrɛɲɪɛ] / [ˈtɛplaː ˈvɔda] | КУУ-ре-ніе / ТЕП-лаа ВО-да | slow-10.mp3 |
-| hluk | шум | [ɦluk] | глук | slow-11.mp3 |
+| hluk | шум | [ɦluk] | ГЛУК | slow-11.mp3 |
 | odhlásiť sa / prihlásiť sa | виселитись / заселитись | [ˈɔdɦlaːsic sa] / [ˈpriɦlaːsic sa] | ОД-глаа-сіць са | slow-12.mp3 |
 
 ### 3. GRAMATIKA: zvratné slovesá úvod — sa (prihlásiť sa, sťahovať sa)

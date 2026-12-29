@@ -1,51 +1,51 @@
 {
  "slow": [
   {
-   "text": "škola.",
+   "text": "škola",
    "file": "slow-01.mp3"
   },
   {
-   "text": "učiť sa. naučiť sa.",
+   "text": "učiť sa, naučiť sa",
    "file": "slow-02.mp3"
   },
   {
-   "text": "hodina. vyučovanie.",
+   "text": "hodina, vyučovanie",
    "file": "slow-03.mp3"
   },
   {
-   "text": "predmet.",
+   "text": "predmet",
    "file": "slow-04.mp3"
   },
   {
-   "text": "domáca úloha.",
+   "text": "domáca úloha",
    "file": "slow-05.mp3"
   },
   {
-   "text": "skúška. test.",
+   "text": "skúška, test",
    "file": "slow-06.mp3"
   },
   {
-   "text": "učiteľ. žiak.",
+   "text": "učiteľ, žiak",
    "file": "slow-07.mp3"
   },
   {
-   "text": "slovenčina.",
+   "text": "slovenčina",
    "file": "slow-08.mp3"
   },
   {
-   "text": "rozumieť.",
+   "text": "rozumieť",
    "file": "slow-09.mp3"
   },
   {
-   "text": "zabudnúť.",
+   "text": "zabudnúť",
    "file": "slow-10.mp3"
   },
   {
-   "text": "opakovať.",
+   "text": "opakovať",
    "file": "slow-11.mp3"
   },
   {
-   "text": "známka.",
+   "text": "známka",
    "file": "slow-12.mp3"
   }
  ],

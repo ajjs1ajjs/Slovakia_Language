@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Zvyk. Kultúrny šok. Tolerancia. Predsudok. Pohostinnosť.",
+   "text": "zvyk",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Dochvíľnosť. Small talk. Privítať. Pripíť si.",
+   "text": "kultúrny šok",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Všetko najlepšie! Na zdravie! Prispôsobiť sa.",
+   "text": "tolerancia",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "predsudok",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "pohostinnosť",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "dochvíľnosť",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "small talk",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "privítať",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "napiť sa, pripiť si",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "Všetko najlepšie!",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "Na zdravie!",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "prispôsobiť sa",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

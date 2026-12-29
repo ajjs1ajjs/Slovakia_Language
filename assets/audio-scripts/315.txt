@@ -2,11 +2,18 @@ LEKCIA 315 — Kompliment a small talk / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-kompliment. [пауза] kompliment.
-mimochodom. [пауза] mimochodom.
-naozaj? [пауза] naozaj?
-Tá farba ti pristane.
-Výborne vyzeráš!
+kompliment
+pochvala
+pristane ti to
+výborne vyzeráš
+mimochodom
+ako sa máš?
+čo nového?
+to ma teší
+naozaj?
+to je milé
+zdvorilosť
+úsmev
 
 [NORMAL]
 — Ahoj! Výborne vyzeráš!

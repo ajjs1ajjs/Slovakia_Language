@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** порівнювати: väčší, lepší, lacnejší ako...
 
 ### 1. FOTO
-`assets/foto/221.jpg` — два будинки: малий і великий. Асоціація: `väčší ako` = порівняння.
+`assets/foto/221.jpg` — довгий двоповерховий будинок з терасами. Асоціація: `väčší ako` = порівнюємо будинки.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)

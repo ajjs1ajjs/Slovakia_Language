@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Обговорювати новини, розрізняти факти і думки, переказувати почуте.
 
 ### 1. FOTO
-`assets/foto/307.jpg` — людина читає новини в телефоні, на фоні телевізор з випуском новин. Асоціація: медіа.
+`assets/foto/307.jpg` — палець гортає новини на смартфоні в темряві. Асоціація: медіа.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| správa | новина, повідомлення | [ˈspraːva] | спра́ва | slow-01.mp3 |
-| tlač | преса | [tlatʃ] | тлач | — |
-| spravodajstvo | випуск новин | [ˈspravodajstvo] | спра́водайство | dialog-05.mp3 |
-| titulka (titulok) | заголовок | [ˈtitulok] | ті́тулок | — |
-| zdroj | джерело | [zdroj] | здрой | slow-02.mp3 |
-| overiť informáciu | перевірити інформацію | [ˈovɛric ˈɪnfɔrmaːt͡sɪ̯u] | о́веріць інфо́рмацію | dialog-03.mp3 |
-| falošná správa (hoax) | фейкова новина | [ˈfaloʃnaː ˈspraːva] | фа́лошна спра́ва | slow-03.mp3 |
-| reklama | реклама | [ˈrɛklama] | ре́клама | — |
-| vysielať | транслювати | [ˈvisi̯ɛlac] | ві́сєлаць | — |
-| moderátor | ведучий | [ˈmodɛraːtor] | мо́дератор | slow-04.mp3 |
-| čítať medzi riadkami | читати між рядками | [ˈtʃiːtac ˈmɛdzi ˈri̯atkami] | чі́таць ме́дзі ря́дкамі | dialog-03.mp3 |
-| verejná mienka | громадська думка | [ˈvɛrɛjnaː ˈmi̯ɛnka] | ве́рейна міє́нка | dialog-04.mp3 |
+| správa | новина, повідомлення | [ˈspraːva] | СПРА-ва | slow-01.mp3 |
+| tlač | преса | [tlatʃ] | ТЛАЧ | slow-02.mp3 |
+| spravodajstvo | випуск новин | [ˈspravodajstvo] | СПРА-во-да-йство | slow-03.mp3 |
+| titulka (titulok) | заголовок | [ˈtitulok] | ТІ-ту-лок | slow-04.mp3 |
+| zdroj | джерело | [zdroj] | ЗДРОЙ | slow-05.mp3 |
+| overiť informáciu | перевірити інформацію | [ˈovɛric ˈɪnfɔrmaːt͡sɪ̯u] | О-ве-ріць і-НФО-рма-ці-ю | slow-06.mp3 |
+| falošná správa (hoax) | фейкова новина | [ˈfaloʃnaː ˈspraːva] | ФА-ло-шна СПРА-ва | slow-07.mp3 |
+| reklama | реклама | [ˈrɛklama] | РЕ-кла-ма | slow-08.mp3 |
+| vysielať | транслювати | [ˈvisi̯ɛlac] | ВІ-сє-лаць | slow-09.mp3 |
+| moderátor | ведучий | [ˈmodɛraːtor] | МО-де-ра-тор | slow-10.mp3 |
+| čítať medzi riadkami | читати між рядками | [ˈtʃiːtac ˈmɛdzi ˈri̯atkami] | ЧІ-таць МЕ-дзі РЯ-дка-мі | slow-11.mp3 |
+| verejná mienka | громадська думка | [ˈvɛrɛjnaː ˈmi̯ɛnka] | ВЕ-ре-йна мі-Є-нка | slow-12.mp3 |
 
 ### 3. GRAMATIKA: nepriama reč — «povedal, že...» (časová zhoda, základy)
 Правило: переказ без зміни часу для загальних фактів; minulý čas для минулих подій.

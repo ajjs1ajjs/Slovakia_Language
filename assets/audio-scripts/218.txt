@@ -2,18 +2,18 @@ LEKCIA 218 — Ubytovanie / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-ubytovanie. [пауза] ubytovanie.
-hotel. penzión.
-izba. posteľ.
-rezervácia. [пауза] rezervácia.
-recepcia. kľúč.
-raňajky v cene. [пауза] raňajky v cene.
-sprcha. uterák.
-prenájom. nájom.
-majiteľ. [пауза] majiteľ.
-kúrenie. teplá voda.
-hluk. [пауза] hluk.
-odhlásiť sa. prihlásiť sa.
+ubytovanie
+hotel, penzión
+izba, posteľ
+rezervácia
+recepcia, kľúč
+raňajky v cene
+sprcha, uterák
+prenájom, nájom
+majiteľ
+kúrenie, teplá voda
+hluk
+odhlásiť sa, prihlásiť sa
 
 [NORMAL]
 — Dobrý deň, mám rezerváciu na meno Koval.

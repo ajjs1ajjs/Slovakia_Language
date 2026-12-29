@@ -2,8 +2,18 @@ LEKCIA 404 — Správy neutrálne / Аудіо-скрипт
 Інструкція: дикторський рівний тон, БЕЗ емоцій. Пауза 2 сек.
 
 [SLOW]
-Správa. Udalosť. Zdroj. Overiť. Podľa zdroja. Nestranný.
-Došlo k. Účastníci. Škoda. Svedok. Tlačová správa. Zverejniť.
+správa
+udalosť
+zdroj
+overiť
+podľa zdroja
+nestranný
+došlo k
+účastníci
+škoda
+svedok
+tlačová správa
+zverejniť
 
 [NORMAL - neutrálna správa]
 Včera večer došlo v Bratislave k dopravnej nehode dvoch osobných áut.

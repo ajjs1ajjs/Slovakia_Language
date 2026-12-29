@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** орієнтуватись у základoch práva: pobyt, práca, zmluvy; знати, kam sa obrátiť.
 
 ### 1. FOTO
-`assets/foto/423.jpg` — будівля суду зі стовпами + ваги Феміди. Асоціація: `právo` = pravidlá, čo chránia.
+`assets/foto/423.jpg` — статуетка Феміди з вагами. Асоціація: `právo` = pravidlá, čo chránia.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | právo / povinnosť | право / обов'язок | [ˈpraːvɔ] | ПРАА-во | slow-01.mp3 |
-| zákon | закон | [ˈzaːkɔn] | ЗАА-кон | slow-01.mp3 |
-| pobyt (prechodný/trvalý) | проживання | [ˈpɔbit] | ПО-біт | — |
-| povolenie | дозвіл | [ˈpɔvɔlɛɲɪɛ] | ПО-во-лє-нє | slow-01.mp3 |
-| zmluva | договір | [ˈzmluva] | ЗМЛУ-ва | slow-01.mp3 |
-| nájom / podnájom | оренда / суборенда | [ˈnaːjɔm] | НАА-йом | slow-02.mp3 |
-| výpoveď | заява про звільнення | [ˈviːpɔvɛɟ] | ВІІ-по-вєдь | slow-02.mp3 |
-| pokuta | штраф | [ˈpɔkuta] | ПО-ку-та | slow-02.mp3 |
-| odvolať sa | оскаржити | [ˈɔdvɔlaɟ sa] | ОД-во-ладь са | slow-02.mp3 |
-| bezplatná právna pomoc | безоплатна правова допомога | [ˈbɛsplatnaː ˈpraːvnaː ˈpɔmɔts] | БЄС-плат-наа ПРААВ-наа ПО-моц | slow-03.mp3 |
-| úrad / cudzinecká polícia | установа / міграційна поліція | [ˈtsudzɪnɛtskaː ˈpɔliːtsɪja] | ЦУ-дзі-нєц-каа по-ліі-ці-я | slow-03.mp3 |
-| platiť dane | платити податки | [ˈdaɲɛ] | ДА-нє | — |
+| zákon | закон | [ˈzaːkɔn] | ЗАА-кон | slow-02.mp3 |
+| pobyt (prechodný/trvalý) | проживання | [ˈpɔbit] ([ˈprɛxɔdniː] / [ˈtrvaliː]) | ПО-біт | slow-03.mp3 |
+| povolenie | дозвіл | [ˈpɔvɔlɛɲɪɛ] | ПО-во-лє-нє | slow-04.mp3 |
+| zmluva | договір | [ˈzmluva] | ЗМЛУ-ва | slow-05.mp3 |
+| nájom / podnájom | оренда / суборенда | [ˈnaːjɔm] | НАА-йом | slow-06.mp3 |
+| výpoveď | заява про звільнення | [ˈviːpɔvɛc] | ВІІ-по-вєдь | slow-07.mp3 |
+| pokuta | штраф | [ˈpɔkuta] | ПО-ку-та | slow-08.mp3 |
+| odvolať sa | оскаржити | [ˈɔdvɔlac sa] | ОД-во-ладь са | slow-09.mp3 |
+| bezplatná právna pomoc | безоплатна правова допомога | [ˈbɛsplatnaː ˈpraːvnaː ˈpɔmɔts] | БЄС-плат-наа ПРААВ-наа ПО-моц | slow-10.mp3 |
+| úrad / cudzinecká polícia | установа / міграційна поліція | [ˈtsudzɪnɛtskaː ˈpɔliːtsɪja] | ЦУ-дзі-нєц-каа по-ліі-ці-я | slow-11.mp3 |
+| platiť dane | платити податки | [ˈdaɲɛ] | ДА-нє | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: mať povinnosť / mať právo + infinitív; zákazové konštrukcie
 | Конструкція | Приклад |
@@ -26,7 +26,7 @@
 | Mať právo na... | Máte právo na odvolanie. |
 | Mať povinnosť... | Máte povinnosť nahlásiť pobyt. |
 | Je zakázané... | Je zakázané pracovať bez povolenia. |
-1. Cudzinec má povinnosť nahlásiť zmenu adresy do 5 dní. [ˈpɔvinnɔsɟ] — Іноземець зобов'язаний повідомити про зміну адреси за 5 днів.
+1. Cudzinec má povinnosť nahlásiť zmenu adresy do 5 dní. [ˈpɔvinnɔsc] — Іноземець зобов'язаний повідомити про зміну адреси за 5 днів.
 2. Zamestnanec má právo na výpoveď s dvojtýždňovou lehotou. — Працівник має право на звільнення з двотижневим строком.
 3. Je zakázané šoférovať bez vodičáku, pokuta je vysoká. [ˈzakaːzanɛː] — Заборонено їздити без прав, штраф високий.
 

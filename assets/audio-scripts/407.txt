@@ -2,10 +2,18 @@ LEKCIA 407 — Idiomy-2 / Аудіо-скрипт
 Інструкція: кожна ідіома одним блоком; потренуй srdce/prsty.
 
 [SLOW]
-Mať dlhé prsty. Mať oči všade. Pustiť si hubu na špacír.
-Držať jazyk za zubami. Mať srdce na jazyku. Brať na ľahkú váhu.
-Hodiť za hlavu. Mať v malíčku. Stáť nohami na zemi.
-Sedieť na dvoch stoličkách. Otvoriť oči. Z ruky do ruky.
+mať dlhé prsty
+mať oči všade
+pustiť si hubu na špacír
+držať jazyk za zubami
+mať srdce na jazyku
+brať niečo na ľahkú váhu
+hodiť niečo za hlavu
+mať niečo v malíčku
+stáť nohami na zemi
+sedieť na dvoch stoličkách
+otvoriť niekomu oči
+ísť z ruky do ruky
 
 [NORMAL]
 — Radšej drž jazyk za zubami, nepúšťaj hubu na špacír.

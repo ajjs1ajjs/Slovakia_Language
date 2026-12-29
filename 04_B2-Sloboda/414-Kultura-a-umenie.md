@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** говорити про культуру: виставки, театр, музика; висловити враження й оцінку.
 
 ### 1. FOTO
-`assets/foto/414.jpg` — Словацька національна галерея, відвідувачі перед великою картиною. Асоціація: `umenie` = враження + інтерпретація.
+`assets/foto/414.jpg` — танцівниця в традиційному вбранні з музичним інструментом. Асоціація: `umenie` = враження + інтерпретація.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | výstava | виставка | [ˈviːstava] | ВІІС-та-ва | slow-01.mp3 |
-| predstavenie | вистава | [ˈprɛdstavɛɲɪɛ] | ПРЄД-ста-вє-нє | slow-01.mp3 |
-| umelec / umelkyňa | митець / мисткиня | [ˈumɛlɛts] | У-мє-лєц | slow-01.mp3 |
-| dielo | твір | [ˈdɪ̯ɛlɔ] | ДІЄ-ло | slow-01.mp3 |
-| dojem | враження | [ˈdɔjɛm] | ДО-єм | slow-01.mp3 |
-| pôsobivý | вражаючий | [ˈpɔːsɔbiviː] | ПОО-со-бі-вій | slow-02.mp3 |
-| divadlo | театр | [ˈɟivadlɔ] | ДІ-вад-ло | slow-02.mp3 |
-| koncert | концерт | [ˈkɔntsɛrt] | КОН-церт | slow-02.mp3 |
-| vstupenka | квиток | [ˈfstupɛnka] | ФСТУ-пєн-ка | slow-02.mp3 |
-| recenzia | рецензія | [ˈrɛtsɛnzɪja] | РЄ-цен-зі-я | slow-02.mp3 |
-| nadchnúť | захопити | [ˈnatxnuːɟ] | НАД-хнууть | slow-03.mp3 |
-| sklamať | розчарувати | [ˈsklamaɟ] | СКЛА-мадь | slow-03.mp3 |
+| predstavenie | вистава | [ˈprɛdstavɛɲɪɛ] | ПРЄД-ста-вє-нє | slow-02.mp3 |
+| umelec / umelkyňa | митець / мисткиня | [ˈumɛlɛts] | У-мє-лєц | slow-03.mp3 |
+| dielo | твір | [ˈdɪ̯ɛlɔ] | ДІЄ-ло | slow-04.mp3 |
+| dojem | враження | [ˈdɔjɛm] | ДО-єм | slow-05.mp3 |
+| pôsobivý | вражаючий | [ˈpɔːsɔbiviː] | ПОО-со-бі-вій | slow-06.mp3 |
+| divadlo | театр | [ˈɟivadlɔ] | ДІ-вад-ло | slow-07.mp3 |
+| koncert | концерт | [ˈkɔntsɛrt] | КОН-церт | slow-08.mp3 |
+| vstupenka | квиток | [ˈfstupɛnka] | ФСТУ-пєн-ка | slow-09.mp3 |
+| recenzia | рецензія | [ˈrɛtsɛnzɪja] | РЄ-цен-зі-я | slow-10.mp3 |
+| nadchnúť | захопити | [ˈnatxnuːc] | НАД-хнууть | slow-11.mp3 |
+| sklamať | розчарувати | [ˈsklamac] | СКЛА-мадь | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: vyjadrenie dojmu (slovesá + vedľajšie vety)
 | Шаблон | Приклад |

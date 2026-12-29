@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Написати есе 120–150 слів «Môj názor»: вступ, 2 аргументи, висновок.
 
 ### 1. FOTO
-`assets/foto/329.jpg` — рука пише есе в зошиті, ноутбук поруч. Асоціація: письмова робота.
+`assets/foto/329.jpg` — рука пише ручкою в зошиті. Асоціація: письмова робота.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| úvod | вступ | [ˈuːvod] | у́вод | slow-01.mp3 |
-| jadro | основна частина | [ˈjadro] | я́дро | slow-02.mp3 |
-| záver | висновок | [ˈzaːvɛr] | за́вер | slow-03.mp3 |
-| argument pre/proti | аргумент за/проти | [ˈargument] | а́ргумент | — |
-| podľa môjho názoru | на мою думку | [ˈpodʎa ˈmoːɦo] | по́для мо́го | slow-04.mp3 |
-| na jednej strane | з одного боку | [na ˈjɛdnɛj ˈstraɲɛ] | на є́дней стра́нє | dialog-03.mp3 |
-| na druhej strane | з іншого боку | [na ˈdruɦɛj] | на дру́гей | dialog-04.mp3 |
-| som presvedčený/á | я переконаний/а | [som ˈprɛsvɛtʃɛniː] | сом пре-све́дчені | — |
-| zhrnuté a podčiarknuté | підсумовуючи | [ˈzxrnutɛː] | згрну́те | slow-05.mp3 |
-| príkladom je | прикладом є | [ˈpriːkladom jɛ] | прі́кладом є | — |
-| nevýhoda / výhoda | недолік / перевага | [ˈnɛviːɦoda] | не́вігода | — |
-| počet slov | кількість слів | [ˈpotʃɛt slof] | по́чет слов | — |
+| úvod | вступ | [ˈuːvod] | У-вод | slow-01.mp3 |
+| jadro | основна частина | [ˈjadro] | Я-дро | slow-02.mp3 |
+| záver | висновок | [ˈzaːvɛr] | ЗА-вер | slow-03.mp3 |
+| argument pre/proti | аргумент за/проти | [ˈargument] | А-ргу-мент | slow-04.mp3 |
+| podľa môjho názoru | на мою думку | [ˈpodʎa ˈmoːɦo] | ПО-для МО-го | slow-05.mp3 |
+| na jednej strane | з одного боку | [na ˈjɛdnɛj ˈstraɲɛ] | на Є-дней СТРА-нє | slow-06.mp3 |
+| na druhej strane | з іншого боку | [na ˈdruɦɛj] | на ДРУ-гей | slow-07.mp3 |
+| som presvedčený/á | я переконаний/а | [som ˈprɛsvɛtʃɛniː] | сом пре-СВЕ-дче-ні | slow-08.mp3 |
+| zhrnuté a podčiarknuté | підсумовуючи | [ˈzɦr̩nutɛː] | ЗГРНУ-те | slow-09.mp3 |
+| príkladom je | прикладом є | [ˈpriːkladom jɛ] | ПРІ-кла-дом є | slow-10.mp3 |
+| nevýhoda / výhoda | недолік / перевага | [ˈnɛviːɦoda] | НЕ-ві-го-да | slow-11.mp3 |
+| počet slov | кількість слів | [ˈpotʃɛt slof] | ПО-чет слов | slow-12.mp3 |
 
 ### 3. GRAMATIKA: štruktúra eseje + konektory
 Правило: есе B1 = 3 частини + конектори.

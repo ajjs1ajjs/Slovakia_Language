@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Dejiny. Veľká Morava. Kráľovstvo. Vzniknúť. Samostatnosť.",
+   "text": "dejiny",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Československo. Rozdelenie. EÚ. Euro. Povstanie. Pamiatka.",
+   "text": "Veľká Morava",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Vládnuť. Patriť k.",
+   "text": "kráľovstvo",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "vzniknúť",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "samostatnosť",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "Československo",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "rozdelenie",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "EÚ a euro",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "povstanie",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "pamiatka",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "vládnuť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "patriť k",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

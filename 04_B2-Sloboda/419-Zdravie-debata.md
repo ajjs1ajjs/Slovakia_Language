@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** дискутувати про здоров'я: prevencia vs liečba, očkovanie, stres.
 
 ### 1. FOTO
-`assets/foto/419.jpg` — бігун у парку на світанку vs людина з фастфудом на дивані. Асоціація: `voľba` = щоденні маленькі рішення.
+`assets/foto/419.jpg` — плакат проти куріння. Асоціація: `voľba` = щоденні маленькі рішення.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | prevencia | профілактика | [ˈprɛvɛntsɪja] | ПРЄ-вєн-ці-я | slow-01.mp3 |
-| liečba | лікування | [ˈlɪ̯ɛʧba] | ЛІЄЧ-ба | slow-01.mp3 |
-| očkovanie | вакцинація | [ˈɔʧkɔvaɲɪɛ] | ОЧ-ко-ва-нє | slow-01.mp3 |
-| imunita | імунітет | [ˈimunita] | І-му-ні-та | slow-01.mp3 |
-| stres / vyhorenie | стрес / вигорання | [ˈstrɛs] | СТРЕС | slow-01.mp3 |
-| spánok | сон | [ˈspaːnɔk] | СПАА-нок | slow-02.mp3 |
-| strava | харчування | [ˈstrava] | СТРА-ва | slow-02.mp3 |
-| pohyb | рух | [ˈpɔɦip] | ПО-гіб | slow-02.mp3 |
-| diagnóza | діагноз | [ˈdɪ̯aɡnɔːza] | ДІ-а-ґноо-за | slow-02.mp3 |
-| vedľajšie účinky | побічні ефекти | [ˈvɛdʎajʃɪ̯ɛ ˈuːʧinki] | ВЄД-ляй-шє УУ-чін-кі | slow-02.mp3 |
-| pohotovosť | невідкладна допомога | [ˈpɔɦɔtɔvɔsɟ] | ПО-го-то-вость | slow-03.mp3 |
-| práceneschopnosť (PN) | лікарняний | [ˈpraːtsɛnɛsxɔpnɔsɟ] | ПРАА-це-нє-схоп-ность | — |
+| liečba | лікування | [ˈlɪ̯ɛʧba] | ЛІЄЧ-ба | slow-02.mp3 |
+| očkovanie | вакцинація | [ˈɔʧkɔvaɲɪɛ] | ОЧ-ко-ва-нє | slow-03.mp3 |
+| imunita | імунітет | [ˈimunita] | І-му-ні-та | slow-04.mp3 |
+| stres / vyhorenie | стрес / вигорання | [ˈstrɛs] | СТРЕС | slow-05.mp3 |
+| spánok | сон | [ˈspaːnɔk] | СПАА-нок | slow-06.mp3 |
+| strava | харчування | [ˈstrava] | СТРА-ва | slow-07.mp3 |
+| pohyb | рух | [ˈpɔɦip] | ПО-гіб | slow-08.mp3 |
+| diagnóza | діагноз | [ˈdɪ̯aɡnɔːza] | ДІ-а-ґноо-за | slow-09.mp3 |
+| vedľajšie účinky | побічні ефекти | [ˈvɛdʎajʃɪ̯ɛ ˈuːʧinki] | ВЄД-ляй-шє УУ-чін-кі | slow-10.mp3 |
+| pohotovosť | невідкладна допомога | [ˈpɔɦɔtɔvɔsc] | ПО-го-то-вость | slow-11.mp3 |
+| práceneschopnosť (PN) | лікарняний | [ˈpraːtsɛnɛsxɔpnɔsc] | ПРАА-це-нє-схоп-ность | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: rozkaz + zákaz v zdravotníckych odporúčaniach
 | Форма | Приклад |
@@ -26,7 +26,7 @@
 | Odporúčanie | Mali by ste spať 8 hodín. |
 | Rozkaz (lekár) | Užívajte lieky dvakrát denne! |
 | Zákaz | Nefajčite a nepite alkohol! |
-1. Mali by ste obmedziť cukor a pridať pohyb. [ˈɔbmɛdziɟ] — Вам слід обмежити цукор і додати рух.
+1. Mali by ste obmedziť cukor a pridať pohyb. [ˈɔbmɛdzic] — Вам слід обмежити цукор і додати рух.
 2. Neodkladajte preventívnu prehliadku! [ˈnɛɔdkladajtɛ] — Не відкладайте профілактичний огляд!
 3. Ak máte teplotu nad 38, volajte lekára. [ˈtɛplɔtu] — Якщо температура понад 38 — телефонуйте лікарю.
 

@@ -1,16 +1,52 @@
 {
  "slow": [
   {
-   "text": "Vysoká škola. Prednáška. Seminár. Skúška. Zápočet.",
+   "text": "vysoká škola",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Bakalárka. Diplomovka. Štipendium. Prihláška.",
+   "text": "prednáška",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Študijné oddelenie. Internát. Vedúci práce. Obhájiť.",
+   "text": "seminár",
    "file": "slow-03.mp3"
+  },
+  {
+   "text": "skúška",
+   "file": "slow-04.mp3"
+  },
+  {
+   "text": "zápočet",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "bakalárka, diplomovka",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "štipendium",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "prihláška",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "študijné oddelenie",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "ubytovňa, internát",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "vedúci práce",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "obhájiť",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

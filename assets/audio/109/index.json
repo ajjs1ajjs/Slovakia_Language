@@ -1,36 +1,52 @@
 {
  "slow": [
   {
-   "text": "Telo. Hlava. Ruka. Noha.",
+   "text": "telo, hlava, ruka",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Bolí ma hlava.",
+   "text": "noha, oko, zub",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Bolí ma zub.",
+   "text": "bolí ma",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Lekár. Nemocnica. Liek.",
+   "text": "lekár, nemocnica, liek",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Mám teplotu.",
+   "text": "teplota, chrípka, bolesť",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Som chorý.",
+   "text": "som chorý, som zdravý",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Potrebujem lekára.",
+   "text": "pomôcť, pomôžte!",
    "file": "slow-07.mp3"
   },
   {
-   "text": "Pomôžte!",
+   "text": "mám, nemám",
    "file": "slow-08.mp3"
+  },
+  {
+   "text": "kde vás bolí?",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "potrebujem lekára",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "sanitka, pohotovosť",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "oddych, spať",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

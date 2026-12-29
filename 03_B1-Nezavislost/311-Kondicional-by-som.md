@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Утворювати і вживати kondicionál (by som, by si...) для бажань і ввічливих прохань.
 
 ### 1. FOTO
-`assets/foto/311.jpg` — людина мрійливо дивиться у вікно, хмара мрій «keby...». Асоціація: бажання і умови.
+`assets/foto/311.jpg` — людина дивиться у вікно. Асоціація: бажання і умови.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| keby | якби | [ˈkɛbi] | ке́бі | slow-01.mp3 |
-| chcel by som | я хотів би | [ˈxtsɛl bi som] | хцел бі сом | slow-02.mp3 |
-| išiel by som | я пішов би | [ˈiʃi̯ɛl bi som] | і́шієл бі сом | slow-03.mp3 |
-| bol by som | я був би | [bol bi som] | бол бі сом | — |
-| dala by som | я дала б | [ˈdala bi som] | да́ла бі сом | — |
-| mohli by ste | ви могли б | [ˈmoɦli bi stɛ] | мо́глі бі сте | slow-04.mp3 |
-| rád by som | я радо б / хотів би | [ˈraːd bi som] | ра́д бі сом | dialog-03.mp3 |
-| podmienka | умова | [ˈpodmi̯ɛnka] | по́дмієнка | — |
-| želanie | бажання | [ˈʒɛlaɲi̯ɛ] | же́ланіє | — |
-| zdvorilá prosba | ввічливе прохання | [ˈzdvorilaː ˈprozba] | здво́ріла про́зба | — |
-| inak | інакше | [ˈinak] | і́нак | — |
-| ináč by | інакше б | [ˈinaːtʃ bi] | і́нач бі | — |
+| keby | якби | [ˈkɛbi] | КЕ-бі | slow-01.mp3 |
+| chcel by som | я хотів би | [ˈxtsɛl bi som] | ХЦЕЛ БІ СОМ | slow-02.mp3 |
+| išiel by som | я пішов би | [ˈiʃi̯ɛl bi som] | І-ші-єл бі сом | slow-03.mp3 |
+| bol by som | я був би | [bol bi som] | БОЛ БІ СОМ | slow-04.mp3 |
+| dala by som | я дала б | [ˈdala bi som] | ДА-ла бі сом | slow-05.mp3 |
+| mohli by ste | ви могли б | [ˈmoɦli bi stɛ] | МО-глі бі сте | slow-06.mp3 |
+| rád by som | я радо б / хотів би | [ˈraːd bi som] | РАД бі сом | slow-07.mp3 |
+| podmienka | умова | [ˈpodmi̯ɛnka] | ПО-дмі-є-нка | slow-08.mp3 |
+| želanie | бажання | [ˈʒɛlaɲi̯ɛ] | ЖЕ-ла-ні-є | slow-09.mp3 |
+| zdvorilá prosba | ввічливе прохання | [ˈzdvorilaː ˈprozba] | ЗДВО-рі-ла ПРО-зба | slow-10.mp3 |
+| inak | інакше | [ˈinak] | І-нак | slow-11.mp3 |
+| ináč by | інакше б | [ˈinaːtʃ bi] | І-нач бі | slow-12.mp3 |
 
 ### 3. GRAMATIKA: kondicionál prítomný — TABUĽKA
 Правило: **minulé príčestie (l-ové) + by**: bol by som, robila by si...
@@ -39,7 +39,7 @@
 ### 4. DIALÓG / TEXT (9 реплік)
 1. **Olena:** Čo by si robil, keby si mal voľný týždeň? → UA: Що б ти робив, якби мав вільний тиждень?
 2. **Peter:** Išiel by som do Tatier. A ty? / IPA: [ˈiʃi̯ɛl bi som] → UA: Я поїхав би в Татри. А ти?
-3. **Olena:** Ja by som išla k moru, chcelo by ma slnko. → UA: А я поїхала б до моря, мені хотілося б сонця.
+3. **Olena:** Ja by som išla k moru, chcela by som slnko. → UA: А я поїхала б до моря, хотіла б сонця.
 4. **Peter:** Keby sme išli spolu, bolo by veselo. → UA: Якби ми поїхали разом, було б весело.
 5. **Olena:** Rád by som... teda rada by som! / IPA: [ˈrada bi som] → UA: Я радо б... тобто рада б!
 6. **Peter:** Mohli by ste nám poradiť dobrý hotel? (na recepcii) → UA: Ви могли б нам порадити хороший готель?

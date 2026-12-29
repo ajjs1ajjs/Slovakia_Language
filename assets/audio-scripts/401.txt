@@ -2,9 +2,18 @@ LEKCIA 401 — Diskusia a argumenty / Аудіо-скрипт (TTS або дик
 Інструкція: записати ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW - повільно, по складах]
-Názor. Argument. Súhlasiť. Nesúhlasiť. Presvedčiť. Dôkaz.
-Hľadisko. Na jednej strane. Na druhej strane. Podľa mňa.
-Dovoliť si tvrdiť. Kompromis.
+názor
+argument
+súhlasiť
+nesúhlasiť
+presvedčiť
+dôkaz
+hľadisko
+na jednej strane
+na druhej strane
+podľa mňa
+dovoliť si tvrdiť
+kompromis
 
 [NORMAL - нормальний темп, дискусія]
 — Podľa mňa by firma mala ponechať home office.

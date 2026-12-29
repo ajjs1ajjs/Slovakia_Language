@@ -2,13 +2,13 @@
 **Úroveň:** A2 | **Cieľ:** купити квиток, знайти платформу, запитати про пересадку.
 
 ### 1. FOTO
-`assets/foto/217.jpg` — потяг на вокзалі, табло. Асоціація: `vlak` = колія + час.
+`assets/foto/217.jpg` — порожній вагон потяга з рядами сидінь. Асоціація: `vlak` = місце біля вікна.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| vlak | потяг | [vlak] | влак | slow-01.mp3 |
+| vlak | потяг | [vlak] | ВЛАК | slow-01.mp3 |
 | stanica / nástupište | вокзал / платформа | [ˈstaɲitsa] / [ˈnaːstupiʃcɛ] | СТА-ні-ца / НАА-сту-піш-тье | slow-02.mp3 |
 | lístok / spiatočný | квиток / зворотний | [ˈliːstɔk] / [ˈspɪatɔtʃniː] | ЛІІ-сток / СПІА-точ-ні | slow-03.mp3 |
 | cestovný poriadok | розклад | [ˈtsɛstɔvniː ˈpɔrɪadɔk] | ЦЕ-стов-ні ПО-ріа-док | slow-04.mp3 |

@@ -2,23 +2,23 @@
 **Úroveň:** B2 | **Cieľ:** дискутувати про екологію: аргументи za/proti, dáta, návrhy riešení.
 
 ### 1. FOTO
-`assets/foto/417.jpg` — Татри: чистий ліс vs пластикове сміття на стежці. Асоціація: `príroda` = вибір кожного дня.
+`assets/foto/417.jpg` — сонячна стежка в густому лісі. Асоціація: `príroda` = вибір кожного дня.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA (ключові) | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | prostredie | середовище | [ˈprɔstrɛɟɪ̯ɛ] | ПРО-стрє-дє | slow-01.mp3 |
-| znečistenie | забруднення | [ˈznɛʧistɛɲɪɛ] | ЗНЄ-чіс-тє-нє | slow-01.mp3 |
-| triediť odpad | сортувати сміття | [ˈtrɪ̯ɛɟiɟ ˈɔtpat] | ТРІЄ-діть ОД-пад | slow-01.mp3 |
-| recyklovať | переробляти | [ˈrɛtsiklɔvaɟ] | РЄ-цик-ло-вадь | slow-01.mp3 |
-| klimatická zmena | зміна клімату | [ˈklimatitskaː ˈzmɛna] | КЛІ-ма-тіц-каа змє-на | slow-02.mp3 |
-| obnoviteľný zdroj | відновлюване джерело | [ˈɔbnɔvitɛʎniː] | ОБ-но-ві-тєл-ніі | slow-02.mp3 |
-| uhlíková stopa | вуглецевий слід | [ˈuɦliːkɔvaː ˈstɔpa] | У-глії-ко-ваа СТО-па | slow-02.mp3 |
-| ochrana prírody | охорона природи | [ˈɔɦrana] | О-гра-на | slow-03.mp3 |
-| národný park (TANAP) | нацпарк | [ˈnaːrɔdniː ˈpark] | НАА-род-ніі парк | — |
-| zakázať / obmedziť | заборонити / обмежити | [ˈzakaːzaɟ] | ЗА-каа-задь | slow-03.mp3 |
-| dobrovoľník | волонтер | [ˈdɔbrɔvɔʎɲiːk] | ДО-бро-вол-ніїк | slow-04.mp3 |
-| udržateľný | сталий | [ˈudr̩ʒatɛʎniː] | УДР-жа-тєл-ніі | slow-04.mp3 |
+| znečistenie | забруднення | [ˈznɛʧistɛɲɪɛ] | ЗНЄ-чіс-тє-нє | slow-02.mp3 |
+| triediť odpad | сортувати сміття | [ˈtrɪ̯ɛɟic ˈɔtpat] | ТРІЄ-діть ОД-пад | slow-03.mp3 |
+| recyklovať | переробляти | [ˈrɛtsiklɔvac] | РЄ-цик-ло-вадь | slow-04.mp3 |
+| klimatická zmena | зміна клімату | [ˈklimatitskaː ˈzmɛna] | КЛІ-ма-тіц-каа змє-на | slow-05.mp3 |
+| obnoviteľný zdroj | відновлюване джерело | [ˈɔbnɔvitɛʎniː] | ОБ-но-ві-тєл-ніі | slow-06.mp3 |
+| uhlíková stopa | вуглецевий слід | [ˈuɦliːkɔvaː ˈstɔpa] | У-глії-ко-ваа СТО-па | slow-07.mp3 |
+| ochrana prírody | охорона природи | [ˈɔxrana] | О-хра-на | slow-08.mp3 |
+| národný park (TANAP) | нацпарк | [ˈnaːrɔdniː ˈpark] | НАА-род-ніі парк | slow-09.mp3 |
+| zakázať / obmedziť | заборонити / обмежити | [ˈzakaːzac] | ЗА-каа-задь | slow-10.mp3 |
+| dobrovoľník | волонтер | [ˈdɔbrɔvɔʎɲiːk] | ДО-бро-вол-ніїк | slow-11.mp3 |
+| udržateľný | сталий | [ˈudr̩ʒatɛʎniː] | УДР-жа-тєл-ніі | slow-12.mp3 |
 
 ### 3. GRAMATIKA-нюанс: vyjadrenie názoru + podmienka (debata)
 | Функція | Шаблон |

@@ -1,0 +1,220 @@
+{
+ "note": "20 питань, по 1 балу.",
+ "bands": [
+  [
+   18,
+   "výborne"
+  ],
+  [
+   14,
+   "dobre"
+  ],
+  [
+   12,
+   "склав (pass)"
+  ],
+  [
+   0,
+   "повтори 101–119"
+  ]
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "q": "Ja ___ z Ukrajiny.",
+   "options": [
+    "som",
+    "si",
+    "je"
+   ],
+   "answer": "som"
+  },
+  {
+   "n": 2,
+   "q": "On ___ brat.",
+   "options": [
+    "je",
+    "sú",
+    "sme"
+   ],
+   "answer": "je"
+  },
+  {
+   "n": 3,
+   "q": "My ___ rodina.",
+   "options": [
+    "sme",
+    "ste",
+    "sú"
+   ],
+   "answer": "sme"
+  },
+  {
+   "n": 4,
+   "q": "Ja ___ hlad.",
+   "options": [
+    "mám",
+    "máš",
+    "majú"
+   ],
+   "answer": "mám"
+  },
+  {
+   "n": 5,
+   "q": "Oni ___ obed.",
+   "options": [
+    "majú",
+    "máme",
+    "máš"
+   ],
+   "answer": "majú"
+  },
+  {
+   "n": 6,
+   "q": "Ja ___ v Bratislave.",
+   "options": [
+    "bývam",
+    "bývaš",
+    "bývajú"
+   ],
+   "answer": "bývam"
+  },
+  {
+   "n": 7,
+   "q": "Oni ___ vlakom.",
+   "options": [
+    "cestujú",
+    "cestujem",
+    "cestuješ"
+   ],
+   "answer": "cestujú"
+  },
+  {
+   "n": 8,
+   "q": "Ty ___ po slovensky.",
+   "options": [
+    "hovoríš",
+    "hovorím",
+    "hovoria"
+   ],
+   "answer": "hovoríš"
+  },
+  {
+   "n": 9,
+   "q": "___ otec",
+   "options": [
+    "môj",
+    "moja",
+    "moje"
+   ],
+   "answer": "môj"
+  },
+  {
+   "n": 10,
+   "q": "___ mama",
+   "options": [
+    "môj",
+    "moja",
+    "moje"
+   ],
+   "answer": "moja"
+  },
+  {
+   "n": 11,
+   "q": "Prosím si ___",
+   "options": [
+    "kávu",
+    "káva",
+    "kávy"
+   ],
+   "answer": "kávu"
+  },
+  {
+   "n": 12,
+   "q": "Prosím si ___",
+   "options": [
+    "polievku",
+    "polievka",
+    "polievky"
+   ],
+   "answer": "polievku"
+  },
+  {
+   "n": 13,
+   "q": "Napíš číslom: dvadsať + päť = ___",
+   "accept": [
+    "25"
+   ]
+  },
+  {
+   "n": 14,
+   "q": "Koľko stojí syr? — ___ osem eur.",
+   "options": [
+    "kilo",
+    "kilo stojí",
+    "spolu"
+   ],
+   "answer": "kilo stojí"
+  },
+  {
+   "n": 15,
+   "q": "Je ďaleko? — ___, nie je ďaleko.",
+   "options": [
+    "Áno",
+    "Nie",
+    "Nemám"
+   ],
+   "answer": "Nie"
+  },
+  {
+   "n": 16,
+   "q": "Máš čas? — ___, nemám čas.",
+   "options": [
+    "Nie",
+    "Áno, nie",
+    "Nie je"
+   ],
+   "answer": "Nie"
+  },
+  {
+   "n": 17,
+   "q": "Kam ideš? — Idem ___ poštu.",
+   "options": [
+    "na",
+    "v",
+    "do"
+   ],
+   "answer": "na"
+  },
+  {
+   "n": 18,
+   "q": "Kde si? — Som ___ banke.",
+   "options": [
+    "v",
+    "na",
+    "do"
+   ],
+   "answer": "v"
+  },
+  {
+   "n": 19,
+   "q": "Chcem ___ izbu.",
+   "options": [
+    "objednať",
+    "objedná",
+    "objednáme"
+   ],
+   "answer": "objednať"
+  },
+  {
+   "n": 20,
+   "q": "Páči ___ Bratislava?",
+   "options": [
+    "sa ti",
+    "sa mi",
+    "si ti"
+   ],
+   "answer": "sa ti"
+  }
+ ]
+}

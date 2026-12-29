@@ -1,14 +1,18 @@
 LEKCIA 112 — Hotel a rezervácia / Аудіо-скрипт
 
 [SLOW]
-Hotel. Recepcia. Izba.
-Rezervácia. Objednať.
-Na dve noci.
-Raňajky v cene.
-Chcem izbu.
-Môžem platiť kartou?
-Voľný. Obsadený.
-Koľko stojí noc?
+hotel, recepcia, izba
+rezervácia, objednať
+jednolôžková, dvojlôžková
+noc, na dve noci
+raňajky, v cene
+kľúč, karta, poschodie
+chcem, chceme
+môcť, môžem?
+voľný, obsadený
+pas, doklad
+koľko stojí noc?
+odchod, príchod
 
 [NORMAL]
 — Dobrý večer! Mám rezerváciu na meno Koval.

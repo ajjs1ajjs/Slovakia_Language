@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** говорити про плани: chcem, plánujem, budem, dám sa.
 
 ### 1. FOTO
-`assets/foto/213.jpg` — календар, плани, валіза. Асоціація: `budúcnosť` = мрія + план.
+`assets/foto/213.jpg` — силует людини з валізою біля дверей аеропорту. Асоціація: `budúcnosť` = подорож, яку плануєш.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12)
@@ -35,7 +35,7 @@
 ### 4. DIALÓG: Aké máš plány?
 1. — Aké máš plány do budúcnosti? [ˈakɛː maːʃ ˈplaːni dɔ ˈbuduːtsnɔsci] — Які плани на майбутнє?
 2. — Chcem si nájsť lepšiu prácu. [ˈxtsɛm si ˈnaːjsc ˈlɛpʃʊ ˈpraːtsu] — Хочу знайти кращу роботу.
-3. — A kde budeš bývať? [a gɟɛ ˈbudɛʃ ˈbiːvac] — А де житимеш?
+3. — A kde budeš bývať? [a gdɛ ˈbudɛʃ ˈbiːvac] — А де житимеш?
 4. — Budúci rok sa presťahujem do Bratislavy. [ˈbuduːtsi rɔk sa ˈprɛscahujɛm dɔ ˈbratislavi] — Наступного року переїду в Братиславу.
 5. — Sám alebo s rodinou? [saːm ˈalɛbɔ s ˈrɔɟinɔu] — Сам чи з родиною?
 6. — S manželkou. Budeme mať dieťa. [s ˈmanʒɛlkɔu ˈbudɛmɛ mac ˈɟɪɛca] — З дружиною. Матимемо дитину.

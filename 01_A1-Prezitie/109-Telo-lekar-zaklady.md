@@ -2,23 +2,23 @@
 **Úroveň:** A1 | **Cieľ:** назвати частини тіла і сказати «мене болить».
 
 ### 1. FOTO
-`assets/foto/109.jpg` — схема тіла людини + лікар з pacientom, hlava, ruka.
+`assets/foto/109.jpg` — лікарка зі стетоскопом розмовляє біля ноутбука. Асоціація: `lekárka` = розповісти, що болить.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
 | telo / hlava / ruka | тіло / голова / рука | [ˈtɛlɔ] / [ˈɦlava] / [ˈruka] | ТЕ-ло / ГЛА-ва / РУ-ка | slow-01.mp3 |
-| noha / oko / zub | нога / око / зуб | [ˈnɔɦa] / [ˈɔkɔ] / [zup] | НО-га / О-ко / зуб | — |
-| bolí ma... | болить мене... | [ˈbɔliː ma] | БО-лі ма | slow-02.mp3 |
+| noha / oko / zub | нога / око / зуб | [ˈnɔɦa] / [ˈɔkɔ] / [zup] | НО-га / О-ко / зуб | slow-02.mp3 |
+| bolí ma... | болить мене... | [ˈbɔliː ma] | БО-лі ма | slow-03.mp3 |
 | lekár / nemocnica / liek | лікар / лікарня / ліки | [ˈlɛkaːr] / [ˈnɛmɔt͡snit͡sa] / [lɪɛk] | ЛЕ-каар / НЕ-мо-цні-ца / ліек | slow-04.mp3 |
-| teplota / chrípka / bolesť | температура / грип / біль | [ˈtɛplɔta] / [ˈxriːpka] / [ˈbɔlɛsc] | ТЕ-пло-та / ХРІІ-пка / БО-лесть | — |
+| teplota / chrípka / bolesť | температура / грип / біль | [ˈtɛplɔta] / [ˈxriːpka] / [ˈbɔlɛsc] | ТЕ-пло-та / ХРІІ-пка / БО-лесть | slow-05.mp3 |
 | som chorý / som zdravý | я хворий / здоровий | [sɔm ˈxɔriː] / [sɔm ˈzdraviː] | сом ХО-рі / сом ЗДРА-ві | slow-06.mp3 |
-| pomôcť / pomôžte! | допомогти / допоможіть! | [ˈpɔmɔːct͡s] / [ˈpɔmɔːʒtɛ] | ПО-мооцць / ПО-моож-те | slow-08.mp3 |
-| mám / nemám | маю / не маю | [maːm] / [ˈnɛmaːm] | маам / НЕ-маам | — |
-| kde vás bolí? | де вас болить? | [gɟɛ vaːs ˈbɔliː] | ґдє ваас БО-лі? | — |
-| potrebujem lekára | мені потрібен лікар | [ˈpɔtrɛbujɛm ˈlɛkaːra] | ПО-тре-бу-єм ЛЕ-каа-ра | slow-07.mp3 |
-| sanitka / pohotovosť | швидка / невідкладна допомога | [ˈsanitka] / [ˈpɔɦɔtɔvɔsc] | СА-ніт-ка / ПО-го-то-вость | — |
-| oddych / spať | відпочинок / спати | [ˈɔddix] / [spac] | ОД-дих / спаць | — |
+| pomôcť / pomôžte! | допомогти / допоможіть! | [ˈpɔmɔːct͡s] / [ˈpɔmɔːʒtɛ] | ПО-мооцць / ПО-моож-те | slow-07.mp3 |
+| mám / nemám | маю / не маю | [maːm] / [ˈnɛmaːm] | маам / НЕ-маам | slow-08.mp3 |
+| kde vás bolí? | де вас болить? | [gdɛ vaːs ˈbɔliː] | ґдє ваас БО-лі? | slow-09.mp3 |
+| potrebujem lekára | мені потрібен лікар | [ˈpɔtrɛbujɛm ˈlɛkaːra] | ПО-тре-бу-єм ЛЕ-каа-ра | slow-10.mp3 |
+| sanitka / pohotovosť | швидка / невідкладна допомога | [ˈsanitka] / [ˈpɔɦɔtɔvɔsc] | СА-ніт-ка / ПО-го-то-вость | slow-11.mp3 |
+| oddych / spať | відпочинок / спати | [ˈɔddix] / [spac] | ОД-дих / спаць | slow-12.mp3 |
 
 ### 3. GRAMATIKA: **bolí ma + akuzatív** (koho? čo?)
 Bolí ma hlava. Bolí ma zub. Boli ma nohy. (дієслово узгоджується з тим, ЩО болить).

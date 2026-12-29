@@ -1,32 +1,52 @@
 {
  "slow": [
   {
-   "text": "Autobus. Električka. Vlak.",
+   "text": "autobus, električka, vlak",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Lístok. Stanica. Zastávka.",
+   "text": "auto, taxík, bicykel",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Cestujem. Ideš. Ide.",
+   "text": "lístok, cestovný lístok",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Príchod. Odchod.",
+   "text": "stanica, zastávka",
    "file": "slow-04.mp3"
   },
   {
-   "text": "Prosím si lístok.",
+   "text": "cestovať, ísť",
    "file": "slow-05.mp3"
   },
   {
-   "text": "Kedy ide električka?",
+   "text": "idem, ideš, ide",
    "file": "slow-06.mp3"
   },
   {
-   "text": "Na čas. Meškanie.",
+   "text": "príchod, odchod",
    "file": "slow-07.mp3"
+  },
+  {
+   "text": "koľko stojí lístok?",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "meškanie, na čas",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "vodič, cestujúci",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "tam, späť, prestup",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "prosím si lístok",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

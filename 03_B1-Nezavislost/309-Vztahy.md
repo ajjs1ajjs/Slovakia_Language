@@ -3,23 +3,23 @@
 **Úroveň:** B1 | **Cieľ:** Говорити про стосунки, дружбу і кохання, описувати характер.
 
 ### 1. FOTO
-`assets/foto/309.jpg` — пара на прогулянці або друзі на пікніку. Асоціація: стосунки.
+`assets/foto/309.jpg` — пара гуляє в парку. Асоціація: стосунки.
 
 ### 2. SLOVÍČKA (12)
 | SK | UA | IPA | Укр. транскрипція | Audio |
 |---|---|---|---|---|
-| vzťah | стосунки | [ˈvzʲcax] | взцях | slow-01.mp3 |
-| priateľstvo | дружба | [ˈpri̯atɛʎstvo] | прія́тельство | — |
-| dôvera | довіра | [ˈdoːvɛra] | до́вера | slow-02.mp3 |
-| hádať sa | сваритися | [ˈɦaːdac sa] | га́даць са | — |
-| zmieriť sa | помиритися | [ˈzmi̯ɛric sa] | зміє́ріць са | slow-03.mp3 |
-| žiarliť | ревнувати | [ˈʒi̯arlic] | жя́рліць | — |
-| podporovať | підтримувати | [ˈpotporovac] | по́тпороваць | — |
-| úprimný | щирий | [ˈuːprimniː] | у́прімні | dialog-04.mp3 |
-| spoľahlivý | надійний | [ˈspolahliviː] | спо́лягліві | slow-04.mp3 |
-| rozísť sa | розійтися | [ˈroziːsc sa] | ро́зісьць са | — |
-| zasnúbiť sa | заручитися | [ˈzasnuːbic sa] | за-сну́біць са | — |
-| rozumieť si | розуміти один одного | [ˈrozumjɛc si] | ро́зумєць сі | — |
+| vzťah | стосунки | [ˈvzʲcax] | ВЗЦЯХ | slow-01.mp3 |
+| priateľstvo | дружба | [ˈpri̯atɛʎstvo] | прі-Я-те-льство | slow-02.mp3 |
+| dôvera | довіра | [ˈdoːvɛra] | ДО-ве-ра | slow-03.mp3 |
+| hádať sa | сваритися | [ˈɦaːdac sa] | ГА-даць са | slow-04.mp3 |
+| zmieriť sa | помиритися | [ˈzmi̯ɛric sa] | змі-Є-ріць са | slow-05.mp3 |
+| žiarliť | ревнувати | [ˈʒi̯arlic] | ЖЯ-рліць | slow-06.mp3 |
+| podporovať | підтримувати | [ˈpotporovac] | ПО-тпо-ро-ваць | slow-07.mp3 |
+| úprimný | щирий | [ˈuːprimniː] | У-прі-мні | slow-08.mp3 |
+| spoľahlivý | надійний | [ˈspolahliviː] | СПО-ля-глі-ві | slow-09.mp3 |
+| rozísť sa | розійтися | [ˈroziːsc sa] | РО-зісьць са | slow-10.mp3 |
+| zasnúbiť sa | заручитися | [ˈzasnuːbic sa] | за-СНУ-біць са | slow-11.mp3 |
+| rozumieť si | розуміти один одного | [ˈrozumjɛc si] | РО-зу-мєць сі | slow-12.mp3 |
 
 ### 3. GRAMATIKA: zvratné slovesá sa/si v minulom čase
 Правило: **sa/si** на другій позиції; у мин. часі: ja som sa..., ty si sa...

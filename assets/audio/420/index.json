@@ -1,20 +1,52 @@
 {
  "slow": [
   {
-   "text": "Škôlka. Základná škola. Stredná škola. Gymnázium. Maturita.",
+   "text": "škôlka",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Učebný odbor. Známka. Prepadnúť. Doučovanie.",
+   "text": "základná škola",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Celoživotné vzdelávanie. Kurz. Školenie.",
+   "text": "stredná škola, gymnázium",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Riaditeľ. Učiteľ. Vysvedčenie.",
+   "text": "maturita",
    "file": "slow-04.mp3"
+  },
+  {
+   "text": "učebný odbor",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "známka",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "prepadnúť",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "doučovanie",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "celoživotné vzdelávanie",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "kurz, školenie",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "riaditeľ, učiteľ",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "vysvedčenie",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

@@ -2,12 +2,18 @@ LEKCIA 314 — Sťažnosť a reklamácia / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-sťažnosť. [пауза] sťažnosť.
-reklamácia. [пауза] reklamácia.
-pokazený. [пауза] pokazený.
-záruka. [пауза] záruka.
-Žiadam výmenu.
-Tu je doklad.
+sťažnosť
+reklamácia
+pokazený
+záruka
+bloček, pokladničný doklad
+vrátenie peňazí
+výmena
+chyba
+nespokojný
+žiadať
+ospravedlnenie
+lehota na vybavenie
 
 [NORMAL]
 — Chcel by som podať reklamáciu.

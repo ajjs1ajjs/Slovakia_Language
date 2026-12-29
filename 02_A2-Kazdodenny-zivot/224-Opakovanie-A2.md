@@ -2,7 +2,7 @@
 **Úroveň:** A2 | **Cieľ:** повторити ключову граматику A2: minulý/budúci čas, pády, modálne, komparatív, sa/si.
 
 ### 1. FOTO
-`assets/foto/224.jpg` — пазл складений, книги A2. Асоціація: `opakujem` = складаю все докупи.
+`assets/foto/224.jpg` — вхід до бібліотеки з портретами на стіні. Асоціація: `opakujem` = назад до книжок.
 Джерело: Wikimedia Commons — див. `assets/foto/SOURCES_A2.md`.
 
 ### 2. SLOVÍČKA (12) — opakovanie
@@ -17,7 +17,7 @@
 | slovník | словник | [ˈslɔvɲiːk] | СЛО-в-ніік | slow-07.mp3 |
 | veta | речення | [ˈvɛta] | ВЕ-та | slow-08.mp3 |
 | otázka / odpoveď | питання / відповідь | [ˈɔtaːska] / [ˈɔdpɔvɛc] | О-таа-с-ка / ОД-по-вець | slow-09.mp3 |
-| test | тест | [tɛst] | тест | slow-10.mp3 |
+| test | тест | [tɛst] | ТЕСТ | slow-10.mp3 |
 | úspech | успіх | [ˈuːspɛx] | УУ-спех | slow-11.mp3 |
 | držím palce! | тримаю кулаки! (удачі) | [ˈdr̥ʒiːm ˈpaltsɛ] | ДР-жім ПАЛЬ-це | slow-12.mp3 |
 

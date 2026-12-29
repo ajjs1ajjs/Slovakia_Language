@@ -2,18 +2,18 @@ LEKCIA 213 — Plány do budúcnosti / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек між фразами.
 
 [SLOW]
-budúcnosť. [пауза] budúcnosť.
-plán. plánovať.
-chcieť. [пауза] chcieť.
-o rok. o mesiac.
-budúci rok. [пауза] budúci rok.
-sťahovať sa. [пауза] sťahovať sa.
-nájsť si prácu. [пауза] nájsť si prácu.
-oženiť sa. vydať sa.
-dieťa. [пауза] dieťa.
-dovolenka. [пауза] dovolenka.
-ušetriť. [пауза] ušetriť.
-snívať. [пауза] snívať.
+budúcnosť
+plán, plánovať
+chcieť
+o rok, o mesiac
+budúci
+sťahovať sa
+nájsť si
+oženiť sa, vydať sa
+dieťa
+dovolenka
+ušetriť
+snívať
 
 [NORMAL]
 — Aké máš plány do budúcnosti?

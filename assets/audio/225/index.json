@@ -1,47 +1,47 @@
 {
  "slow": [
   {
-   "text": "vybrať si odpoveď.",
+   "text": "vybrať si",
    "file": "slow-01.mp3"
   },
   {
-   "text": "doplniť.",
+   "text": "doplniť",
    "file": "slow-02.mp3"
   },
   {
-   "text": "preložiť.",
+   "text": "preložiť",
    "file": "slow-03.mp3"
   },
   {
-   "text": "správna odpoveď.",
+   "text": "správna odpoveď",
    "file": "slow-04.mp3"
   },
   {
-   "text": "bod.",
+   "text": "bod",
    "file": "slow-05.mp3"
   },
   {
-   "text": "úspešný.",
+   "text": "úspešný",
    "file": "slow-06.mp3"
   },
   {
-   "text": "minulý čas.",
+   "text": "minulý čas",
    "file": "slow-07.mp3"
   },
   {
-   "text": "budúci čas.",
+   "text": "budúci čas",
    "file": "slow-08.mp3"
   },
   {
-   "text": "pád.",
+   "text": "pád",
    "file": "slow-09.mp3"
   },
   {
-   "text": "stupňovanie.",
+   "text": "stupňovanie",
    "file": "slow-10.mp3"
   },
   {
-   "text": "zvratné sloveso.",
+   "text": "zvratné sloveso",
    "file": "slow-11.mp3"
   },
   {

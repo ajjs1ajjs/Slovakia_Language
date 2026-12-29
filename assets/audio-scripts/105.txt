@@ -1,14 +1,18 @@
 LEKCIA 105 — Mesto a orientácia / Аудіо-скрипт
 
 [SLOW]
-Mesto. Ulica. Námestie.
-Kde? Kam? Odkiaľ?
-Vpravo. Vľavo. Rovno.
-Banka. Pošta. Lekáreň.
-Prosím, kde je banka?
-Je to ďaleko?
-Nie je ďaleko.
-Idem rovno.
+mesto, ulica, námestie
+kde?, kam?, odkiaľ?
+vpravo, vľavo, rovno
+tu, tam, blízko
+banka, pošta, lekáreň
+zastávka, most, park
+je, nie je
+prosím, kde je ?
+mapa, centrum
+ďaleko, blízko
+ísť, idem
+stratiť sa
 
 [NORMAL]
 — Prosím, kde je banka?

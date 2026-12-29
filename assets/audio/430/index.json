@@ -1,20 +1,52 @@
 {
  "slow": [
   {
-   "text": "Finálny projekt. Can-do statements. Plynulo a spontánne.",
+   "text": "finálny projekt",
    "file": "slow-01.mp3"
   },
   {
-   "text": "Obhájiť projekt. Certifikát B2. Spätná väzba.",
+   "text": "Can-do statements",
    "file": "slow-02.mp3"
   },
   {
-   "text": "Silné stránky. Priestor na zlepšenie. Samostatný používateľ.",
+   "text": "plynulo a spontánne",
    "file": "slow-03.mp3"
   },
   {
-   "text": "Argumentovať. Rokovať. Gratulujem!",
+   "text": "obhájiť projekt",
    "file": "slow-04.mp3"
+  },
+  {
+   "text": "certifikát B2",
+   "file": "slow-05.mp3"
+  },
+  {
+   "text": "spätná väzba",
+   "file": "slow-06.mp3"
+  },
+  {
+   "text": "silné stránky",
+   "file": "slow-07.mp3"
+  },
+  {
+   "text": "priestor na zlepšenie",
+   "file": "slow-08.mp3"
+  },
+  {
+   "text": "samostatný používateľ",
+   "file": "slow-09.mp3"
+  },
+  {
+   "text": "argumentovať",
+   "file": "slow-10.mp3"
+  },
+  {
+   "text": "rokovať",
+   "file": "slow-11.mp3"
+  },
+  {
+   "text": "gratulujem!",
+   "file": "slow-12.mp3"
   }
  ],
  "normal": [

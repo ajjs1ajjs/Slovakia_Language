@@ -2,16 +2,18 @@ LEKCIA 102 — Jedlo a reštaurácia / Аудіо-скрипт
 Інструкція: ДВІ швидкості. Пауза 2 сек.
 
 [SLOW]
-Jedlo. Pitie.
-Chlieb. Voda.
-Polievka. Mäso.
-Káva. Čaj.
-Účet. Menu.
-Mám. Nemám.
-Chcem. Nechcem.
-Prosím si kávu.
-Prosím si polievku.
-Koľko stojí?
+jedlo, pitie
+chlieb, voda
+polievka, mäso
+káva, čaj
+účet, menu
+reštaurácia, čašník
+mám, nemám
+chcem, nechcem
+prosím si
+chutné, studené, teplé
+raňajky, obed, večera
+koľko stojí?
 
 [NORMAL]
 — Dobrý deň! Prosím si menu.
