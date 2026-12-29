@@ -96,7 +96,7 @@ def styles():
                                borderPadding=(6, 6, 6), spaceAfter=8),
         "h2": ParagraphStyle("h2", fontName="Arial-B", fontSize=13, leading=16,
                              textColor="#ffffff", backColor=BLUE,
-                             borderPadding=(5, 6, 5), spaceBefore=12, spaceAfter=6),
+                             borderPadding=(5, 6, 5), spaceBefore=12, spaceAfter=6, keepWithNext=1),
         "body": ParagraphStyle("body", fontName="Arial", fontSize=10, leading=14, spaceAfter=4),
         "dialog": ParagraphStyle("dialog", fontName="Arial", fontSize=10, leading=14,
                                  spaceAfter=4, leftIndent=8, borderPadding=5,
@@ -264,7 +264,7 @@ def build_story(lines, W):
             rest = re.sub(r"^\*\*Kľúč[^*]*\*\*\s*", "", s).strip()
             if rest:
                 t = re.sub(r"^([-*]|\d+\.)\s*", "", rest)
-                story.append(Paragraph("✓  " + md_inline(t), st["key"]))
+                story.append(Paragraph("√  " + md_inline(t), st["key"]))
             in_key = True
             continue
         if "assets/foto/" in s:
@@ -295,7 +295,7 @@ def build_story(lines, W):
             continue
         if in_key:
             t = re.sub(r"^([-*]|\d+\.)\s*", "", s)
-            story.append(Paragraph("✓  " + md_inline(t), st["key"]))
+            story.append(Paragraph("√  " + md_inline(t), st["key"]))
             continue
         if re.match(r"^(\\?[*\-]|\d+\.)\s", s):
             m_num = re.match(r"^(\d+\.)\s+(.*)$", s)

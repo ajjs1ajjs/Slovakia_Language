@@ -1,5 +1,5 @@
 # Pinned build deps — bump only after full PDF, web and Anki validation.
 reportlab==5.0.1
-pypdf==6.21.4
+pypdf==7.4.2
 edge-tts==7.3.1
 imageio-ffmpeg==0.6.0

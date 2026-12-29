@@ -39,7 +39,7 @@ python tools/verify_pdf.py --course          # перевірити повний
 python -m unittest discover -s tests -v      # регресійні тести генераторів
 ```
 
-Потрібен **Python 3.9+** (перевірено на 3.12 / 3.14) і шрифт DejaVu Sans, Arial або Liberation Sans
+Потрібен **Python 3.10+** (перевірено на 3.12) і шрифт DejaVu Sans, Arial або Liberation Sans
 (на Linux достатньо пакетів `fonts-dejavu-core` / `fonts-liberation`, на macOS — системний Arial).
 
 ## Структура

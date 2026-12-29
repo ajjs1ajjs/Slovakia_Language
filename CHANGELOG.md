@@ -32,6 +32,7 @@
 
 ### CI і реліз
 - GitHub Actions у `content-check.yml` і `release.yml` запіновано на SHA, `pip-audit` — на фіксовану версію.
+- `pypdf` 7.4.2 (CVE-2026-150312); тепер потрібен Python 3.10+.
 - `release.yml` після релізу публікує вебкурс на GitHub Pages.
 - `release.yml`: додано `check_course --strict`, unit-тести та verify-кроки для PDF, web і Anki; умову дзеркалювання `ajjs1ajjs/dist` винесено на рівень job env.
 
